@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "version": "6.0",
-  "generatedAt": "2026-11-30T02:55:43.936Z",
+  "generatedAt": "2026-11-30T13:24:50.295Z",
   "status": "research_available",
   "brand": "Safnas Finance v6.0 · Ultra Autonomous Gold Intelligence",
   "latestReference": {
-    "usdOz": 3696.85,
-    "asOf": "2026-11-30T02:55:29Z",
+    "usdOz": 3669.97,
+    "asOf": "2026-11-30T13:24:30Z",
     "source": "https://api.gold-api.com/price/XAU",
     "goldHistoryAsOf": "2026-11-30",
     "fxAsOf": "2026-11-30T00:02:32.000Z",
@@ -16,14 +16,14 @@
     },
     "localGramPrices": {
       "SAR": {
-        "purity22": 408.57,
-        "purity24": 445.71,
+        "purity22": 405.6,
+        "purity24": 442.47,
         "currency": "SAR",
         "unit": "SAR/gram"
       },
       "LKR": {
-        "purity22": 36275.2,
-        "purity24": 39572.95,
+        "purity22": 36011.44,
+        "purity24": 39285.21,
         "currency": "LKR",
         "unit": "LKR/gram"
       }
@@ -31,18 +31,18 @@
   },
   "sourceIntegrity": {
     "spot": {
-      "observedAt": "2026-11-30T02:55:29Z",
+      "observedAt": "2026-11-30T13:24:30Z",
       "ageHours": 0,
       "status": "recent"
     },
     "fx": {
       "observedAt": "2026-11-30T00:02:32.000Z",
-      "ageHours": 2.9,
+      "ageHours": 13.4,
       "status": "recent"
     },
     "history": {
       "observedAt": "2026-11-30T00:00:00Z",
-      "ageHours": 2.9,
+      "ageHours": 13.4,
       "status": "recent"
     },
     "cftc": "dated_weekly",
@@ -50,8 +50,8 @@
     "news": "not_verified",
     "priceComparison": {
       "status": "consistent",
-      "discrepancyPct": 0.049,
-      "comparedAt": "2026-11-30T02:55:43.936Z",
+      "discrepancyPct": 0.138,
+      "comparedAt": "2026-11-30T13:24:50.295Z",
       "providers": [
         "https://api.gold-api.com/price/XAU",
         "https://xaus.com/api/v1/spot?compact=1"
@@ -61,7 +61,7 @@
   },
   "risk": {
     "grade": "ELEVATED_VOLATILITY",
-    "volatility20AnnualizedPct": 35.78,
+    "volatility20AnnualizedPct": 35.71,
     "trend": "downtrend",
     "explanation": "Gold prices and exchange rates can change in either direction. No risk grade guarantees an outcome."
   },
@@ -87,13 +87,13 @@
           "direction": "rise",
           "referenceCases": 80,
           "conditionalHistoricalFrequencies": {
-            "rise": 36.05,
-            "fall": 33.72,
+            "rise": 34.88,
+            "fall": 34.88,
             "range": 30.23
           },
           "scenarios": {
-            "lowPct": -1.954,
-            "midPct": 0.075,
+            "lowPct": -2.06,
+            "midPct": 0.05,
             "highPct": 1.438
           },
           "note": "Historical matched-case frequency. Not a calibrated future probability."
@@ -104,13 +104,13 @@
           "direction": "rise",
           "referenceCases": 80,
           "conditionalHistoricalFrequencies": {
-            "rise": 34.88,
-            "fall": 34.88,
+            "rise": 36.05,
+            "fall": 33.72,
             "range": 30.23
           },
           "scenarios": {
-            "lowPct": -2.06,
-            "midPct": 0.09,
+            "lowPct": -1.904,
+            "midPct": 0.107,
             "highPct": 1.689
           },
           "note": "Historical matched-case frequency. Not a calibrated future probability."
@@ -138,13 +138,13 @@
           "direction": "rise",
           "referenceCases": 80,
           "conditionalHistoricalFrequencies": {
-            "rise": 41.86,
-            "fall": 34.88,
+            "rise": 40.7,
+            "fall": 36.05,
             "range": 23.26
           },
           "scenarios": {
             "lowPct": -2.782,
-            "midPct": 0.045,
+            "midPct": 0.013,
             "highPct": 2.664
           },
           "note": "Historical matched-case frequency. Not a calibrated future probability."
@@ -155,14 +155,14 @@
           "direction": "fall",
           "referenceCases": 60,
           "conditionalHistoricalFrequencies": {
-            "rise": 29.54,
-            "fall": 46.1,
+            "rise": 29.39,
+            "fall": 46.24,
             "range": 24.37
           },
           "scenarios": {
-            "lowPct": -2.335,
-            "midPct": -0.346,
-            "highPct": 1.683
+            "lowPct": -2.338,
+            "midPct": -0.352,
+            "highPct": 1.674
           },
           "note": "Lognormal time-series approximation, not calibrated market odds."
         }
@@ -252,9 +252,9 @@
         "selectionNote": "Candidate chosen on earlier outcomes only; later outcomes are separated by the full forecast horizon to reduce label overlap. Minimum 35 early and 20 later checks, Brier improvement ≥ 0.025 and scenario coverage ≥ 50%."
       },
       "goldScenarioUSD": {
-        "lowUsdOz": 3617.21,
-        "midUsdOz": 3692.07,
-        "highUsdOz": 3742.35
+        "lowUsdOz": 3609.28,
+        "midUsdOz": 3687.04,
+        "highUsdOz": 3738.19
       },
       "localScenarios": {
         "available": true,
@@ -270,13 +270,13 @@
             "fxReference": 3.75,
             "fxStressPct": 0.5,
             "constantFx": {
-              "low": 399.77,
-              "middle": 408.04,
-              "high": 413.6
+              "low": 398.89,
+              "middle": 407.48,
+              "high": 413.14
             },
             "hypotheticalStress": {
-              "low": 397.77,
-              "high": 415.67
+              "low": 396.9,
+              "high": 415.21
             },
             "caution": "FX movements are hypothetical sensitivities, not forecasted exchange rates. Taxes and jewellery fees excluded."
           },
@@ -288,13 +288,13 @@
             "fxReference": 3.75,
             "fxStressPct": 0.5,
             "constantFx": {
-              "low": 436.11,
-              "middle": 445.14,
-              "high": 451.2
+              "low": 435.15,
+              "middle": 444.53,
+              "high": 450.7
             },
             "hypotheticalStress": {
-              "low": 433.93,
-              "high": 453.46
+              "low": 432.97,
+              "high": 452.95
             },
             "caution": "FX movements are hypothetical sensitivities, not forecasted exchange rates. Taxes and jewellery fees excluded."
           },
@@ -306,13 +306,13 @@
             "fxReference": 332.94728,
             "fxStressPct": 3,
             "constantFx": {
-              "low": 35493.73,
-              "middle": 36228.3,
-              "high": 36721.67
+              "low": 35415.92,
+              "middle": 36178.94,
+              "high": 36680.85
             },
             "hypotheticalStress": {
-              "low": 34428.92,
-              "high": 37823.32
+              "low": 34353.44,
+              "high": 37781.28
             },
             "caution": "FX movements are hypothetical sensitivities, not forecasted exchange rates. Taxes and jewellery fees excluded."
           },
@@ -324,13 +324,13 @@
             "fxReference": 332.94728,
             "fxStressPct": 3,
             "constantFx": {
-              "low": 38720.44,
-              "middle": 39521.78,
-              "high": 40060
+              "low": 38635.55,
+              "middle": 39467.93,
+              "high": 40015.47
             },
             "hypotheticalStress": {
-              "low": 37558.83,
-              "high": 41261.8
+              "low": 37476.48,
+              "high": 41215.93
             },
             "caution": "FX movements are hypothetical sensitivities, not forecasted exchange rates. Taxes and jewellery fees excluded."
           }
@@ -365,9 +365,9 @@
           "direction": "fall",
           "referenceCases": 80,
           "conditionalHistoricalFrequencies": {
-            "rise": 26.74,
+            "rise": 27.91,
             "fall": 41.86,
-            "range": 31.4
+            "range": 30.23
           },
           "scenarios": {
             "lowPct": -2.836,
@@ -382,13 +382,13 @@
           "direction": "fall",
           "referenceCases": 80,
           "conditionalHistoricalFrequencies": {
-            "rise": 32.56,
-            "fall": 39.53,
+            "rise": 33.72,
+            "fall": 38.37,
             "range": 27.91
           },
           "scenarios": {
-            "lowPct": -2.678,
-            "midPct": -0.241,
+            "lowPct": -2.509,
+            "midPct": -0.237,
             "highPct": 2.355
           },
           "note": "Historical matched-case frequency. Not a calibrated future probability."
@@ -433,14 +433,14 @@
           "direction": "fall",
           "referenceCases": 60,
           "conditionalHistoricalFrequencies": {
-            "rise": 26.48,
-            "fall": 49.72,
-            "range": 23.8
+            "rise": 26.28,
+            "fall": 49.93,
+            "range": 23.79
           },
           "scenarios": {
-            "lowPct": -3.483,
-            "midPct": -0.692,
-            "highPct": 2.18
+            "lowPct": -3.491,
+            "midPct": -0.703,
+            "highPct": 2.165
           },
           "note": "Lognormal time-series approximation, not calibrated market odds."
         }
@@ -530,9 +530,9 @@
         "selectionNote": "Candidate chosen on earlier outcomes only; later outcomes are separated by the full forecast horizon to reduce label overlap. Minimum 35 early and 20 later checks, Brier improvement ≥ 0.025 and scenario coverage ≥ 50%."
       },
       "goldScenarioUSD": {
-        "lowUsdOz": 3590.5,
-        "midUsdOz": 3680.41,
-        "highUsdOz": 3776.18
+        "lowUsdOz": 3592.74,
+        "midUsdOz": 3676.47,
+        "highUsdOz": 3771.99
       },
       "localScenarios": {
         "available": true,
@@ -548,13 +548,13 @@
             "fxReference": 3.75,
             "fxStressPct": 0.5,
             "constantFx": {
-              "low": 396.82,
-              "middle": 406.75,
-              "high": 417.34
+              "low": 397.06,
+              "middle": 406.32,
+              "high": 416.87
             },
             "hypotheticalStress": {
-              "low": 394.84,
-              "high": 419.43
+              "low": 395.07,
+              "high": 418.95
             },
             "caution": "FX movements are hypothetical sensitivities, not forecasted exchange rates. Taxes and jewellery fees excluded."
           },
@@ -566,13 +566,13 @@
             "fxReference": 3.75,
             "fxStressPct": 0.5,
             "constantFx": {
-              "low": 432.89,
-              "middle": 443.73,
-              "high": 455.28
+              "low": 433.16,
+              "middle": 443.25,
+              "high": 454.77
             },
             "hypotheticalStress": {
-              "low": 430.73,
-              "high": 457.56
+              "low": 430.99,
+              "high": 457.04
             },
             "caution": "FX movements are hypothetical sensitivities, not forecasted exchange rates. Taxes and jewellery fees excluded."
           },
@@ -584,13 +584,13 @@
             "fxReference": 332.94728,
             "fxStressPct": 3,
             "constantFx": {
-              "low": 35231.64,
-              "middle": 36113.88,
-              "high": 37053.62
+              "low": 35253.62,
+              "middle": 36075.22,
+              "high": 37012.51
             },
             "hypotheticalStress": {
-              "low": 34174.69,
-              "high": 38165.23
+              "low": 34196.01,
+              "high": 38122.89
             },
             "caution": "FX movements are hypothetical sensitivities, not forecasted exchange rates. Taxes and jewellery fees excluded."
           },
@@ -602,13 +602,13 @@
             "fxReference": 332.94728,
             "fxStressPct": 3,
             "constantFx": {
-              "low": 38434.52,
-              "middle": 39396.96,
-              "high": 40422.13
+              "low": 38458.5,
+              "middle": 39354.79,
+              "high": 40377.28
             },
             "hypotheticalStress": {
-              "low": 37281.48,
-              "high": 41634.79
+              "low": 37304.74,
+              "high": 41588.6
             },
             "caution": "FX movements are hypothetical sensitivities, not forecasted exchange rates. Taxes and jewellery fees excluded."
           }
@@ -649,7 +649,7 @@
           },
           "scenarios": {
             "lowPct": -4.92,
-            "midPct": -0.739,
+            "midPct": -0.699,
             "highPct": 2.7
           },
           "note": "Historical matched-case frequency. Not a calibrated future probability."
@@ -661,12 +661,12 @@
           "referenceCases": 80,
           "conditionalHistoricalFrequencies": {
             "rise": 33.72,
-            "fall": 38.37,
-            "range": 27.91
+            "fall": 37.21,
+            "range": 29.07
           },
           "scenarios": {
             "lowPct": -4.678,
-            "midPct": -0.407,
+            "midPct": -0.33,
             "highPct": 3.509
           },
           "note": "Historical matched-case frequency. Not a calibrated future probability."
@@ -711,14 +711,14 @@
           "direction": "fall",
           "referenceCases": 60,
           "conditionalHistoricalFrequencies": {
-            "rise": 20.91,
-            "fall": 56.9,
-            "range": 22.19
+            "rise": 20.65,
+            "fall": 57.23,
+            "range": 22.12
           },
           "scenarios": {
-            "lowPct": -6.052,
-            "midPct": -1.72,
-            "highPct": 2.811
+            "lowPct": -6.074,
+            "midPct": -1.749,
+            "highPct": 2.775
           },
           "note": "Lognormal time-series approximation, not calibrated market odds."
         }
@@ -808,9 +808,9 @@
         "selectionNote": "Candidate chosen on earlier outcomes only; later outcomes are separated by the full forecast horizon to reduce label overlap. Minimum 35 early and 20 later checks, Brier improvement ≥ 0.025 and scenario coverage ≥ 50%."
       },
       "goldScenarioUSD": {
-        "lowUsdOz": 3516.71,
-        "midUsdOz": 3674.28,
-        "highUsdOz": 3818.76
+        "lowUsdOz": 3512.81,
+        "midUsdOz": 3673.04,
+        "highUsdOz": 3814.51
       },
       "localScenarios": {
         "available": true,
@@ -826,13 +826,13 @@
             "fxReference": 3.75,
             "fxStressPct": 0.5,
             "constantFx": {
-              "low": 388.66,
-              "middle": 406.07,
-              "high": 422.04
+              "low": 388.23,
+              "middle": 405.94,
+              "high": 421.57
             },
             "hypotheticalStress": {
-              "low": 386.72,
-              "high": 424.15
+              "low": 386.29,
+              "high": 423.68
             },
             "caution": "FX movements are hypothetical sensitivities, not forecasted exchange rates. Taxes and jewellery fees excluded."
           },
@@ -844,13 +844,13 @@
             "fxReference": 3.75,
             "fxStressPct": 0.5,
             "constantFx": {
-              "low": 423.99,
-              "middle": 442.99,
-              "high": 460.41
+              "low": 423.52,
+              "middle": 442.84,
+              "high": 459.9
             },
             "hypotheticalStress": {
-              "low": 421.87,
-              "high": 462.71
+              "low": 421.4,
+              "high": 462.2
             },
             "caution": "FX movements are hypothetical sensitivities, not forecasted exchange rates. Taxes and jewellery fees excluded."
           },
@@ -862,13 +862,13 @@
             "fxReference": 332.94728,
             "fxStressPct": 3,
             "constantFx": {
-              "low": 34507.58,
-              "middle": 36053.73,
-              "high": 37471.44
+              "low": 34469.31,
+              "middle": 36041.56,
+              "high": 37429.73
             },
             "hypotheticalStress": {
-              "low": 33472.35,
-              "high": 38595.58
+              "low": 33435.23,
+              "high": 38552.62
             },
             "caution": "FX movements are hypothetical sensitivities, not forecasted exchange rates. Taxes and jewellery fees excluded."
           },
@@ -880,13 +880,13 @@
             "fxReference": 332.94728,
             "fxStressPct": 3,
             "constantFx": {
-              "low": 37644.64,
-              "middle": 39331.34,
-              "high": 40877.93
+              "low": 37602.89,
+              "middle": 39318.07,
+              "high": 40832.44
             },
             "hypotheticalStress": {
-              "low": 36515.3,
-              "high": 42104.27
+              "low": 36474.8,
+              "high": 42057.41
             },
             "caution": "FX movements are hypothetical sensitivities, not forecasted exchange rates. Taxes and jewellery fees excluded."
           }
@@ -921,9 +921,9 @@
           "direction": "fall",
           "referenceCases": 80,
           "conditionalHistoricalFrequencies": {
-            "rise": 30.23,
+            "rise": 31.4,
             "fall": 41.86,
-            "range": 27.91
+            "range": 26.74
           },
           "scenarios": {
             "lowPct": -6.341,
@@ -938,9 +938,9 @@
           "direction": "fall",
           "referenceCases": 80,
           "conditionalHistoricalFrequencies": {
-            "rise": 31.4,
+            "rise": 32.56,
             "fall": 45.35,
-            "range": 23.26
+            "range": 22.09
           },
           "scenarios": {
             "lowPct": -6.297,
@@ -989,14 +989,14 @@
           "direction": "fall",
           "referenceCases": 60,
           "conditionalHistoricalFrequencies": {
-            "rise": 15.55,
-            "fall": 64.71,
-            "range": 19.74
+            "rise": 15.24,
+            "fall": 65.16,
+            "range": 19.6
           },
           "scenarios": {
-            "lowPct": -9.376,
-            "midPct": -3.411,
-            "highPct": 2.946
+            "lowPct": -9.422,
+            "midPct": -3.467,
+            "highPct": 2.878
           },
           "note": "Lognormal time-series approximation, not calibrated market odds."
         }
@@ -1086,9 +1086,9 @@
         "selectionNote": "Candidate chosen on earlier outcomes only; later outcomes are separated by the full forecast horizon to reduce label overlap. Minimum 35 early and 20 later checks, Brier improvement ≥ 0.025 and scenario coverage ≥ 50%."
       },
       "goldScenarioUSD": {
-        "lowUsdOz": 3456.98,
-        "midUsdOz": 3646.28,
-        "highUsdOz": 3917.56
+        "lowUsdOz": 3453.14,
+        "midUsdOz": 3642.23,
+        "highUsdOz": 3913.2
       },
       "localScenarios": {
         "available": true,
@@ -1104,13 +1104,13 @@
             "fxReference": 3.75,
             "fxStressPct": 0.5,
             "constantFx": {
-              "low": 382.06,
-              "middle": 402.98,
-              "high": 432.96
+              "low": 381.63,
+              "middle": 402.53,
+              "high": 432.48
             },
             "hypotheticalStress": {
-              "low": 380.15,
-              "high": 435.12
+              "low": 379.72,
+              "high": 434.64
             },
             "caution": "FX movements are hypothetical sensitivities, not forecasted exchange rates. Taxes and jewellery fees excluded."
           },
@@ -1122,13 +1122,13 @@
             "fxReference": 3.75,
             "fxStressPct": 0.5,
             "constantFx": {
-              "low": 416.79,
-              "middle": 439.61,
-              "high": 472.32
+              "low": 416.33,
+              "middle": 439.13,
+              "high": 471.8
             },
             "hypotheticalStress": {
-              "low": 414.71,
-              "high": 474.68
+              "low": 414.25,
+              "high": 474.16
             },
             "caution": "FX movements are hypothetical sensitivities, not forecasted exchange rates. Taxes and jewellery fees excluded."
           },
@@ -1140,13 +1140,13 @@
             "fxReference": 332.94728,
             "fxStressPct": 3,
             "constantFx": {
-              "low": 33921.48,
-              "middle": 35778.98,
-              "high": 38440.91
+              "low": 33883.8,
+              "middle": 35739.24,
+              "high": 38398.13
             },
             "hypotheticalStress": {
-              "low": 32903.84,
-              "high": 39594.14
+              "low": 32867.29,
+              "high": 39550.07
             },
             "caution": "FX movements are hypothetical sensitivities, not forecasted exchange rates. Taxes and jewellery fees excluded."
           },
@@ -1158,13 +1158,13 @@
             "fxReference": 332.94728,
             "fxStressPct": 3,
             "constantFx": {
-              "low": 37005.26,
-              "middle": 39031.62,
-              "high": 41935.54
+              "low": 36964.15,
+              "middle": 38988.26,
+              "high": 41888.86
             },
             "hypotheticalStress": {
-              "low": 35895.1,
-              "high": 43193.61
+              "low": 35855.23,
+              "high": 43145.53
             },
             "caution": "FX movements are hypothetical sensitivities, not forecasted exchange rates. Taxes and jewellery fees excluded."
           }
@@ -1212,12 +1212,12 @@
           "direction": "fall",
           "referenceCases": 80,
           "conditionalHistoricalFrequencies": {
-            "rise": 29.07,
+            "rise": 27.91,
             "fall": 39.53,
-            "range": 31.4
+            "range": 32.56
           },
           "scenarios": {
-            "lowPct": -8.509,
+            "lowPct": -8.601,
             "midPct": -1.142,
             "highPct": 9.099
           },
@@ -1230,12 +1230,12 @@
           "referenceCases": 80,
           "conditionalHistoricalFrequencies": {
             "rise": 34.88,
-            "fall": 38.37,
-            "range": 26.74
+            "fall": 39.53,
+            "range": 25.58
           },
           "scenarios": {
             "lowPct": -8.788,
-            "midPct": -0.755,
+            "midPct": -0.862,
             "highPct": 9.357
           },
           "note": "Historical matched-case frequency. Not a calibrated future probability."
@@ -1263,14 +1263,14 @@
           "direction": "fall",
           "referenceCases": 60,
           "conditionalHistoricalFrequencies": {
-            "rise": 9.25,
-            "fall": 75.48,
-            "range": 15.27
+            "rise": 8.95,
+            "fall": 76.04,
+            "range": 15.02
           },
           "scenarios": {
-            "lowPct": -15.233,
-            "midPct": -7.029,
-            "highPct": 1.968
+            "lowPct": -15.327,
+            "midPct": -7.143,
+            "highPct": 1.832
           },
           "note": "Lognormal time-series approximation, not calibrated market odds."
         }
@@ -1360,9 +1360,9 @@
         "selectionNote": "Candidate chosen on earlier outcomes only; later outcomes are separated by the full forecast horizon to reduce label overlap. Minimum 35 early and 20 later checks, Brier improvement ≥ 0.025 and scenario coverage ≥ 50%."
       },
       "goldScenarioUSD": {
-        "lowUsdOz": 3384.23,
-        "midUsdOz": 3677.49,
-        "highUsdOz": 3923.61
+        "lowUsdOz": 3380.47,
+        "midUsdOz": 3673.41,
+        "highUsdOz": 3919.25
       },
       "localScenarios": {
         "available": true,
@@ -1378,13 +1378,13 @@
             "fxReference": 3.75,
             "fxStressPct": 0.5,
             "constantFx": {
-              "low": 374.02,
-              "middle": 406.43,
-              "high": 433.63
+              "low": 373.6,
+              "middle": 405.98,
+              "high": 433.15
             },
             "hypotheticalStress": {
-              "low": 372.15,
-              "high": 435.8
+              "low": 371.73,
+              "high": 435.32
             },
             "caution": "FX movements are hypothetical sensitivities, not forecasted exchange rates. Taxes and jewellery fees excluded."
           },
@@ -1396,13 +1396,13 @@
             "fxReference": 3.75,
             "fxStressPct": 0.5,
             "constantFx": {
-              "low": 408.02,
-              "middle": 443.38,
-              "high": 473.05
+              "low": 407.57,
+              "middle": 442.89,
+              "high": 472.53
             },
             "hypotheticalStress": {
-              "low": 405.98,
-              "high": 475.42
+              "low": 405.53,
+              "high": 474.89
             },
             "caution": "FX movements are hypothetical sensitivities, not forecasted exchange rates. Taxes and jewellery fees excluded."
           },
@@ -1414,13 +1414,13 @@
             "fxReference": 332.94728,
             "fxStressPct": 3,
             "constantFx": {
-              "low": 33207.63,
-              "middle": 36085.23,
-              "high": 38500.27
+              "low": 33170.73,
+              "middle": 36045.19,
+              "high": 38457.49
             },
             "hypotheticalStress": {
-              "low": 32211.4,
-              "high": 39655.28
+              "low": 32175.61,
+              "high": 39611.21
             },
             "caution": "FX movements are hypothetical sensitivities, not forecasted exchange rates. Taxes and jewellery fees excluded."
           },
@@ -1432,13 +1432,13 @@
             "fxReference": 332.94728,
             "fxStressPct": 3,
             "constantFx": {
-              "low": 36226.5,
-              "middle": 39365.71,
-              "high": 42000.3
+              "low": 36186.25,
+              "middle": 39322.03,
+              "high": 41953.63
             },
             "hypotheticalStress": {
-              "low": 35139.71,
-              "high": 43260.31
+              "low": 35100.66,
+              "high": 43212.24
             },
             "caution": "FX movements are hypothetical sensitivities, not forecasted exchange rates. Taxes and jewellery fees excluded."
           }
@@ -1469,13 +1469,13 @@
           "direction": "rise",
           "referenceCases": 80,
           "conditionalHistoricalFrequencies": {
-            "rise": 44.19,
-            "fall": 24.42,
+            "rise": 45.35,
+            "fall": 23.26,
             "range": 31.4
           },
           "scenarios": {
-            "lowPct": -12.903,
-            "midPct": 2.56,
+            "lowPct": -12.231,
+            "midPct": 2.596,
             "highPct": 19.807
           },
           "note": "Historical matched-case frequency. Not a calibrated future probability."
@@ -1537,14 +1537,14 @@
           "direction": "fall",
           "referenceCases": 60,
           "conditionalHistoricalFrequencies": {
-            "rise": 1.96,
-            "fall": 92.32,
-            "range": 5.72
+            "rise": 1.81,
+            "fall": 92.76,
+            "range": 5.43
           },
           "scenarios": {
-            "lowPct": -31.522,
-            "midPct": -19.64,
-            "highPct": -5.697
+            "lowPct": -31.76,
+            "midPct": -19.935,
+            "highPct": -6.061
           },
           "note": "Lognormal time-series approximation, not calibrated market odds."
         }
@@ -1577,9 +1577,9 @@
         "explanation": "Not enough independent, dated observations to evaluate this horizon."
       },
       "goldScenarioUSD": {
-        "lowUsdOz": 3213.27,
-        "midUsdOz": 3783.75,
-        "highUsdOz": 4420.04
+        "lowUsdOz": 3234.46,
+        "midUsdOz": 3780.87,
+        "highUsdOz": 4415.13
       },
       "localScenarios": {
         "available": true,
@@ -1595,13 +1595,13 @@
             "fxReference": 3.75,
             "fxStressPct": 0.5,
             "constantFx": {
-              "low": 355.12,
-              "middle": 418.17,
-              "high": 488.49
+              "low": 357.47,
+              "middle": 417.85,
+              "high": 487.95
             },
             "hypotheticalStress": {
-              "low": 353.34,
-              "high": 490.93
+              "low": 355.68,
+              "high": 490.39
             },
             "caution": "FX movements are hypothetical sensitivities, not forecasted exchange rates. Taxes and jewellery fees excluded."
           },
@@ -1613,13 +1613,13 @@
             "fxReference": 3.75,
             "fxStressPct": 0.5,
             "constantFx": {
-              "low": 387.41,
-              "middle": 456.19,
-              "high": 532.9
+              "low": 389.96,
+              "middle": 455.84,
+              "high": 532.31
             },
             "hypotheticalStress": {
-              "low": 385.47,
-              "high": 535.56
+              "low": 388.01,
+              "high": 534.97
             },
             "caution": "FX movements are hypothetical sensitivities, not forecasted exchange rates. Taxes and jewellery fees excluded."
           },
@@ -1631,13 +1631,13 @@
             "fxReference": 332.94728,
             "fxStressPct": 3,
             "constantFx": {
-              "low": 31530.09,
-              "middle": 37127.9,
-              "high": 43371.47
+              "low": 31738.01,
+              "middle": 37099.64,
+              "high": 43323.29
             },
             "hypotheticalStress": {
-              "low": 30584.19,
-              "high": 44672.61
+              "low": 30785.87,
+              "high": 44622.99
             },
             "caution": "FX movements are hypothetical sensitivities, not forecasted exchange rates. Taxes and jewellery fees excluded."
           },
@@ -1649,13 +1649,13 @@
             "fxReference": 332.94728,
             "fxStressPct": 3,
             "constantFx": {
-              "low": 34396.46,
-              "middle": 40503.17,
-              "high": 47314.33
+              "low": 34623.29,
+              "middle": 40472.34,
+              "high": 47261.78
             },
             "hypotheticalStress": {
-              "low": 33364.57,
-              "high": 48733.76
+              "low": 33584.59,
+              "high": 48679.63
             },
             "caution": "FX movements are hypothetical sensitivities, not forecasted exchange rates. Taxes and jewellery fees excluded."
           }
@@ -2024,7 +2024,7 @@
       "actualReturnPct": null,
       "status": "pending",
       "verdict": null,
-      "remainingCloses": 1,
+      "remainingCloses": null,
       "frozenRange": {
         "lowUsdOz": 3614.11,
         "midUsdOz": 3683.69,
@@ -2043,7 +2043,7 @@
       "actualReturnPct": null,
       "status": "pending",
       "verdict": null,
-      "remainingCloses": 2,
+      "remainingCloses": null,
       "frozenRange": {
         "lowUsdOz": 3585,
         "midUsdOz": 3684.17,
@@ -2062,7 +2062,7 @@
       "actualReturnPct": null,
       "status": "pending",
       "verdict": null,
-      "remainingCloses": 5,
+      "remainingCloses": null,
       "frozenRange": {
         "lowUsdOz": 3517.93,
         "midUsdOz": 3666.94,
@@ -2081,7 +2081,7 @@
       "actualReturnPct": null,
       "status": "pending",
       "verdict": null,
-      "remainingCloses": 10,
+      "remainingCloses": null,
       "frozenRange": {
         "lowUsdOz": 3427.32,
         "midUsdOz": 3673.8,
@@ -2100,7 +2100,7 @@
       "actualReturnPct": null,
       "status": "pending",
       "verdict": null,
-      "remainingCloses": 21,
+      "remainingCloses": null,
       "frozenRange": {
         "lowUsdOz": 3410.98,
         "midUsdOz": 3667.72,
@@ -2119,7 +2119,7 @@
       "actualReturnPct": null,
       "status": "pending",
       "verdict": null,
-      "remainingCloses": 63,
+      "remainingCloses": null,
       "frozenRange": {
         "lowUsdOz": 3089.64,
         "midUsdOz": 3752.42,
@@ -2447,7 +2447,7 @@
     },
     {
       "label": "Technical volatility (20 sessions)",
-      "value": 35.78,
+      "value": 35.71,
       "unit": "% annualized",
       "explanation": "Historical variability, not a directional signal.",
       "asOf": "2026-11-30",
