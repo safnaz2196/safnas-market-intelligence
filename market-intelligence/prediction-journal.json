@@ -340,8 +340,12 @@
       "signal": "Down",
       "diagnosticScore": 0.3329,
       "backtestEdge": false,
-      "status": "pending",
-      "caution": "Not a calibrated rise probability or investment signal"
+      "status": "resolved",
+      "caution": "Not a calibrated rise probability or investment signal",
+      "resolvedOn": "2026-12-04",
+      "realizedReturnPct": -0.362,
+      "actualDirection": "Down",
+      "directionCorrect": true
     },
     {
       "id": "ASPI:20:2026-11-27",
@@ -459,15 +463,41 @@
       "backtestEdge": true,
       "status": "pending",
       "caution": "Not a calibrated rise probability or investment signal"
+    },
+    {
+      "id": "ASPI:5:2026-12-04",
+      "market": "ASPI",
+      "horizon": 5,
+      "observationDate": "2026-12-04",
+      "createdAt": "2026-12-04T21:07:55.688Z",
+      "baseClose": 21121.47,
+      "signal": "Down",
+      "diagnosticScore": 0.2436,
+      "backtestEdge": false,
+      "status": "pending",
+      "caution": "Not a calibrated rise probability or investment signal"
+    },
+    {
+      "id": "ASPI:20:2026-12-04",
+      "market": "ASPI",
+      "horizon": 20,
+      "observationDate": "2026-12-04",
+      "createdAt": "2026-12-04T21:07:55.688Z",
+      "baseClose": 21121.47,
+      "signal": "Indecisive",
+      "diagnosticScore": 0.5277,
+      "backtestEdge": true,
+      "status": "pending",
+      "caution": "Not a calibrated rise probability or investment signal"
     }
   ],
   "summary": {
-    "total": 32,
-    "pending": 21,
-    "resolved": 5,
-    "correct": 1,
+    "total": 34,
+    "pending": 22,
+    "resolved": 6,
+    "correct": 2,
     "wrong": 4,
-    "historicalHitRate": 20
+    "historicalHitRate": 33.3
   },
   "notice": "These post-publication outcomes only show what happened on previously logged dates; small samples and changing regimes make them unreliable for forecasting."
 }
