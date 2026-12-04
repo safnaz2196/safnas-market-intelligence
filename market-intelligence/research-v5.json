@@ -1,8 +1,8 @@
 {
   "schemaVersion": 5,
   "engineVersion": "5.3.0",
-  "generatedAt": "2026-12-04T04:36:11.447Z",
-  "sourceSnapshotAt": "2026-12-03T09:22:07.465Z",
+  "generatedAt": "2026-12-04T08:07:15.889Z",
+  "sourceSnapshotAt": "2026-12-04T08:07:11.317Z",
   "status": "research_available",
   "briefing": {
     "title": "Sri Lanka · Autonomous Market Brief",
@@ -11,8 +11,8 @@
       {
         "id": "aspi",
         "tone": "neutral",
-        "title": "ASPI decreased in the last recorded session",
-        "detail": "Verified close 21105.69 on 2026-12-02 (-0.03% versus previous close).",
+        "title": "ASPI increased in the last recorded session",
+        "detail": "Verified close 21192.71 on 2026-12-03 (+0.41% versus previous close).",
         "evidenceIds": [
           "aspi"
         ]
@@ -21,7 +21,7 @@
         "id": "avg20",
         "tone": "info",
         "title": "Historical 20-session checkpoint",
-        "detail": "The latest ASPI close is below its 20-session average of 21447.78. This does not predict future returns.",
+        "detail": "The latest ASPI close is below its 20-session average of 21480.36. This does not predict future returns.",
         "evidenceIds": [
           "aspi"
         ]
@@ -30,7 +30,7 @@
         "id": "cse-turnover",
         "tone": "info",
         "title": "Verified CSE daily market turnover",
-        "detail": "LKR 805,991,230 traded in the recorded session on 2026-12-02. This measures market activity, not market direction.",
+        "detail": "LKR 1,526,838,530 traded in the recorded session on 2026-12-03. This measures market activity, not market direction.",
         "evidenceIds": [
           "cse-turnover"
         ]
@@ -60,28 +60,28 @@
   },
   "market": {
     "status": "current",
-    "asOf": "2026-12-02",
-    "ageDays": 2,
-    "close": 21105.69,
-    "lastObservedClose": 21105.69,
-    "changePct": -0.03,
-    "average20": 21447.78,
-    "annualizedHistoricalVolatilityPct": 19.23,
+    "asOf": "2026-12-03",
+    "ageDays": 1,
+    "close": 21192.71,
+    "lastObservedClose": 21192.71,
+    "changePct": 0.41,
+    "average20": 21480.36,
+    "annualizedHistoricalVolatilityPct": 18,
     "observations": 65,
     "modelAudit": {
       "edgeDemonstrated": true,
       "audit5": true,
       "audit20": true,
-      "journalResolved": 4,
+      "journalResolved": 5,
       "notice": "Backtesting does not establish reliable future prediction."
     },
     "turnover": {
-      "valueLKR": 805991230,
-      "asOf": "2026-12-02",
+      "valueLKR": 1526838530,
+      "asOf": "2026-12-03",
       "status": "dated_observation",
       "sourceURL": "https://www.cse.lk/api/dailyMarketSummery",
-      "sharesTraded": 43252044,
-      "tradeCount": 16422,
+      "sharesTraded": 426386208,
+      "tradeCount": 14686,
       "notice": "CSE daily market equity turnover, recorded at the stated trade date. Not live streaming."
     }
   },
@@ -1536,14 +1536,14 @@
       "id": "aspi",
       "label": "ASPI dated observations · CSE",
       "url": "https://www.cse.lk/api/chartData",
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-03",
       "kind": "dated_market_observation"
     },
     {
       "id": "cse-turnover",
       "label": "Official daily CSE market turnover · LKR",
       "url": "https://www.cse.lk/api/dailyMarketSummery",
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-03",
       "kind": "dated_market_turnover"
     },
     {
@@ -2440,13 +2440,7 @@
       "No live brokerage integration"
     ],
     "sourceWarnings": [
-      "World Bank gdpGrowth: This operation was aborted",
-      "World Bank annualInflation: This operation was aborted",
-      "World Bank remittancesGDP: This operation was aborted",
-      "World Bank unemployment: This operation was aborted",
-      "World Bank currentAccountGDP: This operation was aborted",
-      "World Bank exportsGDP: This operation was aborted",
-      "macro: This operation was aborted"
+      "headlines: Publisher did not return an RSS feed"
     ],
     "verifiedCompanyQuotes": 16,
     "companyFacts": 16,
