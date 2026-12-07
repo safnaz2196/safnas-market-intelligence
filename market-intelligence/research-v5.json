@@ -1,8 +1,8 @@
 {
   "schemaVersion": 5,
   "engineVersion": "5.3.0",
-  "generatedAt": "2026-12-06T13:53:08.682Z",
-  "sourceSnapshotAt": "2026-12-06T13:52:57.023Z",
+  "generatedAt": "2026-12-07T12:00:11.620Z",
+  "sourceSnapshotAt": "2026-12-07T11:59:17.648Z",
   "status": "research_available",
   "briefing": {
     "title": "Sri Lanka · Autonomous Market Brief",
@@ -24,15 +24,6 @@
         "detail": "The latest ASPI close is below its 20-session average of 21479.92. This does not predict future returns.",
         "evidenceIds": [
           "aspi"
-        ]
-      },
-      {
-        "id": "cse-turnover",
-        "tone": "info",
-        "title": "Verified CSE daily market turnover",
-        "detail": "LKR 1,195,542,910 traded in the recorded session on 2026-12-04. This measures market activity, not market direction.",
-        "evidenceIds": [
-          "cse-turnover"
         ]
       },
       {
@@ -61,7 +52,7 @@
   "market": {
     "status": "current",
     "asOf": "2026-12-04",
-    "ageDays": 2,
+    "ageDays": 3,
     "close": 21121.47,
     "lastObservedClose": 21121.47,
     "changePct": -0.34,
@@ -76,13 +67,9 @@
       "notice": "Backtesting does not establish reliable future prediction."
     },
     "turnover": {
-      "valueLKR": 1195542910,
-      "asOf": "2026-12-04",
-      "status": "dated_observation",
-      "sourceURL": "https://www.cse.lk/api/dailyMarketSummery",
-      "sharesTraded": 96785952,
-      "tradeCount": 14049,
-      "notice": "CSE daily market equity turnover, recorded at the stated trade date. Not live streaming."
+      "status": "unavailable",
+      "asOf": null,
+      "notice": "No currently verified dated CSE turnover figure in the research source."
     }
   },
   "news": [
@@ -1540,13 +1527,6 @@
       "kind": "dated_market_observation"
     },
     {
-      "id": "cse-turnover",
-      "label": "Official daily CSE market turnover · LKR",
-      "url": "https://www.cse.lk/api/dailyMarketSummery",
-      "asOf": "2026-12-04",
-      "kind": "dated_market_turnover"
-    },
-    {
       "id": "news-1",
       "label": "Publisher headline · Sri Lanka to clarify TIN rules so only taxpayers file returns: Minister",
       "url": "https://economynext.com/sri-lanka-to-clarify-tin-rules-so-only-taxpayers-file-returns-minister-292099/",
@@ -2434,12 +2414,17 @@
     "collector": "recent",
     "indexedCompanies": 16,
     "indicativeCompanyQuotes": 16,
-    "sourceLinks": 128,
+    "sourceLinks": 127,
     "knownGaps": [
       "Current company financial statements have not been verified",
       "No live brokerage integration"
     ],
-    "sourceWarnings": [],
+    "sourceWarnings": [
+      "aspi: fetch failed",
+      "sl20: fetch failed",
+      "turnover: Official CSE daily turnover unavailable: fetch failed",
+      "headlines: Publisher did not return an RSS feed"
+    ],
     "verifiedCompanyQuotes": 16,
     "companyFacts": 16,
     "companyFilings": 16,

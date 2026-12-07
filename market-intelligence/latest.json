@@ -8,8 +8,8 @@
     "forest",
     "boost"
   ],
-  "generatedAt": "2026-12-06T13:52:57.023Z",
-  "status": "updated",
+  "generatedAt": "2026-12-07T11:59:17.648Z",
+  "status": "partial",
   "market": {
     "aspi": {
       "available": true,
@@ -285,7 +285,7 @@
         "horizon": 5,
         "asOf": "2026-12-04",
         "latest": 21121.47,
-        "ageDays": 2,
+        "ageDays": 3,
         "direction": "Downward lean",
         "upScore": 0.2436,
         "edgeDemonstrated": false,
@@ -369,7 +369,7 @@
         "horizon": 20,
         "asOf": "2026-12-04",
         "latest": 21121.47,
-        "ageDays": 2,
+        "ageDays": 3,
         "direction": "Indecisive / sideways",
         "upScore": 0.5277,
         "edgeDemonstrated": true,
@@ -456,27 +456,10 @@
       },
       "source": "CSE public website API (undocumented; availability and reuse terms may change)",
       "sourceURL": "https://www.cse.lk/api/chartData",
-      "notice": null
+      "notice": "CSE did not supply a verified sample this run. Historical archive retained; do not confuse cached data with a new observation."
     },
-    "sl20": {
-      "value": 6033.93,
-      "changePercent": 0.01,
-      "retrievedAt": "2026-12-06T13:53:01.897Z",
-      "sourceURL": "https://www.cse.lk/api/snpData",
-      "note": "Retrieved snapshot; source may not include a reliable trade date."
-    },
-    "marketSummary": {
-      "turnover": 1195542910,
-      "asOf": "2026-12-04",
-      "currency": "LKR",
-      "sharesTraded": 96785952,
-      "trades": 14049,
-      "marketScope": "CSE market",
-      "retrievedAt": "2026-12-06T13:53:02.131Z",
-      "sourceURL": "https://www.cse.lk/api/dailyMarketSummery",
-      "verifiedTradeDate": true,
-      "note": "Official CSE LKR daily equity turnover, trade date verified. Not streaming."
-    },
+    "sl20": null,
+    "marketSummary": null,
     "regime": {
       "available": true,
       "asOf": "2026-12-04",
@@ -837,8 +820,8 @@
     }
   },
   "forex": {
-    "asOf": "2026-12-06",
-    "rate": 332.72,
+    "asOf": "2026-12-07",
+    "rate": 332.88,
     "source": "Frankfurter daily FX reference",
     "sourceURL": "https://api.frankfurter.dev/v2/rates?base=USD&quotes=LKR"
   },
@@ -1227,7 +1210,7 @@
       "forex": {
         "status": "available",
         "label": "USD/LKR exchange reference",
-        "asOf": "2026-12-06"
+        "asOf": "2026-12-07"
       },
       "shares": {
         "status": "available",
@@ -1235,12 +1218,12 @@
         "asOf": null
       },
       "sl20": {
-        "status": "available",
+        "status": "unavailable",
         "label": "S&P SL20 snapshot",
         "asOf": null
       },
       "turnover": {
-        "status": "available",
+        "status": "unavailable",
         "label": "CSE market turnover",
         "asOf": null
       },
@@ -1253,74 +1236,74 @@
   },
   "sourceHealth": {
     "aspi": {
-      "status": "current",
+      "status": "cached",
       "asOf": "2026-12-04",
-      "ageDays": 2,
+      "ageDays": 3,
       "ageYears": null,
-      "lastAttemptAt": "2026-12-06T13:52:57.023Z",
+      "lastAttemptAt": "2026-12-07T11:59:17.648Z",
       "lastSuccessAt": "2026-12-06T13:52:57.023Z",
-      "failures": 0,
-      "note": "CSE daily closes validated and appended to dated archive"
+      "failures": 1,
+      "note": "fetch failed"
     },
     "macro": {
       "status": "current",
       "asOf": "2025",
       "ageDays": null,
       "ageYears": 1,
-      "lastAttemptAt": "2026-12-06T13:52:57.023Z",
-      "lastSuccessAt": "2026-12-06T13:52:57.023Z",
+      "lastAttemptAt": "2026-12-07T11:59:17.648Z",
+      "lastSuccessAt": "2026-12-07T11:59:17.648Z",
       "failures": 0,
       "note": "6 of 6 annual indicators refreshed"
     },
     "forex": {
       "status": "current",
-      "asOf": "2026-12-06",
+      "asOf": "2026-12-07",
       "ageDays": 0,
       "ageYears": null,
-      "lastAttemptAt": "2026-12-06T13:52:57.023Z",
-      "lastSuccessAt": "2026-12-06T13:52:57.023Z",
+      "lastAttemptAt": "2026-12-07T11:59:17.648Z",
+      "lastSuccessAt": "2026-12-07T11:59:17.648Z",
       "failures": 0,
       "note": "Provider response accepted"
     },
     "shares": {
       "status": "current",
       "asOf": "2026-12-04",
-      "ageDays": 2,
+      "ageDays": 3,
       "ageYears": null,
-      "lastAttemptAt": "2026-12-06T13:52:57.023Z",
-      "lastSuccessAt": "2026-12-06T13:52:57.023Z",
+      "lastAttemptAt": "2026-12-07T11:59:17.648Z",
+      "lastSuccessAt": "2026-12-07T11:59:17.648Z",
       "failures": 0,
-      "note": "Cached · 16 verified CSE last-traded shares, as of 2026-12-04. Not streaming. Direct request unavailable (HTTP 403)."
+      "note": "Cached · 16 verified CSE last-traded shares, as of 2026-12-04. Not streaming. Direct request unavailable (fetch failed)."
     },
     "sl20": {
-      "status": "retrieved_only",
+      "status": "cached",
       "asOf": "2026-12-06",
-      "ageDays": 0,
-      "ageYears": null,
-      "lastAttemptAt": "2026-12-06T13:52:57.023Z",
-      "lastSuccessAt": "2026-12-06T13:52:57.023Z",
-      "failures": 0,
-      "note": "Index snapshot retrieved; official trade date not verified"
-    },
-    "turnover": {
-      "status": "current",
-      "asOf": "2026-12-04",
-      "ageDays": 2,
-      "ageYears": null,
-      "lastAttemptAt": "2026-12-06T13:52:57.023Z",
-      "lastSuccessAt": "2026-12-06T13:52:57.023Z",
-      "failures": 0,
-      "note": "Verified CSE daily market turnover (LKR), trade date 2026-12-04. Not streaming."
-    },
-    "headlines": {
-      "status": "current",
-      "asOf": "2026-12-05",
       "ageDays": 1,
       "ageYears": null,
-      "lastAttemptAt": "2026-12-06T13:52:57.023Z",
+      "lastAttemptAt": "2026-12-07T11:59:17.648Z",
       "lastSuccessAt": "2026-12-06T13:52:57.023Z",
-      "failures": 0,
-      "note": "Provider response accepted"
+      "failures": 1,
+      "note": "fetch failed"
+    },
+    "turnover": {
+      "status": "cached",
+      "asOf": "2026-12-04",
+      "ageDays": 3,
+      "ageYears": null,
+      "lastAttemptAt": "2026-12-07T11:59:17.648Z",
+      "lastSuccessAt": "2026-12-06T13:52:57.023Z",
+      "failures": 1,
+      "note": "Official CSE daily turnover unavailable: fetch failed"
+    },
+    "headlines": {
+      "status": "cached",
+      "asOf": "2026-12-05",
+      "ageDays": 2,
+      "ageYears": null,
+      "lastAttemptAt": "2026-12-07T11:59:17.648Z",
+      "lastSuccessAt": "2026-12-06T13:52:57.023Z",
+      "failures": 1,
+      "note": "Publisher did not return an RSS feed"
     }
   },
   "learning": {
@@ -1502,12 +1485,17 @@
     "fx": "https://api.frankfurter.dev/v2/rates?base=USD&quotes=LKR",
     "sec": "https://www.sec.gov.lk/"
   },
-  "warnings": [],
+  "warnings": [
+    "aspi: fetch failed",
+    "sl20: fetch failed",
+    "turnover: Official CSE daily turnover unavailable: fetch failed",
+    "headlines: Publisher did not return an RSS feed"
+  ],
   "disclaimer": "Educational research only. Reliable data collection does not establish predictive skill or guarantee returns. No specific security is recommended.",
   "reliability": {
-    "currentSources": 6,
-    "staleSources": 0,
-    "retrievedOnlySources": 1,
+    "currentSources": 3,
+    "staleSources": 4,
+    "retrievedOnlySources": 0,
     "unavailableSources": 0,
     "totalSources": 7,
     "marketAsOf": "2026-12-04",
@@ -1517,7 +1505,7 @@
     "edgeModels": 1,
     "modelClaim": "Limited historical statistical edge — not investment advice",
     "dataLimit": "The public CSE chart endpoint supplies roughly one trailing year. Older dates require permitted, verified historical data; no synthetic backfill.",
-    "refreshedAt": "2026-12-06T13:52:57.023Z",
+    "refreshedAt": "2026-12-07T11:59:17.648Z",
     "disclaimer": "Source health is not model accuracy or probability of market growth."
   }
 }
