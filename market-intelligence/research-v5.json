@@ -1,8 +1,8 @@
 {
   "schemaVersion": 5,
   "engineVersion": "5.3.0",
-  "generatedAt": "2026-12-07T13:53:00.351Z",
-  "sourceSnapshotAt": "2026-12-07T11:59:17.648Z",
+  "generatedAt": "2026-12-08T02:29:50.818Z",
+  "sourceSnapshotAt": "2026-12-08T02:29:44.916Z",
   "status": "research_available",
   "briefing": {
     "title": "Sri Lanka · Autonomous Market Brief",
@@ -12,7 +12,7 @@
         "id": "aspi",
         "tone": "neutral",
         "title": "ASPI decreased in the last recorded session",
-        "detail": "Verified close 21121.47 on 2026-12-04 (-0.34% versus previous close).",
+        "detail": "Verified close 21021.51 on 2026-12-07 (-0.47% versus previous close).",
         "evidenceIds": [
           "aspi"
         ]
@@ -21,19 +21,29 @@
         "id": "avg20",
         "tone": "info",
         "title": "Historical 20-session checkpoint",
-        "detail": "The latest ASPI close is below its 20-session average of 21479.92. This does not predict future returns.",
+        "detail": "The latest ASPI close is below its 20-session average of 21469.01. This does not predict future returns.",
         "evidenceIds": [
           "aspi"
         ]
       },
       {
+        "id": "cse-turnover",
+        "tone": "info",
+        "title": "Verified CSE daily market turnover",
+        "detail": "LKR 922,660,740 traded in the recorded session on 2026-12-07. This measures market activity, not market direction.",
+        "evidenceIds": [
+          "cse-turnover"
+        ]
+      },
+      {
         "id": "news-topics",
         "tone": "info",
-        "title": "2 headlines matched economic research topics",
+        "title": "3 headlines matched economic research topics",
         "detail": "Topic matching identifies subjects to investigate; it cannot confirm causation or returns.",
         "evidenceIds": [
+          "news-1",
           "news-2",
-          "news-4"
+          "news-3"
         ]
       },
       {
@@ -51,62 +61,48 @@
   },
   "market": {
     "status": "current",
-    "asOf": "2026-12-04",
-    "ageDays": 3,
-    "close": 21121.47,
-    "lastObservedClose": 21121.47,
-    "changePct": -0.34,
-    "average20": 21479.92,
-    "annualizedHistoricalVolatilityPct": 15.02,
+    "asOf": "2026-12-07",
+    "ageDays": 1,
+    "close": 21021.51,
+    "lastObservedClose": 21021.51,
+    "changePct": -0.47,
+    "average20": 21469.01,
+    "annualizedHistoricalVolatilityPct": 14.98,
     "observations": 65,
     "modelAudit": {
       "edgeDemonstrated": true,
       "audit5": true,
       "audit20": true,
-      "journalResolved": 6,
+      "journalResolved": 7,
       "notice": "Backtesting does not establish reliable future prediction."
     },
     "turnover": {
-      "status": "unavailable",
-      "asOf": null,
-      "notice": "No currently verified dated CSE turnover figure in the research source."
+      "valueLKR": 922660740,
+      "asOf": "2026-12-07",
+      "status": "dated_observation",
+      "sourceURL": "https://www.cse.lk/api/dailyMarketSummery",
+      "sharesTraded": 106098376,
+      "tradeCount": 15003,
+      "notice": "CSE daily market equity turnover, recorded at the stated trade date. Not live streaming."
     }
   },
   "news": [
     {
       "id": "news-1",
-      "title": "Sri Lanka to clarify TIN rules so only taxpayers file returns: Minister",
-      "url": "https://economynext.com/sri-lanka-to-clarify-tin-rules-so-only-taxpayers-file-returns-minister-292099/",
-      "date": "2026-12-05",
+      "title": "Sri Lanka Customs outperforms revenue goal for 11th successive month in November",
+      "url": "https://economynext.com/sri-lanka-customs-outperforms-revenue-goal-for-11th-successive-month-in-november-292246/",
+      "date": "2026-12-07",
       "publisher": "EconomyNext",
-      "topics": [],
-      "impactNote": "Relevant headline recorded. Financial impact is not verified."
+      "topics": [
+        "Earnings"
+      ],
+      "impactNote": "Company results require original financial disclosures before drawing valuation conclusions."
     },
     {
       "id": "news-2",
-      "title": "Sri Lanka minister admits West Asia war caused only 2.2-pct inflation spike",
-      "url": "https://economynext.com/sri-lanka-minister-admits-west-asia-war-caused-only-2-2-pct-inflation-spike-292097/",
-      "date": "2026-12-05",
-      "publisher": "EconomyNext",
-      "topics": [
-        "Inflation"
-      ],
-      "impactNote": "Inflation may affect spending and input costs; no specific price reaction is established."
-    },
-    {
-      "id": "news-3",
-      "title": "Sri Lanka Railways’ Rs1.2trn standard-gauge plan clashes with budget documents",
-      "url": "https://economynext.com/sri-lanka-railways-rs1-2trn-standard-gauge-plan-clashes-with-budget-documents-292057/",
-      "date": "2026-12-04",
-      "publisher": "EconomyNext",
-      "topics": [],
-      "impactNote": "Relevant headline recorded. Financial impact is not verified."
-    },
-    {
-      "id": "news-4",
-      "title": "Sri Lanka rupee closes at 332.95/333.10 to US dollar spot, bond yields steady",
-      "url": "https://economynext.com/sri-lanka-rupee-closes-at-332-95-333-10-to-us-dollar-spot-bond-yields-steady-292083/",
-      "date": "2026-12-04",
+      "title": "Sri Lanka rupee closes at 333.00/10 to US dollar spot, bond yields steady",
+      "url": "https://economynext.com/sri-lanka-rupee-closes-at-333-00-10-to-us-dollar-spot-bond-yields-steady-292240/",
+      "date": "2026-12-07",
       "publisher": "EconomyNext",
       "topics": [
         "Currency"
@@ -114,28 +110,48 @@
       "impactNote": "Currency changes can affect importers, exporters and foreign-currency debts."
     },
     {
+      "id": "news-3",
+      "title": "Sri Lanka Central Bank buys US$336mn in November; over US$2bn in first 11 months",
+      "url": "https://economynext.com/sri-lanka-central-bank-buys-us336mn-in-november-over-us2bn-in-first-11-months-292238/",
+      "date": "2026-12-07",
+      "publisher": "EconomyNext",
+      "topics": [
+        "Interest rates"
+      ],
+      "impactNote": "Interest rates can affect bank margins, borrowing costs and demand; company effects are unverified."
+    },
+    {
+      "id": "news-4",
+      "title": "Sri Lanka risks scaring away graphite investors with abrupt value-addition rules, high costs: Harsha",
+      "url": "https://economynext.com/sri-lanka-risks-scaring-away-graphite-investors-with-abrupt-value-addition-rules-high-costs-harsha-292227/",
+      "date": "2026-12-07",
+      "publisher": "EconomyNext",
+      "topics": [],
+      "impactNote": "Relevant headline recorded. Financial impact is not verified."
+    },
+    {
       "id": "news-5",
-      "title": "Sri Lanka pushing farmers out of paddy fields via $88mn rice imports: MP",
-      "url": "https://economynext.com/sri-lanka-pushing-farmers-out-of-paddy-fields-via-88mn-rice-imports-mp-292054/",
-      "date": "2026-12-04",
+      "title": "Sri Lanka stocks close down 0.38-pct on Dialog, Distilleries losses",
+      "url": "https://economynext.com/sri-lanka-stocks-close-down-0-38-pct-on-dialog-distilleries-losses-292229/",
+      "date": "2026-12-07",
       "publisher": "EconomyNext",
       "topics": [],
       "impactNote": "Relevant headline recorded. Financial impact is not verified."
     },
     {
       "id": "news-6",
-      "title": "Sri Lanka stocks close down 0.18-pct, diversified financials lead turnover",
-      "url": "https://economynext.com/sri-lanka-stocks-close-down-0-18-pct-diversified-financials-lead-turnover-292063/",
-      "date": "2026-12-04",
+      "title": "Sri Lanka’s C W Mackie buys Iceman cold chain firms for Rs776mn",
+      "url": "https://economynext.com/sri-lankas-c-w-mackie-buys-iceman-cold-chain-firms-for-rs776mn-292207/",
+      "date": "2026-12-07",
       "publisher": "EconomyNext",
       "topics": [],
       "impactNote": "Relevant headline recorded. Financial impact is not verified."
     },
     {
       "id": "news-7",
-      "title": "Sri Lanka’s Lankem Developments plans rights issue to fund Kotagala acquisition",
-      "url": "https://economynext.com/sri-lankas-lankem-developments-plans-rights-issue-to-fund-kotagala-acquisition-292046/",
-      "date": "2026-12-04",
+      "title": "Sri Lanka to address labour issues in 2027: Minister",
+      "url": "https://economynext.com/sri-lanka-to-address-labour-issues-in-2027-minister-292197/",
+      "date": "2026-12-07",
       "publisher": "EconomyNext",
       "topics": [],
       "impactNote": "Relevant headline recorded. Financial impact is not verified."
@@ -164,7 +180,9 @@
         "low": 46.4,
         "marketStatus": "last traded (may be prior session)"
       },
-      "recentHeadlines": [],
+      "recentHeadlines": [
+        "news-5"
+      ],
       "fundamentals": {
         "status": "not_available",
         "reason": "Original company financial statements have not been verified by the collector."
@@ -828,7 +846,9 @@
         "low": 56,
         "marketStatus": "last traded (may be prior session)"
       },
-      "recentHeadlines": [],
+      "recentHeadlines": [
+        "news-5"
+      ],
       "fundamentals": {
         "status": "not_available",
         "reason": "Original company financial statements have not been verified by the collector."
@@ -1523,56 +1543,63 @@
       "id": "aspi",
       "label": "ASPI dated observations · CSE",
       "url": "https://www.cse.lk/api/chartData",
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "kind": "dated_market_observation"
     },
     {
+      "id": "cse-turnover",
+      "label": "Official daily CSE market turnover · LKR",
+      "url": "https://www.cse.lk/api/dailyMarketSummery",
+      "asOf": "2026-12-07",
+      "kind": "dated_market_turnover"
+    },
+    {
       "id": "news-1",
-      "label": "Publisher headline · Sri Lanka to clarify TIN rules so only taxpayers file returns: Minister",
-      "url": "https://economynext.com/sri-lanka-to-clarify-tin-rules-so-only-taxpayers-file-returns-minister-292099/",
-      "asOf": "2026-12-05",
+      "label": "Publisher headline · Sri Lanka Customs outperforms revenue goal for 11th successive month in November",
+      "url": "https://economynext.com/sri-lanka-customs-outperforms-revenue-goal-for-11th-successive-month-in-november-292246/",
+      "asOf": "2026-12-07",
       "kind": "dated_headline"
     },
     {
       "id": "news-2",
-      "label": "Publisher headline · Sri Lanka minister admits West Asia war caused only 2.2-pct inflation spike",
-      "url": "https://economynext.com/sri-lanka-minister-admits-west-asia-war-caused-only-2-2-pct-inflation-spike-292097/",
-      "asOf": "2026-12-05",
+      "label": "Publisher headline · Sri Lanka rupee closes at 333.00/10 to US dollar spot, bond yields steady",
+      "url": "https://economynext.com/sri-lanka-rupee-closes-at-333-00-10-to-us-dollar-spot-bond-yields-steady-292240/",
+      "asOf": "2026-12-07",
       "kind": "dated_headline"
     },
     {
       "id": "news-3",
-      "label": "Publisher headline · Sri Lanka Railways’ Rs1.2trn standard-gauge plan clashes with budget documents",
-      "url": "https://economynext.com/sri-lanka-railways-rs1-2trn-standard-gauge-plan-clashes-with-budget-documents-292057/",
-      "asOf": "2026-12-04",
+      "label": "Publisher headline · Sri Lanka Central Bank buys US$336mn in November; over US$2bn in first 11 months",
+      "url": "https://economynext.com/sri-lanka-central-bank-buys-us336mn-in-november-over-us2bn-in-first-11-months-292238/",
+      "asOf": "2026-12-07",
       "kind": "dated_headline"
     },
     {
       "id": "news-4",
-      "label": "Publisher headline · Sri Lanka rupee closes at 332.95/333.10 to US dollar spot, bond yields steady",
-      "url": "https://economynext.com/sri-lanka-rupee-closes-at-332-95-333-10-to-us-dollar-spot-bond-yields-steady-292083/",
-      "asOf": "2026-12-04",
+      "label": "Publisher headline · Sri Lanka risks scaring away graphite investors with abrupt value-addition rules, high cos",
+      "url": "https://economynext.com/sri-lanka-risks-scaring-away-graphite-investors-with-abrupt-value-addition-rules-high-costs-harsha-292227/",
+      "asOf": "2026-12-07",
       "kind": "dated_headline"
     },
     {
       "id": "news-5",
-      "label": "Publisher headline · Sri Lanka pushing farmers out of paddy fields via $88mn rice imports: MP",
-      "url": "https://economynext.com/sri-lanka-pushing-farmers-out-of-paddy-fields-via-88mn-rice-imports-mp-292054/",
-      "asOf": "2026-12-04",
+      "label": "Publisher headline · Sri Lanka stocks close down 0.38-pct on Dialog, Distilleries losses",
+      "url": "https://economynext.com/sri-lanka-stocks-close-down-0-38-pct-on-dialog-distilleries-losses-292229/",
+      "asOf": "2026-12-07",
       "kind": "dated_headline"
     },
     {
       "id": "news-6",
-      "label": "Publisher headline · Sri Lanka stocks close down 0.18-pct, diversified financials lead turnover",
-      "url": "https://economynext.com/sri-lanka-stocks-close-down-0-18-pct-diversified-financials-lead-turnover-292063/",
-      "asOf": "2026-12-04",
+      "label": "Publisher headline · Sri Lanka’s C W Mackie buys Iceman cold chain firms for Rs776mn",
+      "url": "https://economynext.com/sri-lankas-c-w-mackie-buys-iceman-cold-chain-firms-for-rs776mn-292207/",
+      "asOf": "2026-12-07",
       "kind": "dated_headline"
     },
     {
       "id": "news-7",
-      "label": "Publisher headline · Sri Lanka’s Lankem Developments plans rights issue to fund Kotagala acquisition",
-      "url": "https://economynext.com/sri-lankas-lankem-developments-plans-rights-issue-to-fund-kotagala-acquisition-292046/",
-      "asOf": "2026-12-04",
+      "label": "Publisher headline · Sri Lanka to address labour issues in 2027: Minister",
+      "url": "https://economynext.com/sri-lanka-to-address-labour-issues-in-2027-minister-292197/",
+      "asOf": "2026-12-07",
       "kind": "dated_headline"
     },
     {
@@ -2414,17 +2441,12 @@
     "collector": "recent",
     "indexedCompanies": 16,
     "indicativeCompanyQuotes": 16,
-    "sourceLinks": 127,
+    "sourceLinks": 128,
     "knownGaps": [
       "Current company financial statements have not been verified",
       "No live brokerage integration"
     ],
-    "sourceWarnings": [
-      "aspi: fetch failed",
-      "sl20: fetch failed",
-      "turnover: Official CSE daily turnover unavailable: fetch failed",
-      "headlines: Publisher did not return an RSS feed"
-    ],
+    "sourceWarnings": [],
     "verifiedCompanyQuotes": 16,
     "companyFacts": 16,
     "companyFilings": 16,
