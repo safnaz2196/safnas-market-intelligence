@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "version": "5.4",
-  "generatedAt": "2026-12-19T14:03:12.126Z",
+  "generatedAt": "2026-12-19T18:19:33.163Z",
   "status": "observed",
   "dateSemantics": "Approximate calendar windows, never a guaranteed date",
   "current": {
     "usdOz": 3657.75,
-    "asOf": "2026-12-19T14:03:11Z",
+    "asOf": "2026-12-19T18:19:11Z",
     "source": "https://api.gold-api.com/price/XAU",
     "historical": false,
     "fx": {
@@ -784,12 +784,23 @@
       "interpretation": "Historical fluctuation indicates how wide forecast scenarios may be. It is not a probability of loss.",
       "source": "https://xaus.com/api/v1/history",
       "asOf": "2026-12-18"
+    },
+    {
+      "title": "U.S. 10-year inflation-adjusted yield",
+      "measurement": "+0.06 percentage points (5 observations)",
+      "interpretation": "Real yields increased; often a headwind for non-yielding gold, not a certain effect.",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-05-01",
+      "asOf": "2026-12-17"
     }
   ],
   "macro": [
     {
       "name": "U.S. 10-year inflation-adjusted yield",
-      "available": false,
+      "available": true,
+      "asOf": "2026-12-17",
+      "last": 2.86,
+      "change5": 0.06,
+      "unit": "percentage points",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-05-01"
     },
     {
@@ -940,7 +951,7 @@
       "schemaVersion": 1,
       "version": "5.8",
       "engine": "adaptive_four_model_causal_research",
-      "generatedAt": "2026-12-19T14:03:12.126Z",
+      "generatedAt": "2026-12-19T18:19:33.163Z",
       "historyAsOf": "2026-12-18",
       "referenceUsdOz": 3657.53,
       "historyCount": 900,
@@ -1988,12 +1999,12 @@
     "ultra": {
       "version": "6.0",
       "status": "research_available",
-      "generatedAt": "2026-12-19T14:03:12.126Z",
+      "generatedAt": "2026-12-19T18:19:33.163Z",
       "url": "https://raw.githubusercontent.com/safnaz2196/safnas-market-intelligence/main/market-intelligence/gold-ultra-v60.json"
     },
     "professional": {
       "version": "5.9",
-      "generatedAt": "2026-12-19T14:03:12.126Z",
+      "generatedAt": "2026-12-19T18:19:33.163Z",
       "status": "research_available",
       "summary": {
         "modelsCompared": 5,
@@ -2535,7 +2546,7 @@
     },
     "predictionHistory": {
       "version": "5.7",
-      "generatedAt": "2026-12-19T14:03:12.126Z",
+      "generatedAt": "2026-12-19T18:19:33.163Z",
       "url": "https://raw.githubusercontent.com/safnaz2196/safnas-market-intelligence/main/market-intelligence/gold-prediction-history-v57.json",
       "recent": [
         {
@@ -3853,7 +3864,7 @@
     "kind": "evidence_based_research_not_live_prediction",
     "classification": "mixed",
     "bullishDrivers": 1,
-    "bearishDrivers": 1,
+    "bearishDrivers": 2,
     "sourceSignals": [
       {
         "key": "Five-session momentum",
@@ -3876,12 +3887,22 @@
         "rawSign": 1
       },
       {
+        "key": "U.S. real yields",
+        "measurement": "+0.06 percentage points in 5 observations",
+        "pressure": "down",
+        "weight": 1,
+        "explanation": "Higher real yields can increase the opportunity cost of holding non-yielding gold; not a mechanical price rule.",
+        "asOf": "2026-12-17",
+        "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-05-01",
+        "rawSign": -1
+      },
+      {
         "key": "Latest spot vs last historical close",
         "measurement": "+0.006%",
         "pressure": "neutral",
         "weight": 0.55,
         "explanation": "Intraday spot versus the most recent dated close, which may reflect different quote conventions.",
-        "asOf": "2026-12-19T14:03:11Z",
+        "asOf": "2026-12-19T18:19:11Z",
         "source": "https://api.gold-api.com/price/XAU",
         "rawSign": 0
       }
@@ -3894,6 +3915,14 @@
         "explanation": "Recent gold momentum can persist or reverse; this is not a future return estimate.",
         "asOf": "2026-12-18",
         "source": "https://xaus.com/api/v1/history"
+      },
+      {
+        "direction": "down",
+        "title": "U.S. real yields",
+        "evidence": "+0.06 percentage points in 5 observations",
+        "explanation": "Higher real yields can increase the opportunity cost of holding non-yielding gold; not a mechanical price rule.",
+        "asOf": "2026-12-17",
+        "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-05-01"
       },
       {
         "direction": "up",
@@ -3987,7 +4016,7 @@
       "A 3/7/14/30-day window is a rough calendar period, not a precise event date.",
       "SAR/LKR outcomes also depend on currency rates; spot and local jewellery prices can differ."
     ],
-    "evaluatedAt": "2026-12-19T14:03:12.126Z"
+    "evaluatedAt": "2026-12-19T18:19:33.163Z"
   },
   "overallCaution": "Forecasts are statistical scenarios based on past observations, not predictions of an exact price or date. If model calibration does not outperform a historical baseline, no predictive edge is claimed. FX changes can alter SAR and LKR outcomes.",
   "sources": [
@@ -4018,7 +4047,6 @@
   ],
   "alertsNotice": "Directional outlook is not a trading instruction. Jewellery charges and retail margins excluded.",
   "warnings": [
-    "U.S. 10-year inflation-adjusted yield: HTTP 403",
     "Broad U.S. dollar index: HTTP 403"
   ]
 }

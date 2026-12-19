@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "version": "6.0",
-  "generatedAt": "2026-12-19T14:03:12.126Z",
+  "generatedAt": "2026-12-19T18:19:33.163Z",
   "status": "research_available",
   "brand": "Safnas Finance v6.0 · Ultra Autonomous Gold Intelligence",
   "latestReference": {
     "usdOz": 3657.75,
-    "asOf": "2026-12-19T14:03:11Z",
+    "asOf": "2026-12-19T18:19:11Z",
     "source": "https://api.gold-api.com/price/XAU",
     "goldHistoryAsOf": "2026-12-18",
     "fxAsOf": "2026-12-19T00:02:31.000Z",
@@ -31,27 +31,27 @@
   },
   "sourceIntegrity": {
     "spot": {
-      "observedAt": "2026-12-19T14:03:11Z",
+      "observedAt": "2026-12-19T18:19:11Z",
       "ageHours": 0,
       "status": "recent"
     },
     "fx": {
       "observedAt": "2026-12-19T00:02:31.000Z",
-      "ageHours": 14,
+      "ageHours": 18.3,
       "status": "recent"
     },
     "history": {
       "observedAt": "2026-12-18T00:00:00Z",
-      "ageHours": 38.1,
+      "ageHours": 42.3,
       "status": "recent"
     },
     "cftc": "dated_weekly",
-    "macroObservations": 1,
+    "macroObservations": 2,
     "news": "not_verified",
     "priceComparison": {
       "status": "consistent",
       "discrepancyPct": 0,
-      "comparedAt": "2026-12-19T14:03:12.126Z",
+      "comparedAt": "2026-12-19T18:19:33.163Z",
       "providers": [
         "https://api.gold-api.com/price/XAU",
         "https://xaus.com/api/v1/spot?compact=1"
@@ -2415,6 +2415,15 @@
     }
   ],
   "evidence": [
+    {
+      "label": "U.S. 10-year inflation-adjusted yield",
+      "change5": 0.06,
+      "unit": "percentage points",
+      "directionalContext": "potential_headwind",
+      "asOf": "2026-12-17",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-05-01",
+      "explanation": "Higher real yields often make non-yielding gold less attractive; this is not a deterministic rule."
+    },
     {
       "label": "CFTC managed-money positioning",
       "change5": -719,
