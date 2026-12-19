@@ -1,142 +1,1253 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T16:23:32.090Z",
-  "status": "limited",
+  "generatedAt": "2026-12-19T10:10:44.050Z",
+  "status": "observed",
   "source": "Colombo Stock Exchange public market and document endpoints",
   "sources": {
-    "tradeSummary": "unavailable",
-    "getFinancialAnnouncement": "unavailable",
-    "companyInfoSummery": "unavailable",
-    "financials": "limited"
+    "tradeSummary": "ok",
+    "getFinancialAnnouncement": "ok",
+    "companyInfoSummery": "ok",
+    "financials": "ok"
   },
-  "issues": [
-    "tradeSummary: This operation was aborted",
-    "getFinancialAnnouncement: This operation was aborted",
-    "companyInfoSummery: This operation was aborted",
-    "financials DIAL.N0000: This operation was aborted",
-    "financials COMB.N0000: This operation was aborted",
-    "financials JKH.N0000: This operation was aborted",
-    "financials HNB.N0000: This operation was aborted",
-    "financials SAMP.N0000: This operation was aborted"
-  ],
+  "issues": [],
   "coverage": {
     "universe": 16,
-    "quotes": 0,
-    "companyFacts": 0,
-    "filingCompanies": 0
+    "quotes": 16,
+    "companyFacts": 16,
+    "filingCompanies": 16
   },
   "companies": {
     "DIAL.N0000": {
       "ticker": "DIAL.N0000",
-      "quote": null,
-      "facts": null,
-      "filings": [],
-      "dataAsOf": "2026-12-18T16:23:32.090Z"
+      "quote": {
+        "value": 46,
+        "currency": "LKR",
+        "asOf": "2026-12-18",
+        "verifiedTradeDate": true,
+        "retrievedAt": "2026-12-19T10:10:44.050Z",
+        "sourceUrl": "https://www.cse.lk/api/tradeSummary",
+        "source": "CSE trade summary",
+        "previousClose": 43.5,
+        "changePct": 5.747,
+        "volume": 436025,
+        "trades": 469,
+        "turnoverLKR": 20227929.1,
+        "marketCapLKR": 423215409724,
+        "high": 47.5,
+        "low": 45.9,
+        "marketStatus": "last traded (may be prior session)"
+      },
+      "facts": {
+        "high52Week": 50.5,
+        "low52Week": 28.9,
+        "isin": "LK0348N00009",
+        "sharesIssued": 9200334994,
+        "marketCapLKR": 423215409724,
+        "betaASPI": 2.2778172,
+        "reportedLastTradedPrice": 46,
+        "sourceUrl": "https://www.cse.lk/api/companyInfoSummery",
+        "retrievedAt": "2026-12-19T10:10:46.014Z"
+      },
+      "filings": [
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th September 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/389_1794357715420.pdf",
+          "published": "2026-11-11",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th June 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/389_1786711190916.pdf",
+          "published": "2026-08-14",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/389_1778806312518.pdf",
+          "published": "2026-05-15",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st December 2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/389_1770376219559.pdf",
+          "published": "2026-02-06",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report as at 31st December 2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/389_1779181920569.pdf",
+          "published": "2026-05-19",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report - 2024",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/389_1747616410421.pdf",
+          "published": "2025-05-19",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        }
+      ],
+      "dataAsOf": "2026-12-19T10:10:44.050Z"
     },
     "COMB.N0000": {
       "ticker": "COMB.N0000",
-      "quote": null,
-      "facts": null,
-      "filings": [],
-      "dataAsOf": "2026-12-18T16:23:32.090Z"
+      "quote": {
+        "value": 208.75,
+        "currency": "LKR",
+        "asOf": "2026-12-18",
+        "verifiedTradeDate": true,
+        "retrievedAt": "2026-12-19T10:10:44.050Z",
+        "sourceUrl": "https://www.cse.lk/api/tradeSummary",
+        "source": "CSE trade summary",
+        "previousClose": 210,
+        "changePct": -0.595,
+        "volume": 155980,
+        "trades": 324,
+        "turnoverLKR": 32599306.25,
+        "marketCapLKR": 325247646691.25,
+        "high": 210,
+        "low": 208.5,
+        "marketStatus": "last traded (may be prior session)"
+      },
+      "facts": {
+        "high52Week": 235.25,
+        "low52Week": 189,
+        "isin": "LK0053N00005",
+        "sharesIssued": 1558072559,
+        "marketCapLKR": 325247646691.25,
+        "betaASPI": 0.77888024,
+        "reportedLastTradedPrice": 208.75,
+        "sourceUrl": "https://www.cse.lk/api/companyInfoSummery",
+        "retrievedAt": "2026-12-19T10:10:46.193Z"
+      },
+      "filings": [
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th September 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/369_1794482282493.pdf",
+          "published": "2026-11-12",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th June 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/369_1786618965674.pdf",
+          "published": "2026-08-13",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/369_1778755847521.pdf",
+          "published": "2026-05-14",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st December 2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/369_1772101323577..pdf",
+          "published": "2026-02-26",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report as at 31st December 2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/369_1773048532050.pdf",
+          "published": "2026-03-09",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Commercial Bank of Ceylon PLC - Annual Report 2024",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/369_1741169817422.pdf",
+          "published": "2025-03-05",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        }
+      ],
+      "dataAsOf": "2026-12-19T10:10:44.050Z"
     },
     "JKH.N0000": {
       "ticker": "JKH.N0000",
-      "quote": null,
-      "facts": null,
-      "filings": [],
-      "dataAsOf": "2026-12-18T16:23:32.090Z"
+      "quote": {
+        "value": 19.7,
+        "currency": "LKR",
+        "asOf": "2026-12-18",
+        "verifiedTradeDate": true,
+        "retrievedAt": "2026-12-19T10:10:44.050Z",
+        "sourceUrl": "https://www.cse.lk/api/tradeSummary",
+        "source": "CSE trade summary",
+        "previousClose": 19.5,
+        "changePct": 1.026,
+        "volume": 2925998,
+        "trades": 334,
+        "turnoverLKR": 57502572.9,
+        "marketCapLKR": 349520592562.3,
+        "high": 19.8,
+        "low": 19.5,
+        "marketStatus": "last traded (may be prior session)"
+      },
+      "facts": {
+        "high52Week": 23.4,
+        "low52Week": 17.5,
+        "isin": "LK0092N00003",
+        "sharesIssued": 17742162059,
+        "marketCapLKR": 349520592562.3,
+        "betaASPI": 0.49539334,
+        "reportedLastTradedPrice": 19.7,
+        "sourceUrl": "https://www.cse.lk/api/companyInfoSummery",
+        "retrievedAt": "2026-12-19T10:10:46.374Z"
+      },
+      "filings": [
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th September 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/508_1793696900421.pdf",
+          "published": "2026-11-03",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th June 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/508_1785229278745.pdf",
+          "published": "2026-07-28",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/508_1779789322176.pdf",
+          "published": "2026-05-26",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st December 2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/508_1769593842069.pdf",
+          "published": "2026-01-28",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report as at 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/508_1779789508055.pdf",
+          "published": "2026-05-26",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report 2024/25",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/508_1748344127576.pdf",
+          "published": "2025-05-27",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        }
+      ],
+      "dataAsOf": "2026-12-19T10:10:44.050Z"
     },
     "HNB.N0000": {
       "ticker": "HNB.N0000",
-      "quote": null,
-      "facts": null,
-      "filings": [],
-      "dataAsOf": "2026-12-18T16:23:32.090Z"
+      "quote": {
+        "value": 396.75,
+        "currency": "LKR",
+        "asOf": "2026-12-18",
+        "verifiedTradeDate": true,
+        "retrievedAt": "2026-12-19T10:10:44.050Z",
+        "sourceUrl": "https://www.cse.lk/api/tradeSummary",
+        "source": "CSE trade summary",
+        "previousClose": 398.75,
+        "changePct": -0.502,
+        "volume": 69984,
+        "trades": 94,
+        "turnoverLKR": 27681890.5,
+        "marketCapLKR": 182591562915,
+        "high": 399,
+        "low": 395,
+        "marketStatus": "last traded (may be prior session)"
+      },
+      "facts": {
+        "high52Week": 460,
+        "low52Week": 366.75,
+        "isin": "LK0078N00002",
+        "sharesIssued": 460218180,
+        "marketCapLKR": 182591562915,
+        "betaASPI": 0.49681076,
+        "reportedLastTradedPrice": 396.75,
+        "sourceUrl": "https://www.cse.lk/api/companyInfoSummery",
+        "retrievedAt": "2026-12-19T10:10:46.607Z"
+      },
+      "filings": [
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th September 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/373_1794482029963.pdf",
+          "published": "2026-11-12",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th June 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/373_1786545582269.pdf",
+          "published": "2026-08-12",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/373_1778641080164.03.2026.pdf",
+          "published": "2026-05-13",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st December 2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/373_1772043617003.pdf",
+          "published": "2026-02-25",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report as at 31st December 2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/373_1773025115363.pdf",
+          "published": "2026-03-09",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report 2024",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/373_1740970516193.pdf",
+          "published": "2025-03-03",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        }
+      ],
+      "dataAsOf": "2026-12-19T10:10:44.050Z"
     },
     "SAMP.N0000": {
       "ticker": "SAMP.N0000",
-      "quote": null,
-      "facts": null,
-      "filings": [],
-      "dataAsOf": "2026-12-18T16:23:32.090Z"
+      "quote": {
+        "value": 149.75,
+        "currency": "LKR",
+        "asOf": "2026-12-18",
+        "verifiedTradeDate": true,
+        "retrievedAt": "2026-12-19T10:10:44.050Z",
+        "sourceUrl": "https://www.cse.lk/api/tradeSummary",
+        "source": "CSE trade summary",
+        "previousClose": 150,
+        "changePct": -0.167,
+        "volume": 279616,
+        "trades": 496,
+        "turnoverLKR": 41851287.5,
+        "marketCapLKR": 175611938810,
+        "high": 150.25,
+        "low": 149.25,
+        "marketStatus": "last traded (may be prior session)"
+      },
+      "facts": {
+        "high52Week": 167,
+        "low52Week": 135.5,
+        "isin": "LK0090N00007",
+        "sharesIssued": 1172700760,
+        "marketCapLKR": 175611938810,
+        "betaASPI": 0.6250886,
+        "reportedLastTradedPrice": 149.75,
+        "sourceUrl": "https://www.cse.lk/api/companyInfoSummery",
+        "retrievedAt": "2026-12-19T10:10:46.785Z"
+      },
+      "filings": [
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th September 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/431_1794454440094.09.2026.pdf",
+          "published": "2026-11-12",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th June 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/431_1786590688111.06.2026.pdf",
+          "published": "2026-08-13",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/431_1778641511402.03.2026.pdf",
+          "published": "2026-05-13",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st December 2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/431_1771556319859.12.2025.pdf",
+          "published": "2026-02-20",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report as at 31st December 2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/431_1772616197661.pdf",
+          "published": "2026-03-04",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Sampath Bank PLC - Annual Report 2024",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/431_1741079000854.pdf",
+          "published": "2025-03-04",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        }
+      ],
+      "dataAsOf": "2026-12-19T10:10:44.050Z"
     },
     "HAYL.N0000": {
       "ticker": "HAYL.N0000",
-      "quote": null,
-      "facts": null,
-      "filings": [],
-      "dataAsOf": "2026-12-18T16:23:32.090Z"
+      "quote": {
+        "value": 228,
+        "currency": "LKR",
+        "asOf": "2026-12-18",
+        "verifiedTradeDate": true,
+        "retrievedAt": "2026-12-19T10:10:44.050Z",
+        "sourceUrl": "https://www.cse.lk/api/tradeSummary",
+        "source": "CSE trade summary",
+        "previousClose": 228.75,
+        "changePct": -0.328,
+        "volume": 9748,
+        "trades": 98,
+        "turnoverLKR": 2225885.75,
+        "marketCapLKR": 181260000000,
+        "high": 229,
+        "low": 227.5,
+        "marketStatus": "last traded (may be prior session)"
+      },
+      "facts": {
+        "high52Week": 260,
+        "low52Week": 192,
+        "isin": "LK0080N00008",
+        "sharesIssued": 795000000,
+        "marketCapLKR": 181260000000,
+        "betaASPI": 1.1743444,
+        "reportedLastTradedPrice": 228,
+        "sourceUrl": "https://www.cse.lk/api/companyInfoSummery",
+        "retrievedAt": "2026-12-19T10:10:47.017Z"
+      },
+      "filings": [
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/505_1780049993256.pdf",
+          "published": "2026-05-29",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st December 2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/505_1770981101413.pdf",
+          "published": "2026-02-13",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th September 2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/505_1763033631888.pdf",
+          "published": "2025-11-13",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Quarterly Financial Report as of 30-06-2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/505_1755084544777.pdf",
+          "published": "2025-08-13",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report as at 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/505_1781001333201.pdf",
+          "published": "2026-06-09",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report 2024/25",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/505_1749126315503.pdf",
+          "published": "2025-06-05",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        }
+      ],
+      "dataAsOf": "2026-12-19T10:10:44.050Z"
     },
     "LOLC.N0000": {
       "ticker": "LOLC.N0000",
-      "quote": null,
-      "facts": null,
-      "filings": [],
-      "dataAsOf": "2026-12-18T16:23:32.090Z"
+      "quote": {
+        "value": 399.25,
+        "currency": "LKR",
+        "asOf": "2026-12-18",
+        "verifiedTradeDate": true,
+        "retrievedAt": "2026-12-19T10:10:44.050Z",
+        "sourceUrl": "https://www.cse.lk/api/tradeSummary",
+        "source": "CSE trade summary",
+        "previousClose": 400.25,
+        "changePct": -0.25,
+        "volume": 8260,
+        "trades": 38,
+        "turnoverLKR": 3297210.75,
+        "marketCapLKR": 189723600000,
+        "high": 406.25,
+        "low": 395,
+        "marketStatus": "last traded (may be prior session)"
+      },
+      "facts": {
+        "high52Week": 640,
+        "low52Week": 370,
+        "isin": "LK0113N00007",
+        "sharesIssued": 475200000,
+        "marketCapLKR": 189723600000,
+        "betaASPI": 0.5627215,
+        "reportedLastTradedPrice": 399.25,
+        "sourceUrl": "https://www.cse.lk/api/companyInfoSummery",
+        "retrievedAt": "2026-12-19T10:10:47.252Z"
+      },
+      "filings": [
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th September 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/378_1794560701447.pdf",
+          "published": "2026-11-13",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th June 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/378_1786706486801.pdf",
+          "published": "2026-08-14",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/378_1780052093611.pdf",
+          "published": "2026-05-29",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st December 2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/378_1770978545915.pdf",
+          "published": "2026-02-13",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report as at 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/378_1787926564135.pdf",
+          "published": "2026-08-28",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "ANNUAL REPORT FOR 2024/2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/378_1756693895745.pdf",
+          "published": "2025-09-01",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        }
+      ],
+      "dataAsOf": "2026-12-19T10:10:44.050Z"
     },
     "CTC.N0000": {
       "ticker": "CTC.N0000",
-      "quote": null,
-      "facts": null,
-      "filings": [],
-      "dataAsOf": "2026-12-18T16:23:32.090Z"
+      "quote": {
+        "value": 1838.25,
+        "currency": "LKR",
+        "asOf": "2026-12-18",
+        "verifiedTradeDate": true,
+        "retrievedAt": "2026-12-19T10:10:44.050Z",
+        "sourceUrl": "https://www.cse.lk/api/tradeSummary",
+        "source": "CSE trade summary",
+        "previousClose": 1838.75,
+        "changePct": -0.027,
+        "volume": 494,
+        "trades": 39,
+        "turnoverLKR": 908242.5,
+        "marketCapLKR": 344347885275.75,
+        "high": 1839,
+        "low": 1837,
+        "marketStatus": "last traded (may be prior session)"
+      },
+      "facts": {
+        "high52Week": 1849,
+        "low52Week": 1654.75,
+        "isin": "LK0042N00008",
+        "sharesIssued": 187323751,
+        "marketCapLKR": 344347885275.75,
+        "betaASPI": 0.12260808,
+        "reportedLastTradedPrice": 1838.25,
+        "sourceUrl": "https://www.cse.lk/api/companyInfoSummery",
+        "retrievedAt": "2026-12-19T10:10:47.482Z"
+      },
+      "filings": [
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th September 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/460_1794480547018.pdf",
+          "published": "2026-11-12",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th June 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/460_1786619524644.pdf",
+          "published": "2026-08-13",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/460_1778579951697.pdf",
+          "published": "2026-05-12",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st December 2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/460_1771414435824.pdf",
+          "published": "2026-02-18",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report as at 31st December 2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/460_1776699315164.pdf",
+          "published": "2026-04-20",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report 2024",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/460_1745319496525.pdf",
+          "published": "2025-04-22",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        }
+      ],
+      "dataAsOf": "2026-12-19T10:10:44.050Z"
     },
     "DIST.N0000": {
       "ticker": "DIST.N0000",
-      "quote": null,
-      "facts": null,
-      "filings": [],
-      "dataAsOf": "2026-12-18T16:23:32.090Z"
+      "quote": {
+        "value": 54.5,
+        "currency": "LKR",
+        "asOf": "2026-12-18",
+        "verifiedTradeDate": true,
+        "retrievedAt": "2026-12-19T10:10:44.050Z",
+        "sourceUrl": "https://www.cse.lk/api/tradeSummary",
+        "source": "CSE trade summary",
+        "previousClose": 55.6,
+        "changePct": -1.978,
+        "volume": 45855,
+        "trades": 165,
+        "turnoverLKR": 2514617,
+        "marketCapLKR": 250700000000,
+        "high": 55.8,
+        "low": 54.5,
+        "marketStatus": "last traded (may be prior session)"
+      },
+      "facts": {
+        "high52Week": 64.1,
+        "low52Week": 49.2,
+        "isin": "LK0191N00003",
+        "sharesIssued": 4600000000,
+        "marketCapLKR": 250700000000,
+        "betaASPI": 0.7250177,
+        "reportedLastTradedPrice": 54.5,
+        "sourceUrl": "https://www.cse.lk/api/companyInfoSummery",
+        "retrievedAt": "2026-12-19T10:10:47.712Z"
+      },
+      "filings": [
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th September 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/463_1794563209116.pdf",
+          "published": "2026-11-13",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th June 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/463_1786620025048.pdf",
+          "published": "2026-08-13",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/463_1780048096643.pdf",
+          "published": "2026-05-29",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st December 2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/463_1770977117978.pdf",
+          "published": "2026-02-13",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report as at 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/463_1787194928516.pdf",
+          "published": "2026-08-20",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report 2024/2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/463_1756462545322.pdf",
+          "published": "2025-08-29",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        }
+      ],
+      "dataAsOf": "2026-12-19T10:10:44.050Z"
     },
     "MELS.N0000": {
       "ticker": "MELS.N0000",
-      "quote": null,
-      "facts": null,
-      "filings": [],
-      "dataAsOf": "2026-12-18T16:23:32.090Z"
+      "quote": {
+        "value": 190,
+        "currency": "LKR",
+        "asOf": "2026-12-18",
+        "verifiedTradeDate": true,
+        "retrievedAt": "2026-12-19T10:10:44.050Z",
+        "sourceUrl": "https://www.cse.lk/api/tradeSummary",
+        "source": "CSE trade summary",
+        "previousClose": 190,
+        "changePct": 0,
+        "volume": 3497,
+        "trades": 30,
+        "turnoverLKR": 666212.75,
+        "marketCapLKR": 221425443680,
+        "high": 192,
+        "low": 190,
+        "marketStatus": "last traded (may be prior session)"
+      },
+      "facts": {
+        "high52Week": 196,
+        "low52Week": 158.5,
+        "isin": "LK0450N00003",
+        "sharesIssued": 1165397072,
+        "marketCapLKR": 221425443680,
+        "betaASPI": 0.9170801,
+        "reportedLastTradedPrice": 190,
+        "sourceUrl": "https://www.cse.lk/api/companyInfoSummery",
+        "retrievedAt": "2026-12-19T10:10:47.894Z"
+      },
+      "filings": [
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th September 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/1507_1794566141429.pdf",
+          "published": "2026-11-13",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th June 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/1507_1786698642831.pdf",
+          "published": "2026-08-14",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/1507_1780048352131.pdf",
+          "published": "2026-05-29",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st December 2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/1507_1770975740657.pdf",
+          "published": "2026-02-13",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report as at 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/1507_1787309237922.pdf",
+          "published": "2026-08-21",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report 2024/2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/1507_1756263640406.pdf",
+          "published": "2025-08-27",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        }
+      ],
+      "dataAsOf": "2026-12-19T10:10:44.050Z"
     },
     "CARG.N0000": {
       "ticker": "CARG.N0000",
-      "quote": null,
-      "facts": null,
-      "filings": [],
-      "dataAsOf": "2026-12-18T16:23:32.090Z"
+      "quote": {
+        "value": 642.25,
+        "currency": "LKR",
+        "asOf": "2026-12-18",
+        "verifiedTradeDate": true,
+        "retrievedAt": "2026-12-19T10:10:44.050Z",
+        "sourceUrl": "https://www.cse.lk/api/tradeSummary",
+        "source": "CSE trade summary",
+        "previousClose": 650,
+        "changePct": -1.192,
+        "volume": 617,
+        "trades": 41,
+        "turnoverLKR": 396318.25,
+        "marketCapLKR": 165493522734.75,
+        "high": 650,
+        "low": 640,
+        "marketStatus": "last traded (may be prior session)"
+      },
+      "facts": {
+        "high52Week": 800,
+        "low52Week": 600,
+        "isin": "LK0020N00004",
+        "sharesIssued": 257677731,
+        "marketCapLKR": 165493522734.75,
+        "betaASPI": 1.3444365,
+        "reportedLastTradedPrice": 642.25,
+        "sourceUrl": "https://www.cse.lk/api/companyInfoSummery",
+        "retrievedAt": "2026-12-19T10:10:48.127Z"
+      },
+      "filings": [
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th September 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/457_1793873347651.pdf",
+          "published": "2026-11-05",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th June 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/457_1786612412536.pdf",
+          "published": "2026-08-13",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/457_1779875434141.pdf",
+          "published": "2026-05-27",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st December 2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/457_1770632327418.pdf",
+          "published": "2026-02-09",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report as at 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/457_1785408320411.pdf",
+          "published": "2026-07-30",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report 2024-2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/457_1751017054218.pdf",
+          "published": "2025-06-27",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        }
+      ],
+      "dataAsOf": "2026-12-19T10:10:44.050Z"
     },
     "SLTL.N0000": {
       "ticker": "SLTL.N0000",
-      "quote": null,
-      "facts": null,
-      "filings": [],
-      "dataAsOf": "2026-12-18T16:23:32.090Z"
+      "quote": {
+        "value": 89.6,
+        "currency": "LKR",
+        "asOf": "2026-12-18",
+        "verifiedTradeDate": true,
+        "retrievedAt": "2026-12-19T10:10:44.050Z",
+        "sourceUrl": "https://www.cse.lk/api/tradeSummary",
+        "source": "CSE trade summary",
+        "previousClose": 88.6,
+        "changePct": 1.129,
+        "volume": 51838,
+        "trades": 47,
+        "turnoverLKR": 4657892.6,
+        "marketCapLKR": 161715456000,
+        "high": 91.5,
+        "low": 88.6,
+        "marketStatus": "last traded (may be prior session)"
+      },
+      "facts": {
+        "high52Week": 107.25,
+        "low52Week": 76.2,
+        "isin": "LK0312N00005",
+        "sharesIssued": 1804860000,
+        "marketCapLKR": 161715456000,
+        "betaASPI": 0.92841953,
+        "reportedLastTradedPrice": 89.6,
+        "sourceUrl": "https://www.cse.lk/api/companyInfoSummery",
+        "retrievedAt": "2026-12-19T10:10:48.357Z"
+      },
+      "filings": [
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th September 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/390_1794481476963.pdf",
+          "published": "2026-11-12",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th June 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/390_1786935906532.pdf",
+          "published": "2026-08-17",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/390_1778757795262.pdf",
+          "published": "2026-05-14",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st December 2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/390_1772183464759.pdf",
+          "published": "2026-02-27",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report as at 31st December 2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/390_1779874742657.pdf",
+          "published": "2026-05-27",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report 2024",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/390_1748604171098.pdf",
+          "published": "2025-05-30",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        }
+      ],
+      "dataAsOf": "2026-12-19T10:10:44.050Z"
     },
     "HHL.N0000": {
       "ticker": "HHL.N0000",
-      "quote": null,
-      "facts": null,
-      "filings": [],
-      "dataAsOf": "2026-12-18T16:23:32.090Z"
+      "quote": {
+        "value": 31.8,
+        "currency": "LKR",
+        "asOf": "2026-12-18",
+        "verifiedTradeDate": true,
+        "retrievedAt": "2026-12-19T10:10:44.050Z",
+        "sourceUrl": "https://www.cse.lk/api/tradeSummary",
+        "source": "CSE trade summary",
+        "previousClose": 31.8,
+        "changePct": 0,
+        "volume": 157249,
+        "trades": 123,
+        "turnoverLKR": 5005858.2,
+        "marketCapLKR": 95272323477,
+        "high": 32,
+        "low": 31.8,
+        "marketStatus": "last traded (may be prior session)"
+      },
+      "facts": {
+        "high52Week": 36,
+        "low52Week": 27.6,
+        "isin": "LK0337N00002",
+        "sharesIssued": 2995985015,
+        "marketCapLKR": 95272323477,
+        "betaASPI": 0.9085755,
+        "reportedLastTradedPrice": 31.8,
+        "sourceUrl": "https://www.cse.lk/api/companyInfoSummery",
+        "retrievedAt": "2026-12-19T10:10:48.538Z"
+      },
+      "filings": [
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th September 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/506_1793874792563.pdf",
+          "published": "2026-11-05",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th June 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/506_1786012625482.pdf",
+          "published": "2026-08-06",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/506_1779446148301.pdf",
+          "published": "2026-05-22",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st December 2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/506_1770111963186.pdf",
+          "published": "2026-02-03",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report as at 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/506_1779447790517.pdf",
+          "published": "2026-05-22",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report FY2024/25",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/506_1747909708310.pdf",
+          "published": "2025-05-22",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        }
+      ],
+      "dataAsOf": "2026-12-19T10:10:44.050Z"
     },
     "NDB.N0000": {
       "ticker": "NDB.N0000",
-      "quote": null,
-      "facts": null,
-      "filings": [],
-      "dataAsOf": "2026-12-18T16:23:32.090Z"
+      "quote": {
+        "value": 109,
+        "currency": "LKR",
+        "asOf": "2026-12-18",
+        "verifiedTradeDate": true,
+        "retrievedAt": "2026-12-19T10:10:44.050Z",
+        "sourceUrl": "https://www.cse.lk/api/tradeSummary",
+        "source": "CSE trade summary",
+        "previousClose": 109.75,
+        "changePct": -0.683,
+        "volume": 198266,
+        "trades": 131,
+        "turnoverLKR": 21629880.25,
+        "marketCapLKR": 47109563906,
+        "high": 111,
+        "low": 109,
+        "marketStatus": "last traded (may be prior session)"
+      },
+      "facts": {
+        "high52Week": 159,
+        "low52Week": 100.5,
+        "isin": "LK0207N00007",
+        "sharesIssued": 432197834,
+        "marketCapLKR": 47109563906,
+        "betaASPI": 0.6413891,
+        "reportedLastTradedPrice": 109,
+        "sourceUrl": "https://www.cse.lk/api/companyInfoSummery",
+        "retrievedAt": "2026-12-19T10:10:48.717Z"
+      },
+      "filings": [
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th September 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/386_1792582556061.09.2026.pdf",
+          "published": "2026-10-21",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th June 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/386_1784717094209.pdf",
+          "published": "2026-07-22",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/386_1777545810618.pdf",
+          "published": "2026-04-30",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st December 2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/386_1772014495130.pdf",
+          "published": "2026-02-25",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report as at 31st December 2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/386_1772615356033.pdf",
+          "published": "2026-03-04",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report 2024",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/386_1741165351123.pdf",
+          "published": "2025-03-05",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        }
+      ],
+      "dataAsOf": "2026-12-19T10:10:44.050Z"
     },
     "TKYO.N0000": {
       "ticker": "TKYO.N0000",
-      "quote": null,
-      "facts": null,
-      "filings": [],
-      "dataAsOf": "2026-12-18T16:23:32.090Z"
+      "quote": {
+        "value": 82.3,
+        "currency": "LKR",
+        "asOf": "2026-12-18",
+        "verifiedTradeDate": true,
+        "retrievedAt": "2026-12-19T10:10:44.050Z",
+        "sourceUrl": "https://www.cse.lk/api/tradeSummary",
+        "source": "CSE trade summary",
+        "previousClose": 83.8,
+        "changePct": -1.79,
+        "volume": 84461,
+        "trades": 42,
+        "turnoverLKR": 6920976.5,
+        "marketCapLKR": 24198669000,
+        "high": 83,
+        "low": 81.6,
+        "marketStatus": "last traded (may be prior session)"
+      },
+      "facts": {
+        "high52Week": 117.5,
+        "low52Week": 72.8,
+        "isin": "LK0165N00007",
+        "sharesIssued": 294030000,
+        "marketCapLKR": 24198669000,
+        "betaASPI": 1.4479092,
+        "reportedLastTradedPrice": 82.3,
+        "sourceUrl": "https://www.cse.lk/api/companyInfoSummery",
+        "retrievedAt": "2026-12-19T10:10:48.946Z"
+      },
+      "filings": [
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th September 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/688_1793870119340.pdf",
+          "published": "2026-11-05",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th June 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/688_1785921923108.pdf",
+          "published": "2026-08-05",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/688_1779441326348.pdf",
+          "published": "2026-05-22",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st December 2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/688_1770369389904.pdf",
+          "published": "2026-02-06",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report as at 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/688_1783505383015.pdf",
+          "published": "2026-07-08",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Financial Report as of 31-03-2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/688_1752226651721.pdf",
+          "published": "2025-07-11",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        }
+      ],
+      "dataAsOf": "2026-12-19T10:10:44.050Z"
     },
     "LFIN.N0000": {
       "ticker": "LFIN.N0000",
-      "quote": null,
-      "facts": null,
-      "filings": [],
-      "dataAsOf": "2026-12-18T16:23:32.090Z"
+      "quote": {
+        "value": 153,
+        "currency": "LKR",
+        "asOf": "2026-12-18",
+        "verifiedTradeDate": true,
+        "retrievedAt": "2026-12-19T10:10:44.050Z",
+        "sourceUrl": "https://www.cse.lk/api/tradeSummary",
+        "source": "CSE trade summary",
+        "previousClose": 152.75,
+        "changePct": 0.164,
+        "volume": 11940,
+        "trades": 36,
+        "turnoverLKR": 1826952.25,
+        "marketCapLKR": 84770741808,
+        "high": 153.5,
+        "low": 152.75,
+        "marketStatus": "last traded (may be prior session)"
+      },
+      "facts": {
+        "high52Week": 179,
+        "low52Week": 130,
+        "isin": "LK0301N00008",
+        "sharesIssued": 554057136,
+        "marketCapLKR": 84770741808,
+        "betaASPI": 0.47200567,
+        "reportedLastTradedPrice": 153,
+        "sourceUrl": "https://www.cse.lk/api/companyInfoSummery",
+        "retrievedAt": "2026-12-19T10:10:49.177Z"
+      },
+      "filings": [
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th September 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/379_1792750936023.09.2026.pdf",
+          "published": "2026-10-23",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 30th June 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/379_1784195933058.06.2026.pdf",
+          "published": "2026-07-16",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/379_1779354268241.03.2026.pdf",
+          "published": "2026-05-21",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Interim Financial Statements for the Quarter ended 31st December 2025",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/379_1769050371420.12.2025.pdf",
+          "published": "2026-01-22",
+          "kind": "interim_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report as at 31st March 2026",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/379_1780671814272.03.2026.pdf",
+          "published": "2026-06-05",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        },
+        {
+          "title": "Annual Report 2024/25",
+          "url": "https://cdn.cse.lk/cmt/upload_report_file/379_1749137525707.pdf",
+          "published": "2025-06-05",
+          "kind": "annual_report",
+          "source": "CSE official per-company financial report archive"
+        }
+      ],
+      "dataAsOf": "2026-12-19T10:10:44.050Z"
     }
   }
 }
