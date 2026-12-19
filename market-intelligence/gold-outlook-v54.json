@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "version": "5.4",
-  "generatedAt": "2026-12-19T02:00:07.844Z",
+  "generatedAt": "2026-12-19T07:47:43.741Z",
   "status": "observed",
   "dateSemantics": "Approximate calendar windows, never a guaranteed date",
   "current": {
     "usdOz": 3657.75,
-    "asOf": "2026-12-19T01:59:40Z",
+    "asOf": "2026-12-19T07:47:40Z",
     "source": "https://api.gold-api.com/price/XAU",
     "historical": false,
     "fx": {
@@ -784,6 +784,13 @@
       "interpretation": "Historical fluctuation indicates how wide forecast scenarios may be. It is not a probability of loss.",
       "source": "https://xaus.com/api/v1/history",
       "asOf": "2026-12-18"
+    },
+    {
+      "title": "Broad U.S. dollar index",
+      "measurement": "+0.571 index points (5 observations)",
+      "interpretation": "A stronger trade-weighted dollar may constrain USD gold, other factors can dominate.",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-05-01",
+      "asOf": "2026-12-11"
     }
   ],
   "macro": [
@@ -794,7 +801,11 @@
     },
     {
       "name": "Broad U.S. dollar index",
-      "available": false,
+      "available": true,
+      "asOf": "2026-12-11",
+      "last": 125.16,
+      "change5": 0.571,
+      "unit": "index points",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-05-01"
     }
   ],
@@ -940,7 +951,7 @@
       "schemaVersion": 1,
       "version": "5.8",
       "engine": "adaptive_four_model_causal_research",
-      "generatedAt": "2026-12-19T02:00:07.844Z",
+      "generatedAt": "2026-12-19T07:47:43.741Z",
       "historyAsOf": "2026-12-18",
       "referenceUsdOz": 3657.53,
       "historyCount": 900,
@@ -1988,12 +1999,12 @@
     "ultra": {
       "version": "6.0",
       "status": "research_available",
-      "generatedAt": "2026-12-19T02:00:07.844Z",
+      "generatedAt": "2026-12-19T07:47:43.741Z",
       "url": "https://raw.githubusercontent.com/safnaz2196/safnas-market-intelligence/main/market-intelligence/gold-ultra-v60.json"
     },
     "professional": {
       "version": "5.9",
-      "generatedAt": "2026-12-19T02:00:07.844Z",
+      "generatedAt": "2026-12-19T07:47:43.741Z",
       "status": "research_available",
       "summary": {
         "modelsCompared": 5,
@@ -2535,7 +2546,7 @@
     },
     "predictionHistory": {
       "version": "5.7",
-      "generatedAt": "2026-12-19T02:00:07.844Z",
+      "generatedAt": "2026-12-19T07:47:43.741Z",
       "url": "https://raw.githubusercontent.com/safnaz2196/safnas-market-intelligence/main/market-intelligence/gold-prediction-history-v57.json",
       "recent": [
         {
@@ -3853,7 +3864,7 @@
     "kind": "evidence_based_research_not_live_prediction",
     "classification": "mixed",
     "bullishDrivers": 1,
-    "bearishDrivers": 1,
+    "bearishDrivers": 2,
     "sourceSignals": [
       {
         "key": "Five-session momentum",
@@ -3876,12 +3887,22 @@
         "rawSign": 1
       },
       {
+        "key": "Broad U.S. dollar",
+        "measurement": "+0.571 index points in 5 observations",
+        "pressure": "down",
+        "weight": 0.8,
+        "explanation": "A firmer dollar often pressures USD gold; gold and dollar strength may also coexist.",
+        "asOf": "2026-12-11",
+        "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-05-01",
+        "rawSign": -1
+      },
+      {
         "key": "Latest spot vs last historical close",
         "measurement": "+0.006%",
         "pressure": "neutral",
         "weight": 0.55,
         "explanation": "Intraday spot versus the most recent dated close, which may reflect different quote conventions.",
-        "asOf": "2026-12-19T01:59:40Z",
+        "asOf": "2026-12-19T07:47:40Z",
         "source": "https://api.gold-api.com/price/XAU",
         "rawSign": 0
       }
@@ -3902,6 +3923,14 @@
         "explanation": "A longer recent trend is context, not a buy/sell instruction.",
         "asOf": "2026-12-18",
         "source": "https://xaus.com/api/v1/history"
+      },
+      {
+        "direction": "down",
+        "title": "Broad U.S. dollar",
+        "evidence": "+0.571 index points in 5 observations",
+        "explanation": "A firmer dollar often pressures USD gold; gold and dollar strength may also coexist.",
+        "asOf": "2026-12-11",
+        "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-05-01"
       },
       {
         "direction": "risk",
@@ -3987,7 +4016,7 @@
       "A 3/7/14/30-day window is a rough calendar period, not a precise event date.",
       "SAR/LKR outcomes also depend on currency rates; spot and local jewellery prices can differ."
     ],
-    "evaluatedAt": "2026-12-19T02:00:07.844Z"
+    "evaluatedAt": "2026-12-19T07:47:43.741Z"
   },
   "overallCaution": "Forecasts are statistical scenarios based on past observations, not predictions of an exact price or date. If model calibration does not outperform a historical baseline, no predictive edge is claimed. FX changes can alter SAR and LKR outcomes.",
   "sources": [
@@ -4018,7 +4047,6 @@
   ],
   "alertsNotice": "Directional outlook is not a trading instruction. Jewellery charges and retail margins excluded.",
   "warnings": [
-    "U.S. 10-year inflation-adjusted yield: HTTP 403",
-    "Broad U.S. dollar index: HTTP 403"
+    "U.S. 10-year inflation-adjusted yield: HTTP 403"
   ]
 }

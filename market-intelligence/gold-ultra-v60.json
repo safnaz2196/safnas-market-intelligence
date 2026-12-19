@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "version": "6.0",
-  "generatedAt": "2026-12-19T02:00:07.844Z",
+  "generatedAt": "2026-12-19T07:47:43.741Z",
   "status": "research_available",
   "brand": "Safnas Finance v6.0 · Ultra Autonomous Gold Intelligence",
   "latestReference": {
     "usdOz": 3657.75,
-    "asOf": "2026-12-19T01:59:40Z",
+    "asOf": "2026-12-19T07:47:40Z",
     "source": "https://api.gold-api.com/price/XAU",
     "goldHistoryAsOf": "2026-12-18",
     "fxAsOf": "2026-12-19T00:02:31.000Z",
@@ -31,27 +31,27 @@
   },
   "sourceIntegrity": {
     "spot": {
-      "observedAt": "2026-12-19T01:59:40Z",
+      "observedAt": "2026-12-19T07:47:40Z",
       "ageHours": 0,
       "status": "recent"
     },
     "fx": {
       "observedAt": "2026-12-19T00:02:31.000Z",
-      "ageHours": 2,
+      "ageHours": 7.8,
       "status": "recent"
     },
     "history": {
       "observedAt": "2026-12-18T00:00:00Z",
-      "ageHours": 26,
+      "ageHours": 31.8,
       "status": "recent"
     },
     "cftc": "dated_weekly",
-    "macroObservations": 1,
+    "macroObservations": 2,
     "news": "not_verified",
     "priceComparison": {
       "status": "consistent",
       "discrepancyPct": 0,
-      "comparedAt": "2026-12-19T02:00:07.844Z",
+      "comparedAt": "2026-12-19T07:47:43.741Z",
       "providers": [
         "https://api.gold-api.com/price/XAU",
         "https://xaus.com/api/v1/spot?compact=1"
@@ -2415,6 +2415,15 @@
     }
   ],
   "evidence": [
+    {
+      "label": "Broad U.S. dollar index",
+      "change5": 0.571,
+      "unit": "index points",
+      "directionalContext": "potential_headwind",
+      "asOf": "2026-12-11",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-05-01",
+      "explanation": "A stronger dollar can pressure USD gold, but the relationship can change."
+    },
     {
       "label": "CFTC managed-money positioning",
       "change5": -719,
