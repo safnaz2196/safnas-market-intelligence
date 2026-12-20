@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "version": "6.0",
-  "generatedAt": "2026-12-20T19:57:58.064Z",
+  "generatedAt": "2026-12-20T23:26:31.740Z",
   "status": "research_available",
   "brand": "Safnas Finance v6.0 · Ultra Autonomous Gold Intelligence",
   "latestReference": {
-    "usdOz": 3657.75,
-    "asOf": "2026-12-20T19:57:32Z",
+    "usdOz": 3666.72,
+    "asOf": "2026-12-20T23:26:32Z",
     "source": "https://api.gold-api.com/price/XAU",
     "goldHistoryAsOf": "2026-12-18",
     "fxAsOf": "2026-12-20T00:02:31.000Z",
@@ -16,14 +16,14 @@
     },
     "localGramPrices": {
       "SAR": {
-        "purity22": 404.25,
-        "purity24": 441,
+        "purity22": 405.24,
+        "purity24": 442.08,
         "currency": "SAR",
         "unit": "SAR/gram"
       },
       "LKR": {
-        "purity22": 35914.85,
-        "purity24": 39179.84,
+        "purity22": 36002.93,
+        "purity24": 39275.92,
         "currency": "LKR",
         "unit": "LKR/gram"
       }
@@ -31,32 +31,27 @@
   },
   "sourceIntegrity": {
     "spot": {
-      "observedAt": "2026-12-20T19:57:32Z",
+      "observedAt": "2026-12-20T23:26:32Z",
       "ageHours": 0,
       "status": "recent"
     },
     "fx": {
       "observedAt": "2026-12-20T00:02:31.000Z",
-      "ageHours": 19.9,
+      "ageHours": 23.4,
       "status": "recent"
     },
     "history": {
       "observedAt": "2026-12-18T00:00:00Z",
-      "ageHours": 68,
+      "ageHours": 71.4,
       "status": "recent"
     },
     "cftc": "dated_weekly",
-    "macroObservations": 2,
+    "macroObservations": 1,
     "news": "not_verified",
     "priceComparison": {
-      "status": "consistent",
-      "discrepancyPct": 0,
-      "comparedAt": "2026-12-20T19:57:58.064Z",
-      "providers": [
-        "https://api.gold-api.com/price/XAU",
-        "https://xaus.com/api/v1/spot?compact=1"
-      ],
-      "reason": "Spot references broadly agree (not independent exchange ticks)."
+      "status": "not_comparable",
+      "discrepancyPct": null,
+      "reason": "Spot observations are too old or too far apart in time for a fair comparison."
     }
   },
   "risk": {
@@ -2415,15 +2410,6 @@
     }
   ],
   "evidence": [
-    {
-      "label": "U.S. 10-year inflation-adjusted yield",
-      "change5": 0.06,
-      "unit": "percentage points",
-      "directionalContext": "potential_headwind",
-      "asOf": "2026-12-17",
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-05-01",
-      "explanation": "Higher real yields often make non-yielding gold less attractive; this is not a deterministic rule."
-    },
     {
       "label": "CFTC managed-money positioning",
       "change5": -719,
