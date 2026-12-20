@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "version": "6.0",
-  "generatedAt": "2026-12-20T04:48:57.048Z",
+  "generatedAt": "2026-12-20T10:44:50.184Z",
   "status": "research_available",
   "brand": "Safnas Finance v6.0 · Ultra Autonomous Gold Intelligence",
   "latestReference": {
     "usdOz": 3657.75,
-    "asOf": "2026-12-20T04:48:31Z",
+    "asOf": "2026-12-20T10:44:31Z",
     "source": "https://api.gold-api.com/price/XAU",
     "goldHistoryAsOf": "2026-12-18",
     "fxAsOf": "2026-12-20T00:02:31.000Z",
@@ -31,18 +31,18 @@
   },
   "sourceIntegrity": {
     "spot": {
-      "observedAt": "2026-12-20T04:48:31Z",
+      "observedAt": "2026-12-20T10:44:31Z",
       "ageHours": 0,
       "status": "recent"
     },
     "fx": {
       "observedAt": "2026-12-20T00:02:31.000Z",
-      "ageHours": 4.8,
+      "ageHours": 10.7,
       "status": "recent"
     },
     "history": {
       "observedAt": "2026-12-18T00:00:00Z",
-      "ageHours": 52.8,
+      "ageHours": 58.7,
       "status": "recent"
     },
     "cftc": "dated_weekly",
@@ -51,7 +51,7 @@
     "priceComparison": {
       "status": "consistent",
       "discrepancyPct": 0,
-      "comparedAt": "2026-12-20T04:48:57.048Z",
+      "comparedAt": "2026-12-20T10:44:50.184Z",
       "providers": [
         "https://api.gold-api.com/price/XAU",
         "https://xaus.com/api/v1/spot?compact=1"
@@ -2416,13 +2416,13 @@
   ],
   "evidence": [
     {
-      "label": "Broad U.S. dollar index",
-      "change5": 0.571,
-      "unit": "index points",
+      "label": "U.S. 10-year inflation-adjusted yield",
+      "change5": 0.06,
+      "unit": "percentage points",
       "directionalContext": "potential_headwind",
-      "asOf": "2026-12-11",
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-05-01",
-      "explanation": "A stronger dollar can pressure USD gold, but the relationship can change."
+      "asOf": "2026-12-17",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-05-01",
+      "explanation": "Higher real yields often make non-yielding gold less attractive; this is not a deterministic rule."
     },
     {
       "label": "CFTC managed-money positioning",
