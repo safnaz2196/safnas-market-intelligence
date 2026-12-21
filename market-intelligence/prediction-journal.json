@@ -265,8 +265,12 @@
       "signal": "Down",
       "diagnosticScore": 0.2582,
       "backtestEdge": true,
-      "status": "pending",
-      "caution": "Not a calibrated rise probability or investment signal"
+      "status": "resolved",
+      "caution": "Not a calibrated rise probability or investment signal",
+      "resolvedOn": "2026-12-21",
+      "realizedReturnPct": -2.592,
+      "actualDirection": "Down",
+      "directionCorrect": true
     },
     {
       "id": "ASPI:5:2026-11-23",
@@ -698,8 +702,12 @@
       "signal": "Down",
       "diagnosticScore": 0.3926,
       "backtestEdge": false,
-      "status": "pending",
-      "caution": "Not a calibrated rise probability or investment signal"
+      "status": "resolved",
+      "caution": "Not a calibrated rise probability or investment signal",
+      "resolvedOn": "2026-12-21",
+      "realizedReturnPct": -0.813,
+      "actualDirection": "Down",
+      "directionCorrect": true
     },
     {
       "id": "ASPI:20:2026-12-14",
@@ -817,15 +825,41 @@
       "backtestEdge": true,
       "status": "pending",
       "caution": "Not a calibrated rise probability or investment signal"
+    },
+    {
+      "id": "ASPI:5:2026-12-21",
+      "market": "ASPI",
+      "horizon": 5,
+      "observationDate": "2026-12-21",
+      "createdAt": "2026-12-21T09:31:51.181Z",
+      "baseClose": 20815.86,
+      "signal": "Down",
+      "diagnosticScore": 0.326,
+      "backtestEdge": false,
+      "status": "pending",
+      "caution": "Not a calibrated rise probability or investment signal"
+    },
+    {
+      "id": "ASPI:20:2026-12-21",
+      "market": "ASPI",
+      "horizon": 20,
+      "observationDate": "2026-12-21",
+      "createdAt": "2026-12-21T09:31:51.181Z",
+      "baseClose": 20815.86,
+      "signal": "Down",
+      "diagnosticScore": 0.2632,
+      "backtestEdge": true,
+      "status": "pending",
+      "caution": "Not a calibrated rise probability or investment signal"
     }
   ],
   "summary": {
-    "total": 54,
+    "total": 56,
     "pending": 25,
-    "resolved": 20,
-    "correct": 14,
+    "resolved": 22,
+    "correct": 16,
     "wrong": 6,
-    "historicalHitRate": 70
+    "historicalHitRate": 72.7
   },
   "notice": "These post-publication outcomes only show what happened on previously logged dates; small samples and changing regimes make them unreliable for forecasting."
 }
