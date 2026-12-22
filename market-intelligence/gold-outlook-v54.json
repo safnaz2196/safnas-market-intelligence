@@ -1,42 +1,38 @@
 {
   "schemaVersion": 1,
   "version": "5.4",
-  "generatedAt": "2026-12-21T19:24:29.917Z",
+  "generatedAt": "2026-12-22T01:50:43.545Z",
   "status": "observed",
   "dateSemantics": "Approximate calendar windows, never a guaranteed date",
   "current": {
-    "usdOz": 3618.580078,
-    "asOf": "2026-12-21T19:24:05Z",
+    "usdOz": 3614.409912,
+    "asOf": "2026-12-22T01:50:35Z",
     "source": "https://api.gold-api.com/price/XAU",
     "historical": false,
     "fx": {
       "SAR": 3.75,
-      "LKR": 332.991286,
-      "asOf": "2026-12-21T00:02:31.000Z",
+      "LKR": 332.989599,
+      "asOf": "2026-12-22T00:02:31.000Z",
       "source": "https://open.er-api.com/v6/latest/USD"
     },
     "localPerGram": {
       "SAR": {
-        "pure24": 436.275,
-        "jewellery22": 399.919,
+        "pure24": 435.772,
+        "jewellery22": 399.458,
         "currency": "SAR"
       },
       "LKR": {
-        "pure24": 38740.223,
-        "jewellery22": 35511.871,
+        "pure24": 38695.382,
+        "jewellery22": 35470.767,
         "currency": "LKR"
       }
     }
   },
   "history": {
     "source": "https://xaus.com/api/v1/history",
-    "asOf": "2026-12-21",
+    "asOf": "2026-12-22",
     "observations": 900,
     "points": [
-      {
-        "date": "2026-05-20",
-        "usdOz": 4535.3
-      },
       {
         "date": "2026-05-21",
         "usdOz": 4542.5
@@ -631,14 +627,18 @@
       },
       {
         "date": "2026-12-21",
-        "usdOz": 3622.62
+        "usdOz": 3619.04
+      },
+      {
+        "date": "2026-12-22",
+        "usdOz": 3618.86
       }
     ]
   },
   "indicators": {
-    "momentum5Pct": -1.146,
-    "momentum20Pct": -0.788,
-    "volatility20AnnualizedPct": 27.188
+    "momentum5Pct": -2.359,
+    "momentum20Pct": 1.852,
+    "volatility20AnnualizedPct": 25.321
   },
   "horizons": [
     {
@@ -646,29 +646,29 @@
       "sessions": 2,
       "direction": "range",
       "lean": "Mixed / sideways",
-      "probUp": 55.556,
+      "probUp": 50,
       "similarCases": 72,
       "scenarios": {
-        "lowPct": -2.063,
-        "midPct": 0.18,
-        "highPct": 2.592
+        "lowPct": -2.013,
+        "midPct": 0.02,
+        "highPct": 1.763
       },
       "validation": {
         "count": 64,
         "hitRate": 46.875,
-        "baseRate": 40.625,
-        "brier": 0.256,
-        "baseBrier": 0.241,
+        "baseRate": 43.75,
+        "brier": 0.257,
+        "baseBrier": 0.246,
         "edgeDemonstrated": false
       },
       "confidence": "not_proven",
       "warning": "Approximate calendar window, NOT the exact day an event will occur.",
       "lockedForecast": {
-        "direction": "fall",
-        "originallySuggestedDirection": "fall",
+        "direction": "range",
+        "originallySuggestedDirection": "range",
         "adaptedPositivePct": null,
         "learningApplied": false,
-        "createdAt": "2026-12-21T02:37:16.473Z"
+        "createdAt": "2026-12-22T01:50:43.545Z"
       }
     },
     {
@@ -676,29 +676,29 @@
       "sessions": 5,
       "direction": "rise",
       "lean": "Rising bias",
-      "probUp": 68.056,
+      "probUp": 61.111,
       "similarCases": 72,
       "scenarios": {
-        "lowPct": -3.595,
-        "midPct": 0.8,
-        "highPct": 3.476
+        "lowPct": -2.764,
+        "midPct": 0.533,
+        "highPct": 2.902
       },
       "validation": {
         "count": 63,
-        "hitRate": 46.032,
-        "baseRate": 42.857,
-        "brier": 0.28,
-        "baseBrier": 0.245,
+        "hitRate": 50.794,
+        "baseRate": 46.032,
+        "brier": 0.278,
+        "baseBrier": 0.248,
         "edgeDemonstrated": false
       },
       "confidence": "not_proven",
       "warning": "Approximate calendar window, NOT the exact day an event will occur.",
       "lockedForecast": {
-        "direction": "range",
-        "originallySuggestedDirection": "range",
+        "direction": "rise",
+        "originallySuggestedDirection": "rise",
         "adaptedPositivePct": null,
         "learningApplied": false,
-        "createdAt": "2026-12-21T02:37:16.473Z"
+        "createdAt": "2026-12-22T01:50:43.545Z"
       }
     },
     {
@@ -706,19 +706,19 @@
       "sessions": 10,
       "direction": "range",
       "lean": "Mixed / sideways",
-      "probUp": 48.611,
+      "probUp": 52.778,
       "similarCases": 72,
       "scenarios": {
-        "lowPct": -8.52,
-        "midPct": -0.143,
-        "highPct": 5.147
+        "lowPct": -6.948,
+        "midPct": 0.146,
+        "highPct": 5.863
       },
       "validation": {
         "count": 60,
-        "hitRate": 36.667,
-        "baseRate": 36.667,
-        "brier": 0.278,
-        "baseBrier": 0.232,
+        "hitRate": 41.667,
+        "baseRate": 38.333,
+        "brier": 0.266,
+        "baseBrier": 0.236,
         "edgeDemonstrated": false
       },
       "confidence": "not_proven",
@@ -728,37 +728,37 @@
         "originallySuggestedDirection": "range",
         "adaptedPositivePct": null,
         "learningApplied": false,
-        "createdAt": "2026-12-21T02:37:16.473Z"
+        "createdAt": "2026-12-22T01:50:43.545Z"
       }
     },
     {
       "days": 30,
       "sessions": 21,
-      "direction": "range",
-      "lean": "Mixed / sideways",
-      "probUp": 50,
+      "direction": "rise",
+      "lean": "Rising bias",
+      "probUp": 61.111,
       "similarCases": 72,
       "scenarios": {
-        "lowPct": -8.321,
-        "midPct": 0.086,
-        "highPct": 9.709
+        "lowPct": -6.46,
+        "midPct": 1.586,
+        "highPct": 10.068
       },
       "validation": {
         "count": 55,
-        "hitRate": 27.273,
+        "hitRate": 34.545,
         "baseRate": 27.273,
-        "brier": 0.358,
+        "brier": 0.348,
         "baseBrier": 0.198,
         "edgeDemonstrated": false
       },
       "confidence": "not_proven",
       "warning": "Approximate calendar window, NOT the exact day an event will occur.",
       "lockedForecast": {
-        "direction": "range",
-        "originallySuggestedDirection": "range",
+        "direction": "rise",
+        "originallySuggestedDirection": "rise",
         "adaptedPositivePct": null,
         "learningApplied": false,
-        "createdAt": "2026-12-21T02:37:16.473Z"
+        "createdAt": "2026-12-22T01:50:43.545Z"
       }
     }
   ],
@@ -766,35 +766,57 @@
   "evidence": [
     {
       "title": "Gold price momentum · 5 sessions",
-      "measurement": "-1.146%",
+      "measurement": "-2.359%",
       "interpretation": "Recently falling; downward momentum may persist or reverse.",
       "source": "https://xaus.com/api/v1/history",
-      "asOf": "2026-12-21"
+      "asOf": "2026-12-22"
     },
     {
       "title": "Gold price momentum · 20 sessions",
-      "measurement": "-0.788%",
+      "measurement": "+1.852%",
       "interpretation": "Measured from past daily closes; historical direction alone cannot guarantee future movement.",
       "source": "https://xaus.com/api/v1/history",
-      "asOf": "2026-12-21"
+      "asOf": "2026-12-22"
     },
     {
       "title": "20-session price volatility",
-      "measurement": "27.188% annualized",
+      "measurement": "25.321% annualized",
       "interpretation": "Historical fluctuation indicates how wide forecast scenarios may be. It is not a probability of loss.",
       "source": "https://xaus.com/api/v1/history",
-      "asOf": "2026-12-21"
+      "asOf": "2026-12-22"
+    },
+    {
+      "title": "U.S. 10-year inflation-adjusted yield",
+      "measurement": "+0.05 percentage points (5 observations)",
+      "interpretation": "Real yields increased; often a headwind for non-yielding gold, not a certain effect.",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-05-01",
+      "asOf": "2026-12-18"
+    },
+    {
+      "title": "Broad U.S. dollar index",
+      "measurement": "+0.72 index points (5 observations)",
+      "interpretation": "A stronger trade-weighted dollar may constrain USD gold, other factors can dominate.",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-05-01",
+      "asOf": "2026-12-18"
     }
   ],
   "macro": [
     {
       "name": "U.S. 10-year inflation-adjusted yield",
-      "available": false,
+      "available": true,
+      "asOf": "2026-12-18",
+      "last": 2.84,
+      "change5": 0.05,
+      "unit": "percentage points",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-05-01"
     },
     {
       "name": "Broad U.S. dollar index",
-      "available": false,
+      "available": true,
+      "asOf": "2026-12-18",
+      "last": 125.88,
+      "change5": 0.72,
+      "unit": "index points",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-05-01"
     }
   ],
@@ -803,54 +825,54 @@
     "technical": {
       "available": true,
       "source": "https://xaus.com/api/v1/history",
-      "asOf": "2026-12-21",
+      "asOf": "2026-12-22",
       "observations": 900,
-      "last": 3622.62,
-      "rsi14": 41.47,
+      "last": 3618.86,
+      "rsi14": 41.27,
       "macd": {
-        "macd": -51.29,
-        "signal": -57.44,
-        "histogram": 6.15
+        "macd": -53.18,
+        "signal": -56.64,
+        "histogram": 3.45
       },
-      "ma20": 3679.3,
-      "ma50": 3864.76,
-      "ma200": 4295.08,
+      "ma20": 3682.41,
+      "ma50": 3853.52,
+      "ma200": 4286.94,
       "bands": {
-        "upper": 3831.66,
-        "middle": 3679.3,
-        "lower": 3526.94
+        "upper": 3826.2,
+        "middle": 3682.41,
+        "lower": 3538.63
       },
-      "volatilityAnnualizedPct": 27.19,
-      "drawdown90Pct": -22.89,
+      "volatilityAnnualizedPct": 25.32,
+      "drawdown90Pct": -22.97,
       "recent20High": 3835.32,
-      "recent20Low": 3553.05,
+      "recent20Low": 3566.2,
       "regime": "downtrend",
       "trend": "downtrend",
       "signals": [
         {
           "name": "RSI (14)",
-          "value": 41.47,
+          "value": 41.27,
           "unit": "0–100",
           "reading": "Middle of range",
           "note": "RSI extremes can persist. They are not reliable reversal dates."
         },
         {
           "name": "MACD (12,26,9)",
-          "value": 6.15,
+          "value": 3.45,
           "unit": "USD/oz spread",
           "reading": "Positive MACD gap",
           "note": "MACD is based on the same closing-price history as momentum."
         },
         {
           "name": "20-day band position",
-          "value": 31.4,
+          "value": 27.9,
           "unit": "% across bands",
           "reading": "Within statistical bands",
           "note": "Bands describe past dispersion, not guaranteed support or resistance."
         },
         {
           "name": "90-day drawdown",
-          "value": -22.89,
+          "value": -22.97,
           "unit": "%",
           "reading": "From 90-session peak",
           "note": "Drawdown measures past decline, not the worst loss ahead."
@@ -876,21 +898,21 @@
       {
         "days": 1,
         "sessions": 1,
-        "direction": "rise",
-        "lean": "Rising historical bias",
-        "probUp": 58.333,
+        "direction": "range",
+        "lean": "Mixed historical cases",
+        "probUp": 50,
         "similarCases": 72,
         "scenarios": {
-          "lowPct": -1.248,
-          "midPct": 0.113,
+          "lowPct": -1.689,
+          "midPct": -0.004,
           "highPct": 1.58
         },
         "validation": {
           "count": 65,
-          "hitRate": 50.769,
-          "baseRate": 50.769,
-          "brier": 0.263,
-          "baseBrier": 0.25,
+          "hitRate": 52.308,
+          "baseRate": 46.154,
+          "brier": 0.258,
+          "baseBrier": 0.249,
           "edgeDemonstrated": false
         },
         "confidence": "not_proven",
@@ -900,7 +922,7 @@
           "originallySuggestedDirection": "range",
           "adaptedPositivePct": null,
           "learningApplied": false,
-          "createdAt": "2026-12-21T02:37:16.473Z"
+          "createdAt": "2026-12-22T01:50:43.545Z"
         }
       },
       {
@@ -908,19 +930,19 @@
         "sessions": 63,
         "direction": "rise",
         "lean": "Rising historical bias",
-        "probUp": 61.111,
+        "probUp": 66.667,
         "similarCases": 72,
         "scenarios": {
-          "lowPct": -15.379,
-          "midPct": 4.039,
-          "highPct": 15.987
+          "lowPct": -14.558,
+          "midPct": 8.268,
+          "highPct": 20.469
         },
         "validation": {
           "count": 34,
-          "hitRate": 29.412,
-          "baseRate": 29.412,
-          "brier": 0.564,
-          "baseBrier": 0.208,
+          "hitRate": 32.353,
+          "baseRate": 32.353,
+          "brier": 0.532,
+          "baseBrier": 0.219,
           "edgeDemonstrated": false
         },
         "confidence": "not_proven",
@@ -930,7 +952,7 @@
           "originallySuggestedDirection": "rise",
           "adaptedPositivePct": null,
           "learningApplied": false,
-          "createdAt": "2026-12-21T02:37:16.473Z"
+          "createdAt": "2026-12-22T01:50:43.545Z"
         }
       }
     ],
@@ -940,9 +962,9 @@
       "schemaVersion": 1,
       "version": "5.8",
       "engine": "adaptive_four_model_causal_research",
-      "generatedAt": "2026-12-21T19:24:29.917Z",
-      "historyAsOf": "2026-12-21",
-      "referenceUsdOz": 3622.62,
+      "generatedAt": "2026-12-22T01:50:43.545Z",
+      "historyAsOf": "2026-12-22",
+      "referenceUsdOz": 3618.86,
       "historyCount": 900,
       "sources": [
         {
@@ -961,347 +983,7 @@
           "days": 1,
           "sessions": 1,
           "thresholdPct": 0.5,
-          "bias": "range",
-          "consensus": {
-            "rise": 0,
-            "fall": 3,
-            "range": 1,
-            "total": 4
-          },
-          "modelCount": 4,
-          "models": [
-            {
-              "id": "analogue",
-              "label": "Historical Similarity (kNN)",
-              "referenceCases": 80,
-              "trainingCandidates": 844,
-              "probabilities": {
-                "rise": 23.26,
-                "fall": 37.21,
-                "range": 39.53
-              },
-              "scenarios": {
-                "lowPct": -1.482,
-                "midPct": -0.125,
-                "highPct": 1.508
-              },
-              "medianReturnPct": -0.125,
-              "direction": "range",
-              "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
-            },
-            {
-              "id": "trend",
-              "label": "Trend / Momentum (kNN)",
-              "referenceCases": 80,
-              "trainingCandidates": 844,
-              "probabilities": {
-                "rise": 34.88,
-                "fall": 36.05,
-                "range": 29.07
-              },
-              "scenarios": {
-                "lowPct": -1.782,
-                "midPct": 0.066,
-                "highPct": 1.507
-              },
-              "medianReturnPct": 0.066,
-              "direction": "fall",
-              "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
-            },
-            {
-              "id": "reversion",
-              "label": "RSI / Reversal (kNN)",
-              "referenceCases": 80,
-              "trainingCandidates": 844,
-              "probabilities": {
-                "rise": 32.56,
-                "fall": 37.21,
-                "range": 30.23
-              },
-              "scenarios": {
-                "lowPct": -1.782,
-                "midPct": -0.11,
-                "highPct": 1.325
-              },
-              "medianReturnPct": -0.11,
-              "direction": "fall",
-              "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
-            },
-            {
-              "id": "regime",
-              "label": "Volatility Regime (kNN)",
-              "referenceCases": 80,
-              "trainingCandidates": 844,
-              "probabilities": {
-                "rise": 30.23,
-                "fall": 39.53,
-                "range": 30.23
-              },
-              "scenarios": {
-                "lowPct": -2.183,
-                "midPct": -0.079,
-                "highPct": 1.508
-              },
-              "medianReturnPct": -0.079,
-              "direction": "fall",
-              "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
-            }
-          ],
-          "validation": {
-            "selectedByEarlyPeriod": "analogue",
-            "selectedModelValidated": false,
-            "checksEarly": 94,
-            "checksLater": 52,
-            "laterBrier": 0.7043,
-            "laterBaselineBrier": 0.6737,
-            "laterImprovement": -0.0306,
-            "models": [
-              {
-                "id": "analogue",
-                "trainCount": 94,
-                "holdoutCount": 52,
-                "selectionBrier": 0.6666,
-                "holdoutBrier": 0.7043,
-                "holdoutBaselineBrier": 0.6737,
-                "holdoutDirectionHitRate": 23.1,
-                "holdoutImprovement": -0.0306,
-                "minHoldoutNeeded": 20,
-                "validated": false
-              },
-              {
-                "id": "trend",
-                "trainCount": 94,
-                "holdoutCount": 52,
-                "selectionBrier": 0.6801,
-                "holdoutBrier": 0.704,
-                "holdoutBaselineBrier": 0.6737,
-                "holdoutDirectionHitRate": 30.8,
-                "holdoutImprovement": -0.0303,
-                "minHoldoutNeeded": 20,
-                "validated": false
-              },
-              {
-                "id": "reversion",
-                "trainCount": 94,
-                "holdoutCount": 52,
-                "selectionBrier": 0.6836,
-                "holdoutBrier": 0.7062,
-                "holdoutBaselineBrier": 0.6737,
-                "holdoutDirectionHitRate": 30.8,
-                "holdoutImprovement": -0.0325,
-                "minHoldoutNeeded": 20,
-                "validated": false
-              },
-              {
-                "id": "regime",
-                "trainCount": 94,
-                "holdoutCount": 52,
-                "selectionBrier": 0.6711,
-                "holdoutBrier": 0.6895,
-                "holdoutBaselineBrier": 0.6737,
-                "holdoutDirectionHitRate": 28.8,
-                "holdoutImprovement": -0.0158,
-                "minHoldoutNeeded": 20,
-                "validated": false
-              }
-            ],
-            "rule": "The model is selected on EARLIER walk-forward origins and must beat a rolling baseline on LATER untouched origins (at least 20 checks; Brier improvement ≥ 0.025).",
-            "note": "No model has proven a meaningful out-of-sample improvement for this forecast period."
-          },
-          "confidence": "unproven",
-          "conditionalHistoricalFrequencies": {
-            "rise": 23.26,
-            "fall": 37.21,
-            "range": 39.53
-          },
-          "scenarios": {
-            "lowPct": -1.482,
-            "midPct": -0.125,
-            "highPct": 1.508
-          },
-          "indicativeUsdOzRange": {
-            "lowUsdOz": 3568.93,
-            "midUsdOz": 3618.09,
-            "highUsdOz": 3677.25
-          },
-          "explanation": "Research only: disagreement and model errors prevent a reliable price-direction claim.",
-          "note": "Percentage values represent frequencies from matched historical cases, not a validated probability of future returns."
-        },
-        {
-          "days": 3,
-          "sessions": 2,
-          "thresholdPct": 0.707,
           "bias": "fall",
-          "consensus": {
-            "rise": 0,
-            "fall": 2,
-            "range": 2,
-            "total": 4
-          },
-          "modelCount": 4,
-          "models": [
-            {
-              "id": "analogue",
-              "label": "Historical Similarity (kNN)",
-              "referenceCases": 80,
-              "trainingCandidates": 843,
-              "probabilities": {
-                "rise": 29.07,
-                "fall": 27.91,
-                "range": 43.02
-              },
-              "scenarios": {
-                "lowPct": -1.971,
-                "midPct": -0.062,
-                "highPct": 1.873
-              },
-              "medianReturnPct": -0.062,
-              "direction": "range",
-              "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
-            },
-            {
-              "id": "trend",
-              "label": "Trend / Momentum (kNN)",
-              "referenceCases": 80,
-              "trainingCandidates": 843,
-              "probabilities": {
-                "rise": 30.23,
-                "fall": 36.05,
-                "range": 33.72
-              },
-              "scenarios": {
-                "lowPct": -2.319,
-                "midPct": -0.241,
-                "highPct": 2.01
-              },
-              "medianReturnPct": -0.241,
-              "direction": "fall",
-              "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
-            },
-            {
-              "id": "reversion",
-              "label": "RSI / Reversal (kNN)",
-              "referenceCases": 80,
-              "trainingCandidates": 843,
-              "probabilities": {
-                "rise": 26.74,
-                "fall": 36.05,
-                "range": 37.21
-              },
-              "scenarios": {
-                "lowPct": -2.797,
-                "midPct": -0.261,
-                "highPct": 2.092
-              },
-              "medianReturnPct": -0.261,
-              "direction": "range",
-              "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
-            },
-            {
-              "id": "regime",
-              "label": "Volatility Regime (kNN)",
-              "referenceCases": 80,
-              "trainingCandidates": 843,
-              "probabilities": {
-                "rise": 23.26,
-                "fall": 43.02,
-                "range": 33.72
-              },
-              "scenarios": {
-                "lowPct": -2.858,
-                "midPct": -0.555,
-                "highPct": 1.758
-              },
-              "medianReturnPct": -0.555,
-              "direction": "fall",
-              "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
-            }
-          ],
-          "validation": {
-            "selectedByEarlyPeriod": "trend",
-            "selectedModelValidated": false,
-            "checksEarly": 94,
-            "checksLater": 52,
-            "laterBrier": 0.713,
-            "laterBaselineBrier": 0.6469,
-            "laterImprovement": -0.0661,
-            "models": [
-              {
-                "id": "analogue",
-                "trainCount": 94,
-                "holdoutCount": 52,
-                "selectionBrier": 0.6954,
-                "holdoutBrier": 0.6907,
-                "holdoutBaselineBrier": 0.6469,
-                "holdoutDirectionHitRate": 38.5,
-                "holdoutImprovement": -0.0438,
-                "minHoldoutNeeded": 20,
-                "validated": false
-              },
-              {
-                "id": "trend",
-                "trainCount": 94,
-                "holdoutCount": 52,
-                "selectionBrier": 0.6828,
-                "holdoutBrier": 0.713,
-                "holdoutBaselineBrier": 0.6469,
-                "holdoutDirectionHitRate": 32.7,
-                "holdoutImprovement": -0.0661,
-                "minHoldoutNeeded": 20,
-                "validated": false
-              },
-              {
-                "id": "reversion",
-                "trainCount": 94,
-                "holdoutCount": 52,
-                "selectionBrier": 0.6881,
-                "holdoutBrier": 0.695,
-                "holdoutBaselineBrier": 0.6469,
-                "holdoutDirectionHitRate": 34.6,
-                "holdoutImprovement": -0.0481,
-                "minHoldoutNeeded": 20,
-                "validated": false
-              },
-              {
-                "id": "regime",
-                "trainCount": 94,
-                "holdoutCount": 52,
-                "selectionBrier": 0.6894,
-                "holdoutBrier": 0.6912,
-                "holdoutBaselineBrier": 0.6469,
-                "holdoutDirectionHitRate": 30.8,
-                "holdoutImprovement": -0.0443,
-                "minHoldoutNeeded": 20,
-                "validated": false
-              }
-            ],
-            "rule": "The model is selected on EARLIER walk-forward origins and must beat a rolling baseline on LATER untouched origins (at least 20 checks; Brier improvement ≥ 0.025).",
-            "note": "No model has proven a meaningful out-of-sample improvement for this forecast period."
-          },
-          "confidence": "unproven",
-          "conditionalHistoricalFrequencies": {
-            "rise": 30.23,
-            "fall": 36.05,
-            "range": 33.72
-          },
-          "scenarios": {
-            "lowPct": -2.319,
-            "midPct": -0.241,
-            "highPct": 2.01
-          },
-          "indicativeUsdOzRange": {
-            "lowUsdOz": 3538.61,
-            "midUsdOz": 3613.89,
-            "highUsdOz": 3695.43
-          },
-          "explanation": "Research only: disagreement and model errors prevent a reliable price-direction claim.",
-          "note": "Percentage values represent frequencies from matched historical cases, not a validated probability of future returns."
-        },
-        {
-          "days": 7,
-          "sessions": 5,
-          "thresholdPct": 1.118,
-          "bias": "rise",
           "consensus": {
             "rise": 2,
             "fall": 1,
@@ -1314,18 +996,358 @@
               "id": "analogue",
               "label": "Historical Similarity (kNN)",
               "referenceCases": 80,
-              "trainingCandidates": 840,
+              "trainingCandidates": 844,
               "probabilities": {
-                "rise": 38.37,
-                "fall": 25.58,
-                "range": 36.05
+                "rise": 29.07,
+                "fall": 31.4,
+                "range": 39.53
               },
               "scenarios": {
-                "lowPct": -3.085,
-                "midPct": 0.376,
-                "highPct": 3.2
+                "lowPct": -1.713,
+                "midPct": 0.023,
+                "highPct": 1.598
               },
-              "medianReturnPct": 0.376,
+              "medianReturnPct": 0.023,
+              "direction": "range",
+              "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
+            },
+            {
+              "id": "trend",
+              "label": "Trend / Momentum (kNN)",
+              "referenceCases": 80,
+              "trainingCandidates": 844,
+              "probabilities": {
+                "rise": 37.21,
+                "fall": 31.4,
+                "range": 31.4
+              },
+              "scenarios": {
+                "lowPct": -1.521,
+                "midPct": 0.157,
+                "highPct": 1.433
+              },
+              "medianReturnPct": 0.157,
+              "direction": "rise",
+              "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
+            },
+            {
+              "id": "reversion",
+              "label": "RSI / Reversal (kNN)",
+              "referenceCases": 80,
+              "trainingCandidates": 844,
+              "probabilities": {
+                "rise": 36.05,
+                "fall": 34.88,
+                "range": 29.07
+              },
+              "scenarios": {
+                "lowPct": -1.672,
+                "midPct": -0.024,
+                "highPct": 1.507
+              },
+              "medianReturnPct": -0.024,
+              "direction": "rise",
+              "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
+            },
+            {
+              "id": "regime",
+              "label": "Volatility Regime (kNN)",
+              "referenceCases": 80,
+              "trainingCandidates": 844,
+              "probabilities": {
+                "rise": 29.07,
+                "fall": 41.86,
+                "range": 29.07
+              },
+              "scenarios": {
+                "lowPct": -2.06,
+                "midPct": -0.36,
+                "highPct": 1.494
+              },
+              "medianReturnPct": -0.36,
+              "direction": "fall",
+              "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
+            }
+          ],
+          "validation": {
+            "selectedByEarlyPeriod": "regime",
+            "selectedModelValidated": false,
+            "checksEarly": 94,
+            "checksLater": 52,
+            "laterBrier": 0.6716,
+            "laterBaselineBrier": 0.655,
+            "laterImprovement": -0.0166,
+            "models": [
+              {
+                "id": "analogue",
+                "trainCount": 94,
+                "holdoutCount": 52,
+                "selectionBrier": 0.6629,
+                "holdoutBrier": 0.6819,
+                "holdoutBaselineBrier": 0.655,
+                "holdoutDirectionHitRate": 25,
+                "holdoutImprovement": -0.0269,
+                "minHoldoutNeeded": 20,
+                "validated": false
+              },
+              {
+                "id": "trend",
+                "trainCount": 94,
+                "holdoutCount": 52,
+                "selectionBrier": 0.6625,
+                "holdoutBrier": 0.6709,
+                "holdoutBaselineBrier": 0.655,
+                "holdoutDirectionHitRate": 28.8,
+                "holdoutImprovement": -0.0159,
+                "minHoldoutNeeded": 20,
+                "validated": false
+              },
+              {
+                "id": "reversion",
+                "trainCount": 94,
+                "holdoutCount": 52,
+                "selectionBrier": 0.6682,
+                "holdoutBrier": 0.6802,
+                "holdoutBaselineBrier": 0.655,
+                "holdoutDirectionHitRate": 32.7,
+                "holdoutImprovement": -0.0252,
+                "minHoldoutNeeded": 20,
+                "validated": false
+              },
+              {
+                "id": "regime",
+                "trainCount": 94,
+                "holdoutCount": 52,
+                "selectionBrier": 0.6532,
+                "holdoutBrier": 0.6716,
+                "holdoutBaselineBrier": 0.655,
+                "holdoutDirectionHitRate": 34.6,
+                "holdoutImprovement": -0.0166,
+                "minHoldoutNeeded": 20,
+                "validated": false
+              }
+            ],
+            "rule": "The model is selected on EARLIER walk-forward origins and must beat a rolling baseline on LATER untouched origins (at least 20 checks; Brier improvement ≥ 0.025).",
+            "note": "No model has proven a meaningful out-of-sample improvement for this forecast period."
+          },
+          "confidence": "unproven",
+          "conditionalHistoricalFrequencies": {
+            "rise": 29.07,
+            "fall": 41.86,
+            "range": 29.07
+          },
+          "scenarios": {
+            "lowPct": -2.06,
+            "midPct": -0.36,
+            "highPct": 1.494
+          },
+          "indicativeUsdOzRange": {
+            "lowUsdOz": 3544.31,
+            "midUsdOz": 3605.83,
+            "highUsdOz": 3672.93
+          },
+          "explanation": "Research only: disagreement and model errors prevent a reliable price-direction claim.",
+          "note": "Percentage values represent frequencies from matched historical cases, not a validated probability of future returns."
+        },
+        {
+          "days": 3,
+          "sessions": 2,
+          "thresholdPct": 0.707,
+          "bias": "fall",
+          "consensus": {
+            "rise": 1,
+            "fall": 1,
+            "range": 2,
+            "total": 4
+          },
+          "modelCount": 4,
+          "models": [
+            {
+              "id": "analogue",
+              "label": "Historical Similarity (kNN)",
+              "referenceCases": 80,
+              "trainingCandidates": 843,
+              "probabilities": {
+                "rise": 38.37,
+                "fall": 29.07,
+                "range": 32.56
+              },
+              "scenarios": {
+                "lowPct": -1.919,
+                "midPct": 0.267,
+                "highPct": 2.426
+              },
+              "medianReturnPct": 0.267,
+              "direction": "rise",
+              "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
+            },
+            {
+              "id": "trend",
+              "label": "Trend / Momentum (kNN)",
+              "referenceCases": 80,
+              "trainingCandidates": 843,
+              "probabilities": {
+                "rise": 30.23,
+                "fall": 30.23,
+                "range": 39.53
+              },
+              "scenarios": {
+                "lowPct": -2.029,
+                "midPct": -0.169,
+                "highPct": 1.897
+              },
+              "medianReturnPct": -0.169,
+              "direction": "range",
+              "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
+            },
+            {
+              "id": "reversion",
+              "label": "RSI / Reversal (kNN)",
+              "referenceCases": 80,
+              "trainingCandidates": 843,
+              "probabilities": {
+                "rise": 30.23,
+                "fall": 32.56,
+                "range": 37.21
+              },
+              "scenarios": {
+                "lowPct": -2.087,
+                "midPct": -0.241,
+                "highPct": 2.204
+              },
+              "medianReturnPct": -0.241,
+              "direction": "range",
+              "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
+            },
+            {
+              "id": "regime",
+              "label": "Volatility Regime (kNN)",
+              "referenceCases": 80,
+              "trainingCandidates": 843,
+              "probabilities": {
+                "rise": 22.09,
+                "fall": 40.7,
+                "range": 37.21
+              },
+              "scenarios": {
+                "lowPct": -2.82,
+                "midPct": -0.432,
+                "highPct": 1.898
+              },
+              "medianReturnPct": -0.432,
+              "direction": "fall",
+              "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
+            }
+          ],
+          "validation": {
+            "selectedByEarlyPeriod": "regime",
+            "selectedModelValidated": false,
+            "checksEarly": 94,
+            "checksLater": 52,
+            "laterBrier": 0.6776,
+            "laterBaselineBrier": 0.6705,
+            "laterImprovement": -0.0071,
+            "models": [
+              {
+                "id": "analogue",
+                "trainCount": 94,
+                "holdoutCount": 52,
+                "selectionBrier": 0.7015,
+                "holdoutBrier": 0.663,
+                "holdoutBaselineBrier": 0.6705,
+                "holdoutDirectionHitRate": 44.2,
+                "holdoutImprovement": 0.0075,
+                "minHoldoutNeeded": 20,
+                "validated": false
+              },
+              {
+                "id": "trend",
+                "trainCount": 94,
+                "holdoutCount": 52,
+                "selectionBrier": 0.6962,
+                "holdoutBrier": 0.6903,
+                "holdoutBaselineBrier": 0.6705,
+                "holdoutDirectionHitRate": 34.6,
+                "holdoutImprovement": -0.0198,
+                "minHoldoutNeeded": 20,
+                "validated": false
+              },
+              {
+                "id": "reversion",
+                "trainCount": 94,
+                "holdoutCount": 52,
+                "selectionBrier": 0.6945,
+                "holdoutBrier": 0.6947,
+                "holdoutBaselineBrier": 0.6705,
+                "holdoutDirectionHitRate": 28.8,
+                "holdoutImprovement": -0.0242,
+                "minHoldoutNeeded": 20,
+                "validated": false
+              },
+              {
+                "id": "regime",
+                "trainCount": 94,
+                "holdoutCount": 52,
+                "selectionBrier": 0.6772,
+                "holdoutBrier": 0.6776,
+                "holdoutBaselineBrier": 0.6705,
+                "holdoutDirectionHitRate": 32.7,
+                "holdoutImprovement": -0.0071,
+                "minHoldoutNeeded": 20,
+                "validated": false
+              }
+            ],
+            "rule": "The model is selected on EARLIER walk-forward origins and must beat a rolling baseline on LATER untouched origins (at least 20 checks; Brier improvement ≥ 0.025).",
+            "note": "No model has proven a meaningful out-of-sample improvement for this forecast period."
+          },
+          "confidence": "unproven",
+          "conditionalHistoricalFrequencies": {
+            "rise": 22.09,
+            "fall": 40.7,
+            "range": 37.21
+          },
+          "scenarios": {
+            "lowPct": -2.82,
+            "midPct": -0.432,
+            "highPct": 1.898
+          },
+          "indicativeUsdOzRange": {
+            "lowUsdOz": 3516.81,
+            "midUsdOz": 3603.23,
+            "highUsdOz": 3687.55
+          },
+          "explanation": "Research only: disagreement and model errors prevent a reliable price-direction claim.",
+          "note": "Percentage values represent frequencies from matched historical cases, not a validated probability of future returns."
+        },
+        {
+          "days": 7,
+          "sessions": 5,
+          "thresholdPct": 1.118,
+          "bias": "rise",
+          "consensus": {
+            "rise": 2,
+            "fall": 2,
+            "range": 0,
+            "total": 4
+          },
+          "modelCount": 4,
+          "models": [
+            {
+              "id": "analogue",
+              "label": "Historical Similarity (kNN)",
+              "referenceCases": 80,
+              "trainingCandidates": 840,
+              "probabilities": {
+                "rise": 39.53,
+                "fall": 23.26,
+                "range": 37.21
+              },
+              "scenarios": {
+                "lowPct": -2.902,
+                "midPct": 0.586,
+                "highPct": 3.145
+              },
+              "medianReturnPct": 0.586,
               "direction": "rise",
               "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
             },
@@ -1336,15 +1358,15 @@
               "trainingCandidates": 840,
               "probabilities": {
                 "rise": 34.88,
-                "fall": 31.4,
-                "range": 33.72
+                "fall": 32.56,
+                "range": 32.56
               },
               "scenarios": {
-                "lowPct": -3.622,
-                "midPct": 0.323,
-                "highPct": 2.985
+                "lowPct": -3.306,
+                "midPct": 0.21,
+                "highPct": 2.866
               },
-              "medianReturnPct": 0.323,
+              "medianReturnPct": 0.21,
               "direction": "rise",
               "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
             },
@@ -1354,17 +1376,17 @@
               "referenceCases": 80,
               "trainingCandidates": 840,
               "probabilities": {
-                "rise": 31.4,
-                "fall": 32.56,
-                "range": 36.05
+                "rise": 33.72,
+                "fall": 36.05,
+                "range": 30.23
               },
               "scenarios": {
-                "lowPct": -3.666,
-                "midPct": 0.088,
-                "highPct": 2.482
+                "lowPct": -3.911,
+                "midPct": -0.053,
+                "highPct": 2.611
               },
-              "medianReturnPct": 0.088,
-              "direction": "range",
+              "medianReturnPct": -0.053,
+              "direction": "fall",
               "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
             },
             {
@@ -1373,16 +1395,16 @@
               "referenceCases": 80,
               "trainingCandidates": 840,
               "probabilities": {
-                "rise": 22.09,
-                "fall": 45.35,
-                "range": 32.56
+                "rise": 24.42,
+                "fall": 39.53,
+                "range": 36.05
               },
               "scenarios": {
-                "lowPct": -5.628,
-                "midPct": -0.895,
-                "highPct": 2.611
+                "lowPct": -5.204,
+                "midPct": -0.761,
+                "highPct": 2.829
               },
-              "medianReturnPct": -0.895,
+              "medianReturnPct": -0.761,
               "direction": "fall",
               "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
             }
@@ -1392,19 +1414,19 @@
             "selectedModelValidated": false,
             "checksEarly": 94,
             "checksLater": 52,
-            "laterBrier": 0.7133,
-            "laterBaselineBrier": 0.6889,
-            "laterImprovement": -0.0244,
+            "laterBrier": 0.6784,
+            "laterBaselineBrier": 0.6432,
+            "laterImprovement": -0.0352,
             "models": [
               {
                 "id": "analogue",
                 "trainCount": 94,
                 "holdoutCount": 52,
-                "selectionBrier": 0.6954,
-                "holdoutBrier": 0.7133,
-                "holdoutBaselineBrier": 0.6889,
-                "holdoutDirectionHitRate": 34.6,
-                "holdoutImprovement": -0.0244,
+                "selectionBrier": 0.6863,
+                "holdoutBrier": 0.6784,
+                "holdoutBaselineBrier": 0.6432,
+                "holdoutDirectionHitRate": 40.4,
+                "holdoutImprovement": -0.0352,
                 "minHoldoutNeeded": 20,
                 "validated": false
               },
@@ -1412,11 +1434,11 @@
                 "id": "trend",
                 "trainCount": 94,
                 "holdoutCount": 52,
-                "selectionBrier": 0.6963,
-                "holdoutBrier": 0.7259,
-                "holdoutBaselineBrier": 0.6889,
-                "holdoutDirectionHitRate": 21.2,
-                "holdoutImprovement": -0.037,
+                "selectionBrier": 0.6918,
+                "holdoutBrier": 0.7091,
+                "holdoutBaselineBrier": 0.6432,
+                "holdoutDirectionHitRate": 28.8,
+                "holdoutImprovement": -0.0659,
                 "minHoldoutNeeded": 20,
                 "validated": false
               },
@@ -1424,11 +1446,11 @@
                 "id": "reversion",
                 "trainCount": 94,
                 "holdoutCount": 52,
-                "selectionBrier": 0.7038,
-                "holdoutBrier": 0.7298,
-                "holdoutBaselineBrier": 0.6889,
-                "holdoutDirectionHitRate": 19.2,
-                "holdoutImprovement": -0.0409,
+                "selectionBrier": 0.6896,
+                "holdoutBrier": 0.7081,
+                "holdoutBaselineBrier": 0.6432,
+                "holdoutDirectionHitRate": 25,
+                "holdoutImprovement": -0.0649,
                 "minHoldoutNeeded": 20,
                 "validated": false
               },
@@ -1436,11 +1458,11 @@
                 "id": "regime",
                 "trainCount": 94,
                 "holdoutCount": 52,
-                "selectionBrier": 0.7068,
-                "holdoutBrier": 0.7134,
-                "holdoutBaselineBrier": 0.6889,
-                "holdoutDirectionHitRate": 34.6,
-                "holdoutImprovement": -0.0245,
+                "selectionBrier": 0.6883,
+                "holdoutBrier": 0.6686,
+                "holdoutBaselineBrier": 0.6432,
+                "holdoutDirectionHitRate": 44.2,
+                "holdoutImprovement": -0.0254,
                 "minHoldoutNeeded": 20,
                 "validated": false
               }
@@ -1450,19 +1472,19 @@
           },
           "confidence": "unproven",
           "conditionalHistoricalFrequencies": {
-            "rise": 38.37,
-            "fall": 25.58,
-            "range": 36.05
+            "rise": 39.53,
+            "fall": 23.26,
+            "range": 37.21
           },
           "scenarios": {
-            "lowPct": -3.085,
-            "midPct": 0.376,
-            "highPct": 3.2
+            "lowPct": -2.902,
+            "midPct": 0.586,
+            "highPct": 3.145
           },
           "indicativeUsdOzRange": {
-            "lowUsdOz": 3510.86,
-            "midUsdOz": 3636.24,
-            "highUsdOz": 3738.54
+            "lowUsdOz": 3513.84,
+            "midUsdOz": 3640.07,
+            "highUsdOz": 3732.67
           },
           "explanation": "Research only: disagreement and model errors prevent a reliable price-direction claim.",
           "note": "Percentage values represent frequencies from matched historical cases, not a validated probability of future returns."
@@ -1471,11 +1493,11 @@
           "days": 14,
           "sessions": 10,
           "thresholdPct": 1.581,
-          "bias": "fall",
+          "bias": "rise",
           "consensus": {
             "rise": 1,
-            "fall": 3,
-            "range": 0,
+            "fall": 1,
+            "range": 2,
             "total": 4
           },
           "modelCount": 4,
@@ -1486,17 +1508,17 @@
               "referenceCases": 80,
               "trainingCandidates": 835,
               "probabilities": {
-                "rise": 40.7,
-                "fall": 23.26,
-                "range": 36.05
+                "rise": 38.37,
+                "fall": 19.77,
+                "range": 41.86
               },
               "scenarios": {
-                "lowPct": -7.288,
-                "midPct": 0.884,
-                "highPct": 5.706
+                "lowPct": -4.583,
+                "midPct": 0.677,
+                "highPct": 5.529
               },
-              "medianReturnPct": 0.884,
-              "direction": "rise",
+              "medianReturnPct": 0.677,
+              "direction": "range",
               "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
             },
             {
@@ -1506,16 +1528,16 @@
               "trainingCandidates": 835,
               "probabilities": {
                 "rise": 34.88,
-                "fall": 37.21,
-                "range": 27.91
+                "fall": 30.23,
+                "range": 34.88
               },
               "scenarios": {
-                "lowPct": -4.968,
-                "midPct": -0.669,
-                "highPct": 7.835
+                "lowPct": -4.601,
+                "midPct": 0.108,
+                "highPct": 4.013
               },
-              "medianReturnPct": -0.669,
-              "direction": "fall",
+              "medianReturnPct": 0.108,
+              "direction": "rise",
               "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
             },
             {
@@ -1524,17 +1546,17 @@
               "referenceCases": 80,
               "trainingCandidates": 835,
               "probabilities": {
-                "rise": 33.72,
-                "fall": 34.88,
-                "range": 31.4
+                "rise": 30.23,
+                "fall": 32.56,
+                "range": 37.21
               },
               "scenarios": {
-                "lowPct": -4.804,
-                "midPct": -0.715,
-                "highPct": 5.265
+                "lowPct": -4.883,
+                "midPct": -0.33,
+                "highPct": 2.893
               },
-              "medianReturnPct": -0.715,
-              "direction": "fall",
+              "medianReturnPct": -0.33,
+              "direction": "range",
               "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
             },
             {
@@ -1543,38 +1565,38 @@
               "referenceCases": 80,
               "trainingCandidates": 835,
               "probabilities": {
-                "rise": 23.26,
-                "fall": 52.33,
-                "range": 24.42
+                "rise": 25.58,
+                "fall": 45.35,
+                "range": 29.07
               },
               "scenarios": {
-                "lowPct": -7.288,
-                "midPct": -1.851,
-                "highPct": 4.049
+                "lowPct": -7.247,
+                "midPct": -1.172,
+                "highPct": 6.187
               },
-              "medianReturnPct": -1.851,
+              "medianReturnPct": -1.172,
               "direction": "fall",
               "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
             }
           ],
           "validation": {
-            "selectedByEarlyPeriod": "reversion",
+            "selectedByEarlyPeriod": "trend",
             "selectedModelValidated": false,
             "checksEarly": 63,
             "checksLater": 34,
-            "laterBrier": 0.7817,
-            "laterBaselineBrier": 0.66,
-            "laterImprovement": -0.1217,
+            "laterBrier": 0.743,
+            "laterBaselineBrier": 0.6441,
+            "laterImprovement": -0.0989,
             "models": [
               {
                 "id": "analogue",
                 "trainCount": 63,
                 "holdoutCount": 34,
-                "selectionBrier": 0.7213,
-                "holdoutBrier": 0.7123,
-                "holdoutBaselineBrier": 0.66,
-                "holdoutDirectionHitRate": 29.4,
-                "holdoutImprovement": -0.0523,
+                "selectionBrier": 0.7211,
+                "holdoutBrier": 0.7014,
+                "holdoutBaselineBrier": 0.6441,
+                "holdoutDirectionHitRate": 41.2,
+                "holdoutImprovement": -0.0573,
                 "minHoldoutNeeded": 20,
                 "validated": false
               },
@@ -1582,11 +1604,11 @@
                 "id": "trend",
                 "trainCount": 63,
                 "holdoutCount": 34,
-                "selectionBrier": 0.7124,
-                "holdoutBrier": 0.7799,
-                "holdoutBaselineBrier": 0.66,
+                "selectionBrier": 0.6919,
+                "holdoutBrier": 0.743,
+                "holdoutBaselineBrier": 0.6441,
                 "holdoutDirectionHitRate": 23.5,
-                "holdoutImprovement": -0.1199,
+                "holdoutImprovement": -0.0989,
                 "minHoldoutNeeded": 20,
                 "validated": false
               },
@@ -1594,11 +1616,11 @@
                 "id": "reversion",
                 "trainCount": 63,
                 "holdoutCount": 34,
-                "selectionBrier": 0.7072,
-                "holdoutBrier": 0.7817,
-                "holdoutBaselineBrier": 0.66,
-                "holdoutDirectionHitRate": 26.5,
-                "holdoutImprovement": -0.1217,
+                "selectionBrier": 0.6938,
+                "holdoutBrier": 0.7512,
+                "holdoutBaselineBrier": 0.6441,
+                "holdoutDirectionHitRate": 23.5,
+                "holdoutImprovement": -0.1071,
                 "minHoldoutNeeded": 20,
                 "validated": false
               },
@@ -1606,11 +1628,11 @@
                 "id": "regime",
                 "trainCount": 63,
                 "holdoutCount": 34,
-                "selectionBrier": 0.7559,
-                "holdoutBrier": 0.7681,
-                "holdoutBaselineBrier": 0.66,
-                "holdoutDirectionHitRate": 20.6,
-                "holdoutImprovement": -0.1081,
+                "selectionBrier": 0.7308,
+                "holdoutBrier": 0.7332,
+                "holdoutBaselineBrier": 0.6441,
+                "holdoutDirectionHitRate": 26.5,
+                "holdoutImprovement": -0.0891,
                 "minHoldoutNeeded": 20,
                 "validated": false
               }
@@ -1620,19 +1642,19 @@
           },
           "confidence": "unproven",
           "conditionalHistoricalFrequencies": {
-            "rise": 33.72,
-            "fall": 34.88,
-            "range": 31.4
+            "rise": 34.88,
+            "fall": 30.23,
+            "range": 34.88
           },
           "scenarios": {
-            "lowPct": -4.804,
-            "midPct": -0.715,
-            "highPct": 5.265
+            "lowPct": -4.601,
+            "midPct": 0.108,
+            "highPct": 4.013
           },
           "indicativeUsdOzRange": {
-            "lowUsdOz": 3448.59,
-            "midUsdOz": 3596.72,
-            "highUsdOz": 3813.35
+            "lowUsdOz": 3452.36,
+            "midUsdOz": 3622.77,
+            "highUsdOz": 3764.08
           },
           "explanation": "Research only: disagreement and model errors prevent a reliable price-direction claim.",
           "note": "Percentage values represent frequencies from matched historical cases, not a validated probability of future returns."
@@ -1656,16 +1678,16 @@
               "referenceCases": 80,
               "trainingCandidates": 824,
               "probabilities": {
-                "rise": 50,
-                "fall": 26.74,
-                "range": 23.26
+                "rise": 44.19,
+                "fall": 24.42,
+                "range": 31.4
               },
               "scenarios": {
-                "lowPct": -7.776,
-                "midPct": 2.863,
-                "highPct": 10.061
+                "lowPct": -6.404,
+                "midPct": 1.75,
+                "highPct": 9.79
               },
-              "medianReturnPct": 2.863,
+              "medianReturnPct": 1.75,
               "direction": "rise",
               "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
             },
@@ -1675,16 +1697,16 @@
               "referenceCases": 80,
               "trainingCandidates": 824,
               "probabilities": {
-                "rise": 38.37,
-                "fall": 48.84,
+                "rise": 41.86,
+                "fall": 45.35,
                 "range": 12.79
               },
               "scenarios": {
-                "lowPct": -9.715,
-                "midPct": -2.171,
-                "highPct": 10.118
+                "lowPct": -9.482,
+                "midPct": -0.449,
+                "highPct": 7.934
               },
-              "medianReturnPct": -2.171,
+              "medianReturnPct": -0.449,
               "direction": "fall",
               "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
             },
@@ -1694,16 +1716,16 @@
               "referenceCases": 80,
               "trainingCandidates": 824,
               "probabilities": {
-                "rise": 36.05,
-                "fall": 48.84,
-                "range": 15.12
+                "rise": 34.88,
+                "fall": 52.33,
+                "range": 12.79
               },
               "scenarios": {
-                "lowPct": -9.7,
-                "midPct": -2.09,
-                "highPct": 10.55
+                "lowPct": -9.482,
+                "midPct": -3.279,
+                "highPct": 9.165
               },
-              "medianReturnPct": -2.09,
+              "medianReturnPct": -3.279,
               "direction": "fall",
               "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
             },
@@ -1713,16 +1735,16 @@
               "referenceCases": 80,
               "trainingCandidates": 824,
               "probabilities": {
-                "rise": 27.91,
-                "fall": 60.47,
-                "range": 11.63
+                "rise": 33.72,
+                "fall": 56.98,
+                "range": 9.3
               },
               "scenarios": {
-                "lowPct": -9.433,
-                "midPct": -3.982,
-                "highPct": 10.898
+                "lowPct": -10.329,
+                "midPct": -3.89,
+                "highPct": 10.142
               },
-              "medianReturnPct": -3.982,
+              "medianReturnPct": -3.89,
               "direction": "fall",
               "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
             }
@@ -1740,11 +1762,11 @@
                 "id": "analogue",
                 "trainCount": 27,
                 "holdoutCount": 15,
-                "selectionBrier": 0.7885,
-                "holdoutBrier": 0.8082,
-                "holdoutBaselineBrier": 0.6369,
-                "holdoutDirectionHitRate": 26.7,
-                "holdoutImprovement": -0.1713,
+                "selectionBrier": 0.7431,
+                "holdoutBrier": 0.8139,
+                "holdoutBaselineBrier": 0.6503,
+                "holdoutDirectionHitRate": 20,
+                "holdoutImprovement": -0.1636,
                 "minHoldoutNeeded": 20,
                 "validated": false
               },
@@ -1752,11 +1774,11 @@
                 "id": "trend",
                 "trainCount": 27,
                 "holdoutCount": 15,
-                "selectionBrier": 0.7304,
-                "holdoutBrier": 0.8475,
-                "holdoutBaselineBrier": 0.6369,
-                "holdoutDirectionHitRate": 20,
-                "holdoutImprovement": -0.2106,
+                "selectionBrier": 0.7474,
+                "holdoutBrier": 0.8406,
+                "holdoutBaselineBrier": 0.6503,
+                "holdoutDirectionHitRate": 26.7,
+                "holdoutImprovement": -0.1903,
                 "minHoldoutNeeded": 20,
                 "validated": false
               },
@@ -1764,11 +1786,11 @@
                 "id": "reversion",
                 "trainCount": 27,
                 "holdoutCount": 15,
-                "selectionBrier": 0.7575,
-                "holdoutBrier": 0.866,
-                "holdoutBaselineBrier": 0.6369,
-                "holdoutDirectionHitRate": 20,
-                "holdoutImprovement": -0.2291,
+                "selectionBrier": 0.7456,
+                "holdoutBrier": 0.8779,
+                "holdoutBaselineBrier": 0.6503,
+                "holdoutDirectionHitRate": 13.3,
+                "holdoutImprovement": -0.2276,
                 "minHoldoutNeeded": 20,
                 "validated": false
               },
@@ -1776,11 +1798,11 @@
                 "id": "regime",
                 "trainCount": 27,
                 "holdoutCount": 15,
-                "selectionBrier": 0.821,
-                "holdoutBrier": 0.8324,
-                "holdoutBaselineBrier": 0.6369,
+                "selectionBrier": 0.8437,
+                "holdoutBrier": 0.8417,
+                "holdoutBaselineBrier": 0.6503,
                 "holdoutDirectionHitRate": 13.3,
-                "holdoutImprovement": -0.1955,
+                "holdoutImprovement": -0.1914,
                 "minHoldoutNeeded": 20,
                 "validated": false
               }
@@ -1790,19 +1812,19 @@
           },
           "confidence": "unproven",
           "conditionalHistoricalFrequencies": {
-            "rise": 50,
-            "fall": 26.74,
-            "range": 23.26
+            "rise": 44.19,
+            "fall": 24.42,
+            "range": 31.4
           },
           "scenarios": {
-            "lowPct": -7.776,
-            "midPct": 2.863,
-            "highPct": 10.061
+            "lowPct": -6.404,
+            "midPct": 1.75,
+            "highPct": 9.79
           },
           "indicativeUsdOzRange": {
-            "lowUsdOz": 3340.93,
-            "midUsdOz": 3726.34,
-            "highUsdOz": 3987.09
+            "lowUsdOz": 3387.11,
+            "midUsdOz": 3682.19,
+            "highUsdOz": 3973.15
           },
           "explanation": "Research only: disagreement and model errors prevent a reliable price-direction claim.",
           "note": "Percentage values represent frequencies from matched historical cases, not a validated probability of future returns."
@@ -1826,16 +1848,16 @@
               "referenceCases": 80,
               "trainingCandidates": 782,
               "probabilities": {
-                "rise": 62.79,
-                "fall": 22.09,
-                "range": 15.12
+                "rise": 67.44,
+                "fall": 23.26,
+                "range": 9.3
               },
               "scenarios": {
-                "lowPct": -14.016,
-                "midPct": 9.316,
-                "highPct": 21.275
+                "lowPct": -14.511,
+                "midPct": 8.886,
+                "highPct": 17.168
               },
-              "medianReturnPct": 9.316,
+              "medianReturnPct": 8.886,
               "direction": "rise",
               "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
             },
@@ -1845,16 +1867,16 @@
               "referenceCases": 80,
               "trainingCandidates": 782,
               "probabilities": {
-                "rise": 44.19,
-                "fall": 16.28,
-                "range": 39.53
+                "rise": 52.33,
+                "fall": 18.6,
+                "range": 29.07
               },
               "scenarios": {
-                "lowPct": -6.314,
-                "midPct": 3.435,
-                "highPct": 17.654
+                "lowPct": -11.352,
+                "midPct": 4.717,
+                "highPct": 18.457
               },
-              "medianReturnPct": 3.435,
+              "medianReturnPct": 4.717,
               "direction": "rise",
               "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
             },
@@ -1864,16 +1886,16 @@
               "referenceCases": 80,
               "trainingCandidates": 782,
               "probabilities": {
-                "rise": 41.86,
-                "fall": 17.44,
-                "range": 40.7
+                "rise": 47.67,
+                "fall": 19.77,
+                "range": 32.56
               },
               "scenarios": {
                 "lowPct": -11.352,
-                "midPct": 3.069,
-                "highPct": 18.419
+                "midPct": 3.812,
+                "highPct": 17.654
               },
-              "medianReturnPct": 3.069,
+              "medianReturnPct": 3.812,
               "direction": "rise",
               "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
             },
@@ -1883,16 +1905,16 @@
               "referenceCases": 80,
               "trainingCandidates": 782,
               "probabilities": {
-                "rise": 30.23,
-                "fall": 24.42,
-                "range": 45.35
+                "rise": 36.05,
+                "fall": 26.74,
+                "range": 37.21
               },
               "scenarios": {
-                "lowPct": -8.399,
-                "midPct": 0.872,
-                "highPct": 12.196
+                "lowPct": -10.592,
+                "midPct": 0.785,
+                "highPct": 14.627
               },
-              "medianReturnPct": 0.872,
+              "medianReturnPct": 0.785,
               "direction": "range",
               "note": "Conditional frequencies of similar historical samples, NOT verified forward probabilities."
             }
@@ -1910,11 +1932,11 @@
                 "id": "analogue",
                 "trainCount": 9,
                 "holdoutCount": 5,
-                "selectionBrier": 0.6688,
-                "holdoutBrier": 1.6205,
-                "holdoutBaselineBrier": 1.2704,
+                "selectionBrier": 0.6005,
+                "holdoutBrier": 1.6213,
+                "holdoutBaselineBrier": 1.2666,
                 "holdoutDirectionHitRate": 0,
-                "holdoutImprovement": -0.3501,
+                "holdoutImprovement": -0.3547,
                 "minHoldoutNeeded": 20,
                 "validated": false
               },
@@ -1922,11 +1944,11 @@
                 "id": "trend",
                 "trainCount": 9,
                 "holdoutCount": 5,
-                "selectionBrier": 0.6866,
-                "holdoutBrier": 1.4585,
-                "holdoutBaselineBrier": 1.2704,
+                "selectionBrier": 0.6406,
+                "holdoutBrier": 1.4454,
+                "holdoutBaselineBrier": 1.2666,
                 "holdoutDirectionHitRate": 0,
-                "holdoutImprovement": -0.1881,
+                "holdoutImprovement": -0.1788,
                 "minHoldoutNeeded": 20,
                 "validated": false
               },
@@ -1934,11 +1956,11 @@
                 "id": "reversion",
                 "trainCount": 9,
                 "holdoutCount": 5,
-                "selectionBrier": 0.6969,
-                "holdoutBrier": 1.4631,
-                "holdoutBaselineBrier": 1.2704,
+                "selectionBrier": 0.638,
+                "holdoutBrier": 1.461,
+                "holdoutBaselineBrier": 1.2666,
                 "holdoutDirectionHitRate": 0,
-                "holdoutImprovement": -0.1927,
+                "holdoutImprovement": -0.1944,
                 "minHoldoutNeeded": 20,
                 "validated": false
               },
@@ -1946,11 +1968,11 @@
                 "id": "regime",
                 "trainCount": 9,
                 "holdoutCount": 5,
-                "selectionBrier": 0.7175,
-                "holdoutBrier": 1.702,
-                "holdoutBaselineBrier": 1.2704,
+                "selectionBrier": 0.6085,
+                "holdoutBrier": 1.6963,
+                "holdoutBaselineBrier": 1.2666,
                 "holdoutDirectionHitRate": 0,
-                "holdoutImprovement": -0.4316,
+                "holdoutImprovement": -0.4297,
                 "minHoldoutNeeded": 20,
                 "validated": false
               }
@@ -1960,19 +1982,19 @@
           },
           "confidence": "unproven",
           "conditionalHistoricalFrequencies": {
-            "rise": 62.79,
-            "fall": 22.09,
-            "range": 15.12
+            "rise": 67.44,
+            "fall": 23.26,
+            "range": 9.3
           },
           "scenarios": {
-            "lowPct": -14.016,
-            "midPct": 9.316,
-            "highPct": 21.275
+            "lowPct": -14.511,
+            "midPct": 8.886,
+            "highPct": 17.168
           },
           "indicativeUsdOzRange": {
-            "lowUsdOz": 3114.87,
-            "midUsdOz": 3960.1,
-            "highUsdOz": 4393.33
+            "lowUsdOz": 3093.73,
+            "midUsdOz": 3940.43,
+            "highUsdOz": 4240.15
           },
           "explanation": "Research only: disagreement and model errors prevent a reliable price-direction claim.",
           "note": "Percentage values represent frequencies from matched historical cases, not a validated probability of future returns."
@@ -1988,26 +2010,26 @@
     "ultra": {
       "version": "6.0",
       "status": "research_available",
-      "generatedAt": "2026-12-21T19:24:29.917Z",
+      "generatedAt": "2026-12-22T01:50:43.545Z",
       "url": "https://raw.githubusercontent.com/safnaz2196/safnas-market-intelligence/main/market-intelligence/gold-ultra-v60.json"
     },
     "professional": {
       "version": "5.9",
-      "generatedAt": "2026-12-21T19:24:29.917Z",
+      "generatedAt": "2026-12-22T01:50:43.545Z",
       "status": "research_available",
       "summary": {
         "modelsCompared": 5,
         "periods": 6,
         "purgedHoldoutSupported": 0,
         "forwardSettled": 5,
-        "forwardPending": 133,
+        "forwardPending": 139,
         "headline": "Evidence-first gold intelligence — no unfounded price certainty"
       },
       "url": "https://raw.githubusercontent.com/safnaz2196/safnas-market-intelligence/main/market-intelligence/gold-professional-v59.json"
     },
     "forecastJournal": {
-      "recorded": 138,
-      "pending": 133,
+      "recorded": 144,
+      "pending": 139,
       "resolved": 5,
       "passed": 2,
       "failed": 3,
@@ -2016,9 +2038,9 @@
       "byHorizon": [
         {
           "days": 1,
-          "recorded": 23,
+          "recorded": 24,
           "resolved": 1,
-          "pending": 22,
+          "pending": 23,
           "passed": 0,
           "failed": 1,
           "hitRate": 0,
@@ -2028,9 +2050,9 @@
         },
         {
           "days": 3,
-          "recorded": 23,
+          "recorded": 24,
           "resolved": 1,
-          "pending": 22,
+          "pending": 23,
           "passed": 0,
           "failed": 1,
           "hitRate": 0,
@@ -2040,9 +2062,9 @@
         },
         {
           "days": 7,
-          "recorded": 23,
+          "recorded": 24,
           "resolved": 1,
-          "pending": 22,
+          "pending": 23,
           "passed": 1,
           "failed": 0,
           "hitRate": 100,
@@ -2052,9 +2074,9 @@
         },
         {
           "days": 14,
-          "recorded": 23,
+          "recorded": 24,
           "resolved": 1,
-          "pending": 22,
+          "pending": 23,
           "passed": 1,
           "failed": 0,
           "hitRate": 100,
@@ -2064,9 +2086,9 @@
         },
         {
           "days": 30,
-          "recorded": 23,
+          "recorded": 24,
           "resolved": 1,
-          "pending": 22,
+          "pending": 23,
           "passed": 0,
           "failed": 1,
           "hitRate": 0,
@@ -2076,9 +2098,9 @@
         },
         {
           "days": 90,
-          "recorded": 23,
+          "recorded": 24,
           "resolved": 0,
-          "pending": 23,
+          "pending": 24,
           "passed": 0,
           "failed": 0,
           "hitRate": null,
@@ -2535,9 +2557,663 @@
     },
     "predictionHistory": {
       "version": "5.7",
-      "generatedAt": "2026-12-21T19:24:29.917Z",
+      "generatedAt": "2026-12-22T01:50:43.545Z",
       "url": "https://raw.githubusercontent.com/safnaz2196/safnas-market-intelligence/main/market-intelligence/gold-prediction-history-v57.json",
       "recent": [
+        {
+          "id": "2026-12-22|90",
+          "originDate": "2026-12-22",
+          "createdAt": "2026-12-22T01:50:43.545Z",
+          "days": 90,
+          "sessions": 63,
+          "referenceUsdOz": 3618.86,
+          "predictedDirection": "rise",
+          "rawDirection": "rise",
+          "rawPositivePct": 66.667,
+          "adaptedPositivePct": null,
+          "learningApplied": false,
+          "learnedModelId": null,
+          "decisionSource": "original_analogue_unproven",
+          "modelVersion": "5.8-ensemble-research-analogue-locked",
+          "modelEdgeDemonstrated": false,
+          "scenario": {
+            "lowPct": -14.558,
+            "midPct": 8.268,
+            "highPct": 20.469
+          },
+          "frozenPriceRange": {
+            "lowUsdOz": 3092.03,
+            "midUsdOz": 3918.07,
+            "highUsdOz": 4359.6
+          },
+          "evaluationRule": "Closing price above starting price",
+          "rangePassLowUsdOz": null,
+          "rangePassHighUsdOz": null,
+          "observedCloses": 0,
+          "remainingCloses": 63,
+          "status": "pending",
+          "sourceUrl": "https://xaus.com/api/v1/history",
+          "evidence": {
+            "historyAsOf": "2026-12-22",
+            "historyCount": 900
+          },
+          "note": "Forecast was frozen before the next required dated closing observations. Historical scenario bounds are descriptive, not guaranteed limits.",
+          "multiModelSnapshot": {
+            "modelVersion": "5.8",
+            "thresholdPct": 3.969,
+            "selectedByEarlierValidation": null,
+            "historicalHoldoutValidated": false,
+            "researchBias": "rise",
+            "models": [
+              {
+                "id": "analogue",
+                "direction": "rise",
+                "referenceCases": 80,
+                "probabilities": {
+                  "rise": 67.44,
+                  "fall": 23.26,
+                  "range": 9.3
+                },
+                "scenarios": {
+                  "lowPct": -14.511,
+                  "midPct": 8.886,
+                  "highPct": 17.168
+                }
+              },
+              {
+                "id": "trend",
+                "direction": "rise",
+                "referenceCases": 80,
+                "probabilities": {
+                  "rise": 52.33,
+                  "fall": 18.6,
+                  "range": 29.07
+                },
+                "scenarios": {
+                  "lowPct": -11.352,
+                  "midPct": 4.717,
+                  "highPct": 18.457
+                }
+              },
+              {
+                "id": "reversion",
+                "direction": "rise",
+                "referenceCases": 80,
+                "probabilities": {
+                  "rise": 47.67,
+                  "fall": 19.77,
+                  "range": 32.56
+                },
+                "scenarios": {
+                  "lowPct": -11.352,
+                  "midPct": 3.812,
+                  "highPct": 17.654
+                }
+              },
+              {
+                "id": "regime",
+                "direction": "range",
+                "referenceCases": 80,
+                "probabilities": {
+                  "rise": 36.05,
+                  "fall": 26.74,
+                  "range": 37.21
+                },
+                "scenarios": {
+                  "lowPct": -10.592,
+                  "midPct": 0.785,
+                  "highPct": 14.627
+                }
+              }
+            ]
+          },
+          "snapshotHash": "a105758fbc0af37a"
+        },
+        {
+          "id": "2026-12-22|30",
+          "originDate": "2026-12-22",
+          "createdAt": "2026-12-22T01:50:43.545Z",
+          "days": 30,
+          "sessions": 21,
+          "referenceUsdOz": 3618.86,
+          "predictedDirection": "rise",
+          "rawDirection": "rise",
+          "rawPositivePct": 61.111,
+          "adaptedPositivePct": null,
+          "learningApplied": false,
+          "learnedModelId": null,
+          "decisionSource": "original_analogue_unproven",
+          "modelVersion": "5.8-ensemble-research-analogue-locked",
+          "modelEdgeDemonstrated": false,
+          "scenario": {
+            "lowPct": -6.46,
+            "midPct": 1.586,
+            "highPct": 10.068
+          },
+          "frozenPriceRange": {
+            "lowUsdOz": 3385.08,
+            "midUsdOz": 3676.26,
+            "highUsdOz": 3983.21
+          },
+          "evaluationRule": "Closing price above starting price",
+          "rangePassLowUsdOz": null,
+          "rangePassHighUsdOz": null,
+          "observedCloses": 0,
+          "remainingCloses": 21,
+          "status": "pending",
+          "sourceUrl": "https://xaus.com/api/v1/history",
+          "evidence": {
+            "historyAsOf": "2026-12-22",
+            "historyCount": 900
+          },
+          "note": "Forecast was frozen before the next required dated closing observations. Historical scenario bounds are descriptive, not guaranteed limits.",
+          "multiModelSnapshot": {
+            "modelVersion": "5.8",
+            "thresholdPct": 2.291,
+            "selectedByEarlierValidation": null,
+            "historicalHoldoutValidated": false,
+            "researchBias": "rise",
+            "models": [
+              {
+                "id": "analogue",
+                "direction": "rise",
+                "referenceCases": 80,
+                "probabilities": {
+                  "rise": 44.19,
+                  "fall": 24.42,
+                  "range": 31.4
+                },
+                "scenarios": {
+                  "lowPct": -6.404,
+                  "midPct": 1.75,
+                  "highPct": 9.79
+                }
+              },
+              {
+                "id": "trend",
+                "direction": "fall",
+                "referenceCases": 80,
+                "probabilities": {
+                  "rise": 41.86,
+                  "fall": 45.35,
+                  "range": 12.79
+                },
+                "scenarios": {
+                  "lowPct": -9.482,
+                  "midPct": -0.449,
+                  "highPct": 7.934
+                }
+              },
+              {
+                "id": "reversion",
+                "direction": "fall",
+                "referenceCases": 80,
+                "probabilities": {
+                  "rise": 34.88,
+                  "fall": 52.33,
+                  "range": 12.79
+                },
+                "scenarios": {
+                  "lowPct": -9.482,
+                  "midPct": -3.279,
+                  "highPct": 9.165
+                }
+              },
+              {
+                "id": "regime",
+                "direction": "fall",
+                "referenceCases": 80,
+                "probabilities": {
+                  "rise": 33.72,
+                  "fall": 56.98,
+                  "range": 9.3
+                },
+                "scenarios": {
+                  "lowPct": -10.329,
+                  "midPct": -3.89,
+                  "highPct": 10.142
+                }
+              }
+            ]
+          },
+          "snapshotHash": "7fd341b6e66c9352"
+        },
+        {
+          "id": "2026-12-22|14",
+          "originDate": "2026-12-22",
+          "createdAt": "2026-12-22T01:50:43.545Z",
+          "days": 14,
+          "sessions": 10,
+          "referenceUsdOz": 3618.86,
+          "predictedDirection": "range",
+          "rawDirection": "range",
+          "rawPositivePct": 52.778,
+          "adaptedPositivePct": null,
+          "learningApplied": false,
+          "learnedModelId": null,
+          "decisionSource": "original_analogue_unproven",
+          "modelVersion": "5.8-ensemble-research-analogue-locked",
+          "modelEdgeDemonstrated": false,
+          "scenario": {
+            "lowPct": -6.948,
+            "midPct": 0.146,
+            "highPct": 5.863
+          },
+          "frozenPriceRange": {
+            "lowUsdOz": 3367.42,
+            "midUsdOz": 3624.14,
+            "highUsdOz": 3831.03
+          },
+          "evaluationRule": "Closing price within ±0.5% of starting price",
+          "rangePassLowUsdOz": 3600.77,
+          "rangePassHighUsdOz": 3636.95,
+          "observedCloses": 0,
+          "remainingCloses": 10,
+          "status": "pending",
+          "sourceUrl": "https://xaus.com/api/v1/history",
+          "evidence": {
+            "historyAsOf": "2026-12-22",
+            "historyCount": 900
+          },
+          "note": "Forecast was frozen before the next required dated closing observations. Historical scenario bounds are descriptive, not guaranteed limits.",
+          "multiModelSnapshot": {
+            "modelVersion": "5.8",
+            "thresholdPct": 1.581,
+            "selectedByEarlierValidation": "trend",
+            "historicalHoldoutValidated": false,
+            "researchBias": "rise",
+            "models": [
+              {
+                "id": "analogue",
+                "direction": "range",
+                "referenceCases": 80,
+                "probabilities": {
+                  "rise": 38.37,
+                  "fall": 19.77,
+                  "range": 41.86
+                },
+                "scenarios": {
+                  "lowPct": -4.583,
+                  "midPct": 0.677,
+                  "highPct": 5.529
+                }
+              },
+              {
+                "id": "trend",
+                "direction": "rise",
+                "referenceCases": 80,
+                "probabilities": {
+                  "rise": 34.88,
+                  "fall": 30.23,
+                  "range": 34.88
+                },
+                "scenarios": {
+                  "lowPct": -4.601,
+                  "midPct": 0.108,
+                  "highPct": 4.013
+                }
+              },
+              {
+                "id": "reversion",
+                "direction": "range",
+                "referenceCases": 80,
+                "probabilities": {
+                  "rise": 30.23,
+                  "fall": 32.56,
+                  "range": 37.21
+                },
+                "scenarios": {
+                  "lowPct": -4.883,
+                  "midPct": -0.33,
+                  "highPct": 2.893
+                }
+              },
+              {
+                "id": "regime",
+                "direction": "fall",
+                "referenceCases": 80,
+                "probabilities": {
+                  "rise": 25.58,
+                  "fall": 45.35,
+                  "range": 29.07
+                },
+                "scenarios": {
+                  "lowPct": -7.247,
+                  "midPct": -1.172,
+                  "highPct": 6.187
+                }
+              }
+            ]
+          },
+          "snapshotHash": "fbecb5f62784f2d0"
+        },
+        {
+          "id": "2026-12-22|7",
+          "originDate": "2026-12-22",
+          "createdAt": "2026-12-22T01:50:43.545Z",
+          "days": 7,
+          "sessions": 5,
+          "referenceUsdOz": 3618.86,
+          "predictedDirection": "rise",
+          "rawDirection": "rise",
+          "rawPositivePct": 61.111,
+          "adaptedPositivePct": null,
+          "learningApplied": false,
+          "learnedModelId": null,
+          "decisionSource": "original_analogue_unproven",
+          "modelVersion": "5.8-ensemble-research-analogue-locked",
+          "modelEdgeDemonstrated": false,
+          "scenario": {
+            "lowPct": -2.764,
+            "midPct": 0.533,
+            "highPct": 2.902
+          },
+          "frozenPriceRange": {
+            "lowUsdOz": 3518.83,
+            "midUsdOz": 3638.15,
+            "highUsdOz": 3723.88
+          },
+          "evaluationRule": "Closing price above starting price",
+          "rangePassLowUsdOz": null,
+          "rangePassHighUsdOz": null,
+          "observedCloses": 0,
+          "remainingCloses": 5,
+          "status": "pending",
+          "sourceUrl": "https://xaus.com/api/v1/history",
+          "evidence": {
+            "historyAsOf": "2026-12-22",
+            "historyCount": 900
+          },
+          "note": "Forecast was frozen before the next required dated closing observations. Historical scenario bounds are descriptive, not guaranteed limits.",
+          "multiModelSnapshot": {
+            "modelVersion": "5.8",
+            "thresholdPct": 1.118,
+            "selectedByEarlierValidation": "analogue",
+            "historicalHoldoutValidated": false,
+            "researchBias": "rise",
+            "models": [
+              {
+                "id": "analogue",
+                "direction": "rise",
+                "referenceCases": 80,
+                "probabilities": {
+                  "rise": 39.53,
+                  "fall": 23.26,
+                  "range": 37.21
+                },
+                "scenarios": {
+                  "lowPct": -2.902,
+                  "midPct": 0.586,
+                  "highPct": 3.145
+                }
+              },
+              {
+                "id": "trend",
+                "direction": "rise",
+                "referenceCases": 80,
+                "probabilities": {
+                  "rise": 34.88,
+                  "fall": 32.56,
+                  "range": 32.56
+                },
+                "scenarios": {
+                  "lowPct": -3.306,
+                  "midPct": 0.21,
+                  "highPct": 2.866
+                }
+              },
+              {
+                "id": "reversion",
+                "direction": "fall",
+                "referenceCases": 80,
+                "probabilities": {
+                  "rise": 33.72,
+                  "fall": 36.05,
+                  "range": 30.23
+                },
+                "scenarios": {
+                  "lowPct": -3.911,
+                  "midPct": -0.053,
+                  "highPct": 2.611
+                }
+              },
+              {
+                "id": "regime",
+                "direction": "fall",
+                "referenceCases": 80,
+                "probabilities": {
+                  "rise": 24.42,
+                  "fall": 39.53,
+                  "range": 36.05
+                },
+                "scenarios": {
+                  "lowPct": -5.204,
+                  "midPct": -0.761,
+                  "highPct": 2.829
+                }
+              }
+            ]
+          },
+          "snapshotHash": "b5be0bb670878cf1"
+        },
+        {
+          "id": "2026-12-22|3",
+          "originDate": "2026-12-22",
+          "createdAt": "2026-12-22T01:50:43.545Z",
+          "days": 3,
+          "sessions": 2,
+          "referenceUsdOz": 3618.86,
+          "predictedDirection": "range",
+          "rawDirection": "range",
+          "rawPositivePct": 50,
+          "adaptedPositivePct": null,
+          "learningApplied": false,
+          "learnedModelId": null,
+          "decisionSource": "original_analogue_unproven",
+          "modelVersion": "5.8-ensemble-research-analogue-locked",
+          "modelEdgeDemonstrated": false,
+          "scenario": {
+            "lowPct": -2.013,
+            "midPct": 0.02,
+            "highPct": 1.763
+          },
+          "frozenPriceRange": {
+            "lowUsdOz": 3546.01,
+            "midUsdOz": 3619.58,
+            "highUsdOz": 3682.66
+          },
+          "evaluationRule": "Closing price within ±0.5% of starting price",
+          "rangePassLowUsdOz": 3600.77,
+          "rangePassHighUsdOz": 3636.95,
+          "observedCloses": 0,
+          "remainingCloses": 2,
+          "status": "pending",
+          "sourceUrl": "https://xaus.com/api/v1/history",
+          "evidence": {
+            "historyAsOf": "2026-12-22",
+            "historyCount": 900
+          },
+          "note": "Forecast was frozen before the next required dated closing observations. Historical scenario bounds are descriptive, not guaranteed limits.",
+          "multiModelSnapshot": {
+            "modelVersion": "5.8",
+            "thresholdPct": 0.707,
+            "selectedByEarlierValidation": "regime",
+            "historicalHoldoutValidated": false,
+            "researchBias": "fall",
+            "models": [
+              {
+                "id": "analogue",
+                "direction": "rise",
+                "referenceCases": 80,
+                "probabilities": {
+                  "rise": 38.37,
+                  "fall": 29.07,
+                  "range": 32.56
+                },
+                "scenarios": {
+                  "lowPct": -1.919,
+                  "midPct": 0.267,
+                  "highPct": 2.426
+                }
+              },
+              {
+                "id": "trend",
+                "direction": "range",
+                "referenceCases": 80,
+                "probabilities": {
+                  "rise": 30.23,
+                  "fall": 30.23,
+                  "range": 39.53
+                },
+                "scenarios": {
+                  "lowPct": -2.029,
+                  "midPct": -0.169,
+                  "highPct": 1.897
+                }
+              },
+              {
+                "id": "reversion",
+                "direction": "range",
+                "referenceCases": 80,
+                "probabilities": {
+                  "rise": 30.23,
+                  "fall": 32.56,
+                  "range": 37.21
+                },
+                "scenarios": {
+                  "lowPct": -2.087,
+                  "midPct": -0.241,
+                  "highPct": 2.204
+                }
+              },
+              {
+                "id": "regime",
+                "direction": "fall",
+                "referenceCases": 80,
+                "probabilities": {
+                  "rise": 22.09,
+                  "fall": 40.7,
+                  "range": 37.21
+                },
+                "scenarios": {
+                  "lowPct": -2.82,
+                  "midPct": -0.432,
+                  "highPct": 1.898
+                }
+              }
+            ]
+          },
+          "snapshotHash": "fd48279175fa316c"
+        },
+        {
+          "id": "2026-12-22|1",
+          "originDate": "2026-12-22",
+          "createdAt": "2026-12-22T01:50:43.545Z",
+          "days": 1,
+          "sessions": 1,
+          "referenceUsdOz": 3618.86,
+          "predictedDirection": "range",
+          "rawDirection": "range",
+          "rawPositivePct": 50,
+          "adaptedPositivePct": null,
+          "learningApplied": false,
+          "learnedModelId": null,
+          "decisionSource": "original_analogue_unproven",
+          "modelVersion": "5.8-ensemble-research-analogue-locked",
+          "modelEdgeDemonstrated": false,
+          "scenario": {
+            "lowPct": -1.689,
+            "midPct": -0.004,
+            "highPct": 1.58
+          },
+          "frozenPriceRange": {
+            "lowUsdOz": 3557.74,
+            "midUsdOz": 3618.72,
+            "highUsdOz": 3676.04
+          },
+          "evaluationRule": "Closing price within ±0.5% of starting price",
+          "rangePassLowUsdOz": 3600.77,
+          "rangePassHighUsdOz": 3636.95,
+          "observedCloses": 0,
+          "remainingCloses": 1,
+          "status": "pending",
+          "sourceUrl": "https://xaus.com/api/v1/history",
+          "evidence": {
+            "historyAsOf": "2026-12-22",
+            "historyCount": 900
+          },
+          "note": "Forecast was frozen before the next required dated closing observations. Historical scenario bounds are descriptive, not guaranteed limits.",
+          "multiModelSnapshot": {
+            "modelVersion": "5.8",
+            "thresholdPct": 0.5,
+            "selectedByEarlierValidation": "regime",
+            "historicalHoldoutValidated": false,
+            "researchBias": "fall",
+            "models": [
+              {
+                "id": "analogue",
+                "direction": "range",
+                "referenceCases": 80,
+                "probabilities": {
+                  "rise": 29.07,
+                  "fall": 31.4,
+                  "range": 39.53
+                },
+                "scenarios": {
+                  "lowPct": -1.713,
+                  "midPct": 0.023,
+                  "highPct": 1.598
+                }
+              },
+              {
+                "id": "trend",
+                "direction": "rise",
+                "referenceCases": 80,
+                "probabilities": {
+                  "rise": 37.21,
+                  "fall": 31.4,
+                  "range": 31.4
+                },
+                "scenarios": {
+                  "lowPct": -1.521,
+                  "midPct": 0.157,
+                  "highPct": 1.433
+                }
+              },
+              {
+                "id": "reversion",
+                "direction": "rise",
+                "referenceCases": 80,
+                "probabilities": {
+                  "rise": 36.05,
+                  "fall": 34.88,
+                  "range": 29.07
+                },
+                "scenarios": {
+                  "lowPct": -1.672,
+                  "midPct": -0.024,
+                  "highPct": 1.507
+                }
+              },
+              {
+                "id": "regime",
+                "direction": "fall",
+                "referenceCases": 80,
+                "probabilities": {
+                  "rise": 29.07,
+                  "fall": 41.86,
+                  "range": 29.07
+                },
+                "scenarios": {
+                  "lowPct": -2.06,
+                  "midPct": -0.36,
+                  "highPct": 1.494
+                }
+              }
+            ]
+          },
+          "snapshotHash": "00281e51f8ddd1ce"
+        },
         {
           "id": "2026-12-21|90",
           "originDate": "2026-12-21",
@@ -3191,697 +3867,63 @@
             ]
           },
           "snapshotHash": "646fc5e1cdd6a787"
-        },
-        {
-          "id": "2026-12-18|90",
-          "originDate": "2026-12-18",
-          "createdAt": "2026-12-18T02:10:36.023Z",
-          "days": 90,
-          "sessions": 63,
-          "referenceUsdOz": 3694.88,
-          "predictedDirection": "rise",
-          "rawDirection": "rise",
-          "rawPositivePct": 58.333,
-          "adaptedPositivePct": null,
-          "learningApplied": false,
-          "learnedModelId": null,
-          "decisionSource": "original_analogue_unproven",
-          "modelVersion": "5.8-ensemble-research-analogue-locked",
-          "modelEdgeDemonstrated": false,
-          "scenario": {
-            "lowPct": -16.454,
-            "midPct": 3.321,
-            "highPct": 23.288
-          },
-          "frozenPriceRange": {
-            "lowUsdOz": 3086.92,
-            "midUsdOz": 3817.59,
-            "highUsdOz": 4555.34
-          },
-          "evaluationRule": "Closing price above starting price",
-          "rangePassLowUsdOz": null,
-          "rangePassHighUsdOz": null,
-          "observedCloses": 0,
-          "remainingCloses": null,
-          "status": "pending",
-          "sourceUrl": "https://xaus.com/api/v1/history",
-          "evidence": {
-            "historyAsOf": "2026-12-18",
-            "historyCount": 900
-          },
-          "note": "Forecast was frozen before the next required dated closing observations. Historical scenario bounds are descriptive, not guaranteed limits.",
-          "multiModelSnapshot": {
-            "modelVersion": "5.8",
-            "thresholdPct": 3.969,
-            "selectedByEarlierValidation": null,
-            "historicalHoldoutValidated": false,
-            "researchBias": "rise",
-            "models": [
-              {
-                "id": "analogue",
-                "direction": "rise",
-                "referenceCases": 80,
-                "probabilities": {
-                  "rise": 56.98,
-                  "fall": 26.74,
-                  "range": 16.28
-                },
-                "scenarios": {
-                  "lowPct": -15.4,
-                  "midPct": 6.419,
-                  "highPct": 22.884
-                }
-              },
-              {
-                "id": "trend",
-                "direction": "rise",
-                "referenceCases": 80,
-                "probabilities": {
-                  "rise": 61.63,
-                  "fall": 15.12,
-                  "range": 23.26
-                },
-                "scenarios": {
-                  "lowPct": -11.938,
-                  "midPct": 7.693,
-                  "highPct": 19.073
-                }
-              },
-              {
-                "id": "reversion",
-                "direction": "rise",
-                "referenceCases": 80,
-                "probabilities": {
-                  "rise": 53.49,
-                  "fall": 17.44,
-                  "range": 29.07
-                },
-                "scenarios": {
-                  "lowPct": -11.938,
-                  "midPct": 5.068,
-                  "highPct": 18.419
-                }
-              },
-              {
-                "id": "regime",
-                "direction": "rise",
-                "referenceCases": 80,
-                "probabilities": {
-                  "rise": 40.7,
-                  "fall": 31.4,
-                  "range": 27.91
-                },
-                "scenarios": {
-                  "lowPct": -13.011,
-                  "midPct": 0.855,
-                  "highPct": 14.883
-                }
-              }
-            ]
-          },
-          "snapshotHash": "f281d63ed880bb41"
-        },
-        {
-          "id": "2026-12-18|30",
-          "originDate": "2026-12-18",
-          "createdAt": "2026-12-18T02:10:36.023Z",
-          "days": 30,
-          "sessions": 21,
-          "referenceUsdOz": 3694.88,
-          "predictedDirection": "range",
-          "rawDirection": "range",
-          "rawPositivePct": 43.056,
-          "adaptedPositivePct": null,
-          "learningApplied": false,
-          "learnedModelId": null,
-          "decisionSource": "original_analogue_unproven",
-          "modelVersion": "5.8-ensemble-research-analogue-locked",
-          "modelEdgeDemonstrated": false,
-          "scenario": {
-            "lowPct": -6.965,
-            "midPct": -0.512,
-            "highPct": 7.428
-          },
-          "frozenPriceRange": {
-            "lowUsdOz": 3437.53,
-            "midUsdOz": 3675.96,
-            "highUsdOz": 3969.34
-          },
-          "evaluationRule": "Closing price within ±0.5% of starting price",
-          "rangePassLowUsdOz": 3676.41,
-          "rangePassHighUsdOz": 3713.35,
-          "observedCloses": 0,
-          "remainingCloses": null,
-          "status": "pending",
-          "sourceUrl": "https://xaus.com/api/v1/history",
-          "evidence": {
-            "historyAsOf": "2026-12-18",
-            "historyCount": 900
-          },
-          "note": "Forecast was frozen before the next required dated closing observations. Historical scenario bounds are descriptive, not guaranteed limits.",
-          "multiModelSnapshot": {
-            "modelVersion": "5.8",
-            "thresholdPct": 2.291,
-            "selectedByEarlierValidation": null,
-            "historicalHoldoutValidated": false,
-            "researchBias": "rise",
-            "models": [
-              {
-                "id": "analogue",
-                "direction": "rise",
-                "referenceCases": 80,
-                "probabilities": {
-                  "rise": 46.51,
-                  "fall": 26.74,
-                  "range": 26.74
-                },
-                "scenarios": {
-                  "lowPct": -6.747,
-                  "midPct": 1.502,
-                  "highPct": 8.634
-                }
-              },
-              {
-                "id": "trend",
-                "direction": "rise",
-                "referenceCases": 80,
-                "probabilities": {
-                  "rise": 52.33,
-                  "fall": 27.91,
-                  "range": 19.77
-                },
-                "scenarios": {
-                  "lowPct": -6.59,
-                  "midPct": 2.506,
-                  "highPct": 9.134
-                }
-              },
-              {
-                "id": "reversion",
-                "direction": "rise",
-                "referenceCases": 80,
-                "probabilities": {
-                  "rise": 50,
-                  "fall": 36.05,
-                  "range": 13.95
-                },
-                "scenarios": {
-                  "lowPct": -8.36,
-                  "midPct": 2.506,
-                  "highPct": 10.118
-                }
-              },
-              {
-                "id": "regime",
-                "direction": "fall",
-                "referenceCases": 80,
-                "probabilities": {
-                  "rise": 39.53,
-                  "fall": 41.86,
-                  "range": 18.6
-                },
-                "scenarios": {
-                  "lowPct": -8.372,
-                  "midPct": 0.487,
-                  "highPct": 10.142
-                }
-              }
-            ]
-          },
-          "snapshotHash": "f953c089fb1f66ff"
-        },
-        {
-          "id": "2026-12-18|14",
-          "originDate": "2026-12-18",
-          "createdAt": "2026-12-18T02:10:36.023Z",
-          "days": 14,
-          "sessions": 10,
-          "referenceUsdOz": 3694.88,
-          "predictedDirection": "range",
-          "rawDirection": "range",
-          "rawPositivePct": 43.056,
-          "adaptedPositivePct": null,
-          "learningApplied": false,
-          "learnedModelId": null,
-          "decisionSource": "original_analogue_unproven",
-          "modelVersion": "5.8-ensemble-research-analogue-locked",
-          "modelEdgeDemonstrated": false,
-          "scenario": {
-            "lowPct": -8.999,
-            "midPct": -0.835,
-            "highPct": 5.288
-          },
-          "frozenPriceRange": {
-            "lowUsdOz": 3362.38,
-            "midUsdOz": 3664.03,
-            "highUsdOz": 3890.27
-          },
-          "evaluationRule": "Closing price within ±0.5% of starting price",
-          "rangePassLowUsdOz": 3676.41,
-          "rangePassHighUsdOz": 3713.35,
-          "observedCloses": 0,
-          "remainingCloses": null,
-          "status": "pending",
-          "sourceUrl": "https://xaus.com/api/v1/history",
-          "evidence": {
-            "historyAsOf": "2026-12-18",
-            "historyCount": 900
-          },
-          "note": "Forecast was frozen before the next required dated closing observations. Historical scenario bounds are descriptive, not guaranteed limits.",
-          "multiModelSnapshot": {
-            "modelVersion": "5.8",
-            "thresholdPct": 1.581,
-            "selectedByEarlierValidation": "trend",
-            "historicalHoldoutValidated": false,
-            "researchBias": "rise",
-            "models": [
-              {
-                "id": "analogue",
-                "direction": "rise",
-                "referenceCases": 80,
-                "probabilities": {
-                  "rise": 36.05,
-                  "fall": 31.4,
-                  "range": 32.56
-                },
-                "scenarios": {
-                  "lowPct": -6.439,
-                  "midPct": 0.319,
-                  "highPct": 5.706
-                }
-              },
-              {
-                "id": "trend",
-                "direction": "rise",
-                "referenceCases": 80,
-                "probabilities": {
-                  "rise": 40.7,
-                  "fall": 25.58,
-                  "range": 33.72
-                },
-                "scenarios": {
-                  "lowPct": -4.22,
-                  "midPct": 0.504,
-                  "highPct": 5.576
-                }
-              },
-              {
-                "id": "reversion",
-                "direction": "rise",
-                "referenceCases": 80,
-                "probabilities": {
-                  "rise": 40.7,
-                  "fall": 26.74,
-                  "range": 32.56
-                },
-                "scenarios": {
-                  "lowPct": -4.424,
-                  "midPct": 0.727,
-                  "highPct": 6.323
-                }
-              },
-              {
-                "id": "regime",
-                "direction": "fall",
-                "referenceCases": 80,
-                "probabilities": {
-                  "rise": 29.07,
-                  "fall": 41.86,
-                  "range": 29.07
-                },
-                "scenarios": {
-                  "lowPct": -7.753,
-                  "midPct": -0.767,
-                  "highPct": 6.187
-                }
-              }
-            ]
-          },
-          "snapshotHash": "a8bfbf4cbf555048"
-        },
-        {
-          "id": "2026-12-18|7",
-          "originDate": "2026-12-18",
-          "createdAt": "2026-12-18T02:10:36.023Z",
-          "days": 7,
-          "sessions": 5,
-          "referenceUsdOz": 3694.88,
-          "predictedDirection": "range",
-          "rawDirection": "range",
-          "rawPositivePct": 45.833,
-          "adaptedPositivePct": null,
-          "learningApplied": false,
-          "learnedModelId": null,
-          "decisionSource": "original_analogue_unproven",
-          "modelVersion": "5.8-ensemble-research-analogue-locked",
-          "modelEdgeDemonstrated": false,
-          "scenario": {
-            "lowPct": -3.417,
-            "midPct": -0.529,
-            "highPct": 3.651
-          },
-          "frozenPriceRange": {
-            "lowUsdOz": 3568.63,
-            "midUsdOz": 3675.33,
-            "highUsdOz": 3829.78
-          },
-          "evaluationRule": "Closing price within ±0.5% of starting price",
-          "rangePassLowUsdOz": 3676.41,
-          "rangePassHighUsdOz": 3713.35,
-          "observedCloses": 0,
-          "remainingCloses": null,
-          "status": "pending",
-          "sourceUrl": "https://xaus.com/api/v1/history",
-          "evidence": {
-            "historyAsOf": "2026-12-18",
-            "historyCount": 900
-          },
-          "note": "Forecast was frozen before the next required dated closing observations. Historical scenario bounds are descriptive, not guaranteed limits.",
-          "multiModelSnapshot": {
-            "modelVersion": "5.8",
-            "thresholdPct": 1.118,
-            "selectedByEarlierValidation": "analogue",
-            "historicalHoldoutValidated": false,
-            "researchBias": "rise",
-            "models": [
-              {
-                "id": "analogue",
-                "direction": "rise",
-                "referenceCases": 80,
-                "probabilities": {
-                  "rise": 38.37,
-                  "fall": 38.37,
-                  "range": 23.26
-                },
-                "scenarios": {
-                  "lowPct": -3.415,
-                  "midPct": -0.121,
-                  "highPct": 3.673
-                }
-              },
-              {
-                "id": "trend",
-                "direction": "range",
-                "referenceCases": 80,
-                "probabilities": {
-                  "rise": 34.88,
-                  "fall": 26.74,
-                  "range": 38.37
-                },
-                "scenarios": {
-                  "lowPct": -3.306,
-                  "midPct": 0.342,
-                  "highPct": 2.803
-                }
-              },
-              {
-                "id": "reversion",
-                "direction": "range",
-                "referenceCases": 80,
-                "probabilities": {
-                  "rise": 32.56,
-                  "fall": 26.74,
-                  "range": 40.7
-                },
-                "scenarios": {
-                  "lowPct": -3.306,
-                  "midPct": 0.335,
-                  "highPct": 2.434
-                }
-              },
-              {
-                "id": "regime",
-                "direction": "fall",
-                "referenceCases": 80,
-                "probabilities": {
-                  "rise": 24.42,
-                  "fall": 44.19,
-                  "range": 31.4
-                },
-                "scenarios": {
-                  "lowPct": -5.628,
-                  "midPct": -0.895,
-                  "highPct": 2.829
-                }
-              }
-            ]
-          },
-          "snapshotHash": "21d9893c89efd9c4"
-        },
-        {
-          "id": "2026-12-18|3",
-          "originDate": "2026-12-18",
-          "createdAt": "2026-12-18T02:10:36.023Z",
-          "days": 3,
-          "sessions": 2,
-          "referenceUsdOz": 3694.88,
-          "predictedDirection": "range",
-          "rawDirection": "range",
-          "rawPositivePct": 44.444,
-          "adaptedPositivePct": null,
-          "learningApplied": false,
-          "learnedModelId": null,
-          "decisionSource": "original_analogue_unproven",
-          "modelVersion": "5.8-ensemble-research-analogue-locked",
-          "modelEdgeDemonstrated": false,
-          "scenario": {
-            "lowPct": -2.399,
-            "midPct": -0.077,
-            "highPct": 2.679
-          },
-          "frozenPriceRange": {
-            "lowUsdOz": 3606.24,
-            "midUsdOz": 3692.03,
-            "highUsdOz": 3793.87
-          },
-          "evaluationRule": "Closing price within ±0.5% of starting price",
-          "rangePassLowUsdOz": 3676.41,
-          "rangePassHighUsdOz": 3713.35,
-          "observedCloses": 0,
-          "remainingCloses": null,
-          "status": "pending",
-          "sourceUrl": "https://xaus.com/api/v1/history",
-          "evidence": {
-            "historyAsOf": "2026-12-18",
-            "historyCount": 900
-          },
-          "note": "Forecast was frozen before the next required dated closing observations. Historical scenario bounds are descriptive, not guaranteed limits.",
-          "multiModelSnapshot": {
-            "modelVersion": "5.8",
-            "thresholdPct": 0.707,
-            "selectedByEarlierValidation": "regime",
-            "historicalHoldoutValidated": false,
-            "researchBias": "fall",
-            "models": [
-              {
-                "id": "analogue",
-                "direction": "range",
-                "referenceCases": 80,
-                "probabilities": {
-                  "rise": 33.72,
-                  "fall": 29.07,
-                  "range": 37.21
-                },
-                "scenarios": {
-                  "lowPct": -2.268,
-                  "midPct": -0.069,
-                  "highPct": 2.557
-                }
-              },
-              {
-                "id": "trend",
-                "direction": "range",
-                "referenceCases": 80,
-                "probabilities": {
-                  "rise": 30.23,
-                  "fall": 27.91,
-                  "range": 41.86
-                },
-                "scenarios": {
-                  "lowPct": -1.576,
-                  "midPct": 0.081,
-                  "highPct": 1.525
-                }
-              },
-              {
-                "id": "reversion",
-                "direction": "range",
-                "referenceCases": 80,
-                "probabilities": {
-                  "rise": 23.26,
-                  "fall": 33.72,
-                  "range": 43.02
-                },
-                "scenarios": {
-                  "lowPct": -2.373,
-                  "midPct": -0.249,
-                  "highPct": 1.442
-                }
-              },
-              {
-                "id": "regime",
-                "direction": "fall",
-                "referenceCases": 80,
-                "probabilities": {
-                  "rise": 26.74,
-                  "fall": 38.37,
-                  "range": 34.88
-                },
-                "scenarios": {
-                  "lowPct": -2.82,
-                  "midPct": -0.346,
-                  "highPct": 1.758
-                }
-              }
-            ]
-          },
-          "snapshotHash": "aaa80d1407248593"
-        },
-        {
-          "id": "2026-12-18|1",
-          "originDate": "2026-12-18",
-          "createdAt": "2026-12-18T02:10:36.023Z",
-          "days": 1,
-          "sessions": 1,
-          "referenceUsdOz": 3694.88,
-          "predictedDirection": "range",
-          "rawDirection": "range",
-          "rawPositivePct": 51.389,
-          "adaptedPositivePct": null,
-          "learningApplied": false,
-          "learnedModelId": null,
-          "decisionSource": "original_analogue_unproven",
-          "modelVersion": "5.8-ensemble-research-analogue-locked",
-          "modelEdgeDemonstrated": false,
-          "scenario": {
-            "lowPct": -1.388,
-            "midPct": 0.023,
-            "highPct": 2.389
-          },
-          "frozenPriceRange": {
-            "lowUsdOz": 3643.6,
-            "midUsdOz": 3695.73,
-            "highUsdOz": 3783.15
-          },
-          "evaluationRule": "Closing price within ±0.5% of starting price",
-          "rangePassLowUsdOz": 3676.41,
-          "rangePassHighUsdOz": 3713.35,
-          "observedCloses": 0,
-          "remainingCloses": null,
-          "status": "pending",
-          "sourceUrl": "https://xaus.com/api/v1/history",
-          "evidence": {
-            "historyAsOf": "2026-12-18",
-            "historyCount": 900
-          },
-          "note": "Forecast was frozen before the next required dated closing observations. Historical scenario bounds are descriptive, not guaranteed limits.",
-          "multiModelSnapshot": {
-            "modelVersion": "5.8",
-            "thresholdPct": 0.5,
-            "selectedByEarlierValidation": "regime",
-            "historicalHoldoutValidated": false,
-            "researchBias": "fall",
-            "models": [
-              {
-                "id": "analogue",
-                "direction": "range",
-                "referenceCases": 80,
-                "probabilities": {
-                  "rise": 27.91,
-                  "fall": 33.72,
-                  "range": 38.37
-                },
-                "scenarios": {
-                  "lowPct": -1.405,
-                  "midPct": -0.05,
-                  "highPct": 1.777
-                }
-              },
-              {
-                "id": "trend",
-                "direction": "range",
-                "referenceCases": 80,
-                "probabilities": {
-                  "rise": 33.72,
-                  "fall": 27.91,
-                  "range": 38.37
-                },
-                "scenarios": {
-                  "lowPct": -1.206,
-                  "midPct": 0.051,
-                  "highPct": 1.486
-                }
-              },
-              {
-                "id": "reversion",
-                "direction": "range",
-                "referenceCases": 80,
-                "probabilities": {
-                  "rise": 27.91,
-                  "fall": 33.72,
-                  "range": 38.37
-                },
-                "scenarios": {
-                  "lowPct": -1.307,
-                  "midPct": -0.111,
-                  "highPct": 0.996
-                }
-              },
-              {
-                "id": "regime",
-                "direction": "fall",
-                "referenceCases": 80,
-                "probabilities": {
-                  "rise": 31.4,
-                  "fall": 38.37,
-                  "range": 30.23
-                },
-                "scenarios": {
-                  "lowPct": -2.275,
-                  "midPct": -0.036,
-                  "highPct": 1.495
-                }
-              }
-            ]
-          },
-          "snapshotHash": "d5860028022352f5"
         }
       ]
     }
   },
   "deepResearch": {
     "kind": "evidence_based_research_not_live_prediction",
-    "classification": "mixed",
-    "bullishDrivers": 0,
-    "bearishDrivers": 1,
+    "classification": "downward_pressure",
+    "bullishDrivers": 1,
+    "bearishDrivers": 3,
     "sourceSignals": [
       {
         "key": "Five-session momentum",
-        "measurement": "-1.15%",
+        "measurement": "-2.36%",
         "pressure": "down",
         "weight": 1,
         "explanation": "Recent gold momentum can persist or reverse; this is not a future return estimate.",
-        "asOf": "2026-12-21",
+        "asOf": "2026-12-22",
         "source": "https://xaus.com/api/v1/history",
         "rawSign": -1
       },
       {
         "key": "20-session trend",
-        "measurement": "-0.79%",
-        "pressure": "neutral",
+        "measurement": "+1.85%",
+        "pressure": "up",
         "weight": 0.8,
         "explanation": "A longer recent trend is context, not a buy/sell instruction.",
-        "asOf": "2026-12-21",
+        "asOf": "2026-12-22",
         "source": "https://xaus.com/api/v1/history",
-        "rawSign": 0
+        "rawSign": 1
+      },
+      {
+        "key": "U.S. real yields",
+        "measurement": "+0.05 percentage points in 5 observations",
+        "pressure": "down",
+        "weight": 1,
+        "explanation": "Higher real yields can increase the opportunity cost of holding non-yielding gold; not a mechanical price rule.",
+        "asOf": "2026-12-18",
+        "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-05-01",
+        "rawSign": -1
+      },
+      {
+        "key": "Broad U.S. dollar",
+        "measurement": "+0.72 index points in 5 observations",
+        "pressure": "down",
+        "weight": 0.8,
+        "explanation": "A firmer dollar often pressures USD gold; gold and dollar strength may also coexist.",
+        "asOf": "2026-12-18",
+        "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-05-01",
+        "rawSign": -1
       },
       {
         "key": "Latest spot vs last historical close",
-        "measurement": "-0.112%",
+        "measurement": "-0.123%",
         "pressure": "neutral",
         "weight": 0.55,
         "explanation": "Intraday spot versus the most recent dated close, which may reflect different quote conventions.",
-        "asOf": "2026-12-21T19:24:05Z",
+        "asOf": "2026-12-22T01:50:35Z",
         "source": "https://api.gold-api.com/price/XAU",
         "rawSign": 0
       }
@@ -3890,19 +3932,43 @@
       {
         "direction": "down",
         "title": "Five-session momentum",
-        "evidence": "-1.15%",
+        "evidence": "-2.36%",
         "explanation": "Recent gold momentum can persist or reverse; this is not a future return estimate.",
-        "asOf": "2026-12-21",
+        "asOf": "2026-12-22",
         "source": "https://xaus.com/api/v1/history"
+      },
+      {
+        "direction": "down",
+        "title": "U.S. real yields",
+        "evidence": "+0.05 percentage points in 5 observations",
+        "explanation": "Higher real yields can increase the opportunity cost of holding non-yielding gold; not a mechanical price rule.",
+        "asOf": "2026-12-18",
+        "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-05-01"
+      },
+      {
+        "direction": "up",
+        "title": "20-session trend",
+        "evidence": "+1.85%",
+        "explanation": "A longer recent trend is context, not a buy/sell instruction.",
+        "asOf": "2026-12-22",
+        "source": "https://xaus.com/api/v1/history"
+      },
+      {
+        "direction": "down",
+        "title": "Broad U.S. dollar",
+        "evidence": "+0.72 index points in 5 observations",
+        "explanation": "A firmer dollar often pressures USD gold; gold and dollar strength may also coexist.",
+        "asOf": "2026-12-18",
+        "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-05-01"
       }
     ],
     "levels": {
-      "lastHistoryClose": 3622.62,
-      "movingAverage20": 3679.303,
-      "movingAverage50": 3864.759,
+      "lastHistoryClose": 3618.86,
+      "movingAverage20": 3682.414,
+      "movingAverage50": 3853.519,
       "prior20High": 3835.32,
-      "prior20Low": 3553.05,
-      "spotVsLastHistoryClosePct": -0.112
+      "prior20Low": 3566.2,
+      "spotVsLastHistoryClosePct": -0.123
     },
     "volatilityRisk": "elevated",
     "modelAudit": {
@@ -3912,33 +3978,33 @@
         {
           "days": 3,
           "checks": 64,
-          "modelBrier": 0.256,
-          "baselineBrier": 0.241,
+          "modelBrier": 0.257,
+          "baselineBrier": 0.246,
           "observedHitRatePct": 46.875,
           "edgeDemonstrated": false
         },
         {
           "days": 7,
           "checks": 63,
-          "modelBrier": 0.28,
-          "baselineBrier": 0.245,
-          "observedHitRatePct": 46.032,
+          "modelBrier": 0.278,
+          "baselineBrier": 0.248,
+          "observedHitRatePct": 50.794,
           "edgeDemonstrated": false
         },
         {
           "days": 14,
           "checks": 60,
-          "modelBrier": 0.278,
-          "baselineBrier": 0.232,
-          "observedHitRatePct": 36.667,
+          "modelBrier": 0.266,
+          "baselineBrier": 0.236,
+          "observedHitRatePct": 41.667,
           "edgeDemonstrated": false
         },
         {
           "days": 30,
           "checks": 55,
-          "modelBrier": 0.358,
+          "modelBrier": 0.348,
           "baselineBrier": 0.198,
-          "observedHitRatePct": 27.273,
+          "observedHitRatePct": 34.545,
           "edgeDemonstrated": false
         }
       ]
@@ -3971,7 +4037,7 @@
       "A 3/7/14/30-day window is a rough calendar period, not a precise event date.",
       "SAR/LKR outcomes also depend on currency rates; spot and local jewellery prices can differ."
     ],
-    "evaluatedAt": "2026-12-21T19:24:29.917Z"
+    "evaluatedAt": "2026-12-22T01:50:43.545Z"
   },
   "overallCaution": "Forecasts are statistical scenarios based on past observations, not predictions of an exact price or date. If model calibration does not outperform a historical baseline, no predictive edge is claimed. FX changes can alter SAR and LKR outcomes.",
   "sources": [
@@ -4001,8 +4067,5 @@
     }
   ],
   "alertsNotice": "Directional outlook is not a trading instruction. Jewellery charges and retail margins excluded.",
-  "warnings": [
-    "U.S. 10-year inflation-adjusted yield: HTTP 403",
-    "Broad U.S. dollar index: HTTP 403"
-  ]
+  "warnings": []
 }
