@@ -8,19 +8,15 @@
     "forest",
     "boost"
   ],
-  "generatedAt": "2026-12-27T11:24:05.038Z",
+  "generatedAt": "2026-12-28T10:15:09.450Z",
   "status": "updated",
   "market": {
     "aspi": {
       "available": true,
-      "asOf": "2026-12-24",
-      "close": 20799.59,
-      "observations": 269,
+      "asOf": "2026-12-28",
+      "close": 20678.81,
+      "observations": 270,
       "points": [
-        {
-          "date": "2026-09-23",
-          "close": 21097.46
-        },
         {
           "date": "2026-09-24",
           "close": 21066.89
@@ -276,174 +272,178 @@
         {
           "date": "2026-12-24",
           "close": 20799.59
+        },
+        {
+          "date": "2026-12-28",
+          "close": 20678.81
         }
       ],
       "model5": {
         "ok": true,
-        "observations": 269,
-        "labeled": 234,
+        "observations": 270,
+        "labeled": 235,
         "horizon": 5,
-        "asOf": "2026-12-24",
-        "latest": 20799.59,
-        "ageDays": 3,
+        "asOf": "2026-12-28",
+        "latest": 20678.81,
+        "ageDays": 0,
         "direction": "Downward lean",
-        "upScore": 0.2751,
+        "upScore": 0.3232,
         "edgeDemonstrated": false,
         "quality": "Limited evidence",
         "model": "Random forest · shallow trees",
-        "trainingSamples": 234,
+        "trainingSamples": 235,
         "validationSamples": 38,
         "validation": {
-          "accuracy": 55.3,
-          "baselineAccuracy": 60.5,
-          "balancedAccuracy": 49.1,
-          "brier": 0.2478,
-          "baselineBrier": 0.2397
+          "accuracy": 65.8,
+          "baselineAccuracy": 63.2,
+          "balancedAccuracy": 56.5,
+          "brier": 0.2396,
+          "baselineBrier": 0.2327
         },
         "candidates": [
           {
             "model": "forest",
             "accuracy": 69.6,
-            "brier": 0.2216
+            "brier": 0.2171
           },
           {
             "model": "boost",
             "accuracy": 69.6,
-            "brier": 0.231
-          },
-          {
-            "model": "blend",
-            "accuracy": 69.6,
-            "brier": 0.2359
+            "brier": 0.2335
           },
           {
             "model": "logit",
             "accuracy": 69.6,
-            "brier": 0.237
+            "brier": 0.2397
+          },
+          {
+            "model": "blend",
+            "accuracy": 67.9,
+            "brier": 0.2416
           },
           {
             "model": "patterns",
-            "accuracy": 62.5,
-            "brier": 0.2515
+            "accuracy": 55.4,
+            "brier": 0.2611
           }
         ],
         "features": [
           {
             "name": "20-session momentum",
-            "weight": -0.498943813068347,
-            "magnitude": 0.498943813068347,
-            "current": -0.0245
+            "weight": -0.49729915754049137,
+            "magnitude": 0.49729915754049137,
+            "current": -0.027
           },
           {
             "name": "RSI (14)",
-            "weight": 0.4655243385150369,
-            "magnitude": 0.4655243385150369,
-            "current": -0.6054
+            "weight": 0.4691945308195362,
+            "magnitude": 0.4691945308195362,
+            "current": -0.6333
           },
           {
             "name": "5–20 average spread",
-            "weight": 0.23123458385395596,
-            "magnitude": 0.23123458385395596,
-            "current": -0.0079
+            "weight": 0.22938698869676355,
+            "magnitude": 0.22938698869676355,
+            "current": -0.0087
           },
           {
             "name": "20-session drawdown",
-            "weight": -0.20000695844663705,
-            "magnitude": 0.20000695844663705,
-            "current": -0.0212
+            "weight": -0.19940986007755612,
+            "magnitude": 0.19940986007755612,
+            "current": -0.0248
           },
           {
             "name": "5-session momentum",
-            "weight": -0.15645865896682962,
-            "magnitude": 0.15645865896682962,
-            "current": -0.0084
+            "weight": -0.1581956862456802,
+            "magnitude": 0.1581956862456802,
+            "current": -0.0108
           }
         ],
-        "lastLabelDate": "2026-12-24",
+        "lastLabelDate": "2026-12-28",
         "description": "Three learner candidates are compared on two chronological periods; a later, untouched audit period reports historical accuracy. Each split has a label-horizon gap. Scores are NOT calibrated odds or investment advice."
       },
       "model20": {
         "ok": true,
-        "observations": 269,
-        "labeled": 219,
+        "observations": 270,
+        "labeled": 220,
         "horizon": 20,
-        "asOf": "2026-12-24",
-        "latest": 20799.59,
-        "ageDays": 3,
+        "asOf": "2026-12-28",
+        "latest": 20678.81,
+        "ageDays": 0,
         "direction": "Downward lean",
-        "upScore": 0.2828,
+        "upScore": 0.3206,
         "edgeDemonstrated": true,
         "quality": "Better historical fit",
         "model": "Fixed 50/50 model blend",
-        "trainingSamples": 219,
+        "trainingSamples": 220,
         "validationSamples": 36,
         "validation": {
-          "accuracy": 86.1,
+          "accuracy": 88.9,
           "baselineAccuracy": 41.7,
-          "balancedAccuracy": 84.3,
-          "brier": 0.1194,
-          "baselineBrier": 0.2707
+          "balancedAccuracy": 87.6,
+          "brier": 0.1051,
+          "baselineBrier": 0.2715
         },
         "candidates": [
           {
             "model": "blend",
-            "accuracy": 86.5,
-            "brier": 0.148
+            "accuracy": 84.6,
+            "brier": 0.1513
           },
           {
             "model": "logit",
             "accuracy": 84.6,
-            "brier": 0.155
-          },
-          {
-            "model": "forest",
-            "accuracy": 90.4,
-            "brier": 0.1567
+            "brier": 0.1582
           },
           {
             "model": "patterns",
-            "accuracy": 80.8,
-            "brier": 0.1647
+            "accuracy": 78.8,
+            "brier": 0.1687
+          },
+          {
+            "model": "forest",
+            "accuracy": 69.2,
+            "brier": 0.1949
           },
           {
             "model": "boost",
-            "accuracy": 48.1,
-            "brier": 0.2171
+            "accuracy": 46.2,
+            "brier": 0.2123
           }
         ],
         "features": [
           {
             "name": "20-session drawdown",
-            "weight": -0.8605309700006875,
-            "magnitude": 0.8605309700006875,
-            "current": -0.0212
+            "weight": -0.8523170025951534,
+            "magnitude": 0.8523170025951534,
+            "current": -0.0248
           },
           {
             "name": "20-session momentum",
-            "weight": -0.6623901377049846,
-            "magnitude": 0.6623901377049846,
-            "current": -0.0245
+            "weight": -0.6730372763000688,
+            "magnitude": 0.6730372763000688,
+            "current": -0.027
           },
           {
             "name": "Short-term acceleration",
-            "weight": 0.5694683943930215,
-            "magnitude": 0.5694683943930215,
-            "current": -0.0023
+            "weight": 0.575229182367061,
+            "magnitude": 0.575229182367061,
+            "current": -0.0041
           },
           {
             "name": "5-session momentum",
-            "weight": 0.15536131422678523,
-            "magnitude": 0.15536131422678523,
-            "current": -0.0084
+            "weight": 0.15485805205679926,
+            "magnitude": 0.15485805205679926,
+            "current": -0.0108
           },
           {
             "name": "20-session volatility",
-            "weight": 0.15122440238851667,
-            "magnitude": 0.15122440238851667,
-            "current": 0.0024
+            "weight": 0.14678419301975196,
+            "magnitude": 0.14678419301975196,
+            "current": 0.0026
           }
         ],
-        "lastLabelDate": "2026-12-24",
+        "lastLabelDate": "2026-12-28",
         "description": "Three learner candidates are compared on two chronological periods; a later, untouched audit period reports historical accuracy. Each split has a label-horizon gap. Scores are NOT calibrated odds or investment advice."
       },
       "quality5": {
@@ -459,9 +459,9 @@
       "notice": null
     },
     "sl20": {
-      "value": 5999.43,
-      "changePercent": -0.48,
-      "retrievedAt": "2026-12-27T11:24:08.684Z",
+      "value": 5965.46,
+      "changePercent": -0.57,
+      "retrievedAt": "2026-12-28T10:15:13.045Z",
       "sourceURL": "https://www.cse.lk/api/snpData",
       "note": "Retrieved snapshot; source may not include a reliable trade date."
     },
@@ -472,21 +472,21 @@
       "sharesTraded": 50700416,
       "trades": 13407,
       "marketScope": "CSE market",
-      "retrievedAt": "2026-12-27T11:24:08.864Z",
+      "retrievedAt": "2026-12-28T10:15:13.256Z",
       "sourceURL": "https://www.cse.lk/api/dailyMarketSummery",
       "verifiedTradeDate": true,
       "note": "Official CSE LKR daily equity turnover, trade date verified. Not streaming."
     },
     "regime": {
       "available": true,
-      "asOf": "2026-12-24",
-      "observations": 269,
-      "annualizedVolatilityPct": 3.87,
-      "volatilityPercentile": 0.5,
-      "drawdown60Pct": -6.13,
-      "momentum5Pct": -0.84,
-      "momentum20Pct": -2.42,
-      "momentum60Pct": -0.23,
+      "asOf": "2026-12-28",
+      "observations": 270,
+      "annualizedVolatilityPct": 4.12,
+      "volatilityPercentile": 1.4,
+      "drawdown60Pct": -6.67,
+      "momentum5Pct": -1.08,
+      "momentum20Pct": -2.66,
+      "momentum60Pct": -0.64,
       "regime": "Sideways / mixed",
       "risk": "Moderate",
       "method": "20-session historical volatility and 60-session drawdown; descriptive, not a price forecast."
@@ -837,8 +837,8 @@
     }
   },
   "forex": {
-    "asOf": "2026-12-27",
-    "rate": 333.18,
+    "asOf": "2026-12-28",
+    "rate": 333.24,
     "source": "Frankfurter daily FX reference",
     "sourceURL": "https://api.frankfurter.dev/v2/rates?base=USD&quotes=LKR"
   },
@@ -1054,6 +1054,72 @@
   ],
   "headlines": [
     {
+      "title": "Sri Lanka’s exports pass US$17bn in 11 months; garments, tea dip",
+      "url": "https://economynext.com/sri-lankas-exports-pass-us17bn-in-11-months-garments-tea-dip-293884/",
+      "date": "2026-12-28",
+      "publisher": "EconomyNext"
+    },
+    {
+      "title": "High mortgage rates to dampen global housing markets: Fitch Ratings",
+      "url": "https://economynext.com/high-mortgage-rates-to-dampen-global-housing-markets-fitch-ratings-293863/",
+      "date": "2026-12-28",
+      "publisher": "EconomyNext"
+    },
+    {
+      "title": "Sri Lanka stocks close lower, ASPI down 8.6 percent in 2026",
+      "url": "https://economynext.com/sri-lanka-stocks-close-lower-aspi-down-8-6-percent-in-2026-293886/",
+      "date": "2026-12-28",
+      "publisher": "EconomyNext"
+    },
+    {
+      "title": "Sri Lanka tech talent supports US-based WIA Systems’ global operations",
+      "url": "https://economynext.com/sri-lanka-tech-talent-supports-us-based-wia-systems-global-operations-293851/",
+      "date": "2026-12-28",
+      "publisher": "EconomyNext"
+    },
+    {
+      "title": "Sri Lanka’s Expo Commodities focuses on value-added spice exports",
+      "url": "https://economynext.com/sri-lankas-expo-commodities-focuses-on-value-added-spice-exports-293874/",
+      "date": "2026-12-28",
+      "publisher": "EconomyNext"
+    },
+    {
+      "title": "Sri Lanka charity concert supports prisoners’ children, cancer patients, elderly",
+      "url": "https://economynext.com/sri-lanka-charity-concert-supports-prisoners-children-cancer-patients-elderly-293843/",
+      "date": "2026-12-28",
+      "publisher": "EconomyNext"
+    },
+    {
+      "title": "Sri Lanka’s Standard Capital to acquire Isle Synergy Ventures for Rs280.5mn",
+      "url": "https://economynext.com/sri-lankas-standard-capital-to-acquire-isle-synergy-ventures-for-rs280-5mn-293837/",
+      "date": "2026-12-28",
+      "publisher": "EconomyNext"
+    },
+    {
+      "title": "Sri Lanka stocks slip in mid-morning trade, turnover at Rs902mn",
+      "url": "https://economynext.com/sri-lanka-stocks-slip-in-mid-morning-trade-turnover-at-rs902mn-293833/",
+      "date": "2026-12-28",
+      "publisher": "EconomyNext"
+    },
+    {
+      "title": "Sri Lanka rupee weaker at 333.95/334.05 to US dollar spot, bond yields steady",
+      "url": "https://economynext.com/sri-lanka-rupee-weaker-at-333-95-334-05-to-us-dollar-spot-bond-yields-steady-293822/",
+      "date": "2026-12-28",
+      "publisher": "EconomyNext"
+    },
+    {
+      "title": "EU-funded project helps Sri Lankan industries save 79.6 GWh of energy",
+      "url": "https://economynext.com/eu-funded-project-helps-sri-lankan-industries-save-79-6-gwh-of-energy-293817/",
+      "date": "2026-12-27",
+      "publisher": "EconomyNext"
+    },
+    {
+      "title": "EU-funded project trains over 800 Sri Lankan teachers on reducing food waste",
+      "url": "https://economynext.com/eu-funded-project-trains-over-800-sri-lankan-teachers-on-reducing-food-waste-293812/",
+      "date": "2026-12-27",
+      "publisher": "EconomyNext"
+    },
+    {
       "title": "Vietjet to add 14 aircraft in two weeks, expand Asian routes",
       "url": "https://economynext.com/vietjet-to-add-14-aircraft-in-two-weeks-expand-asian-routes-293683/",
       "date": "2026-12-25",
@@ -1066,80 +1132,14 @@
       "publisher": "EconomyNext"
     },
     {
-      "title": "Sri Lanka rupee weaker at 335.60/90 to US dollar spot, bond yields steady",
-      "url": "https://economynext.com/sri-lanka-rupee-weaker-at-335-60-90-to-us-dollar-spot-bond-yields-steady-293791/",
+      "title": "Sri Lanka rupee weaker at 333.60/90 to US dollar spot, bond yields steady",
+      "url": "https://economynext.com/sri-lanka-rupee-weaker-at-333-60-90-to-us-dollar-spot-bond-yields-steady-293791/",
       "date": "2026-12-24",
       "publisher": "EconomyNext"
     },
     {
       "title": "Sri Lanka minister flags local resistance to commercial grass cultivation",
       "url": "https://economynext.com/sri-lanka-minister-flags-local-resistance-to-commercial-grass-cultivation-293497/",
-      "date": "2026-12-24",
-      "publisher": "EconomyNext"
-    },
-    {
-      "title": "Sri Lanka approves central bank-led panel for 2027-2030 digital finance push",
-      "url": "https://economynext.com/sri-lanka-approves-central-bank-led-panel-for-2027-2030-digital-finance-push-293561/",
-      "date": "2026-12-24",
-      "publisher": "EconomyNext"
-    },
-    {
-      "title": "Sri Lanka picks GovTech for public sector staff system",
-      "url": "https://economynext.com/sri-lanka-picks-govtech-for-public-sector-staff-system-293565/",
-      "date": "2026-12-24",
-      "publisher": "EconomyNext"
-    },
-    {
-      "title": "Sri Lanka’s Resus Energy signs 20-year power deal for Uganda hydro project",
-      "url": "https://economynext.com/sri-lankas-resus-energy-signs-20-year-power-deal-for-uganda-hydro-project-293692/",
-      "date": "2026-12-24",
-      "publisher": "EconomyNext"
-    },
-    {
-      "title": "Sri Lanka stocks close down, turnover at Rs1.33bn",
-      "url": "https://economynext.com/sri-lanka-stocks-close-down-turnover-at-rs1-33bn-293733/",
-      "date": "2026-12-24",
-      "publisher": "EconomyNext"
-    },
-    {
-      "title": "Sri Lanka bank credit grows 22.6 pct in Q3, financial risks rise: Central Bank",
-      "url": "https://economynext.com/sri-lanka-bank-credit-grows-22-6-pct-in-q3-financial-risks-rise-central-bank-293743/",
-      "date": "2026-12-24",
-      "publisher": "EconomyNext"
-    },
-    {
-      "title": "Sri Lanka sells 81-pct of offered Treasury bills at weekly auction",
-      "url": "https://economynext.com/sri-lanka-sells-81-pct-of-offered-treasury-bills-at-weekly-auction-293719/",
-      "date": "2026-12-24",
-      "publisher": "EconomyNext"
-    },
-    {
-      "title": "Sri Lanka’s Western Province accounts for 42.5-pct of GDP in 2025: CB",
-      "url": "https://economynext.com/sri-lankas-western-province-accounts-for-42-5-pct-of-gdp-in-2025-cb-293737/",
-      "date": "2026-12-24",
-      "publisher": "EconomyNext"
-    },
-    {
-      "title": "Sri Lanka Cabinet approves 6.4mn euro coin contract with China’s Shenyang Mint",
-      "url": "https://economynext.com/sri-lanka-cabinet-approves-6-4mn-euro-coin-contract-with-chinas-shenyang-mint-293567/",
-      "date": "2026-12-24",
-      "publisher": "EconomyNext"
-    },
-    {
-      "title": "Sri Lanka services growth slows in November, financial services support activity",
-      "url": "https://economynext.com/sri-lanka-services-growth-slows-in-november-financial-services-support-activity-293675/",
-      "date": "2026-12-24",
-      "publisher": "EconomyNext"
-    },
-    {
-      "title": "Sri Lanka manufacturing growth slows in November amid apparel contraction",
-      "url": "https://economynext.com/sri-lanka-manufacturing-growth-slows-in-november-amid-apparel-contraction-293668/",
-      "date": "2026-12-24",
-      "publisher": "EconomyNext"
-    },
-    {
-      "title": "Sri Lanka’s Lankem Ceylon acquires Lanka Paints for Rs825mn",
-      "url": "https://economynext.com/sri-lankas-lankem-ceylon-acquires-lanka-paints-for-rs825mn-293642/",
       "date": "2026-12-24",
       "publisher": "EconomyNext"
     }
@@ -1217,7 +1217,7 @@
       "aspi": {
         "status": "available",
         "label": "CSE dated ASPI closes",
-        "asOf": "2026-12-24"
+        "asOf": "2026-12-28"
       },
       "economy": {
         "status": "available",
@@ -1227,7 +1227,7 @@
       "forex": {
         "status": "available",
         "label": "USD/LKR exchange reference",
-        "asOf": "2026-12-27"
+        "asOf": "2026-12-28"
       },
       "shares": {
         "status": "available",
@@ -1254,11 +1254,11 @@
   "sourceHealth": {
     "aspi": {
       "status": "current",
-      "asOf": "2026-12-24",
-      "ageDays": 3,
+      "asOf": "2026-12-28",
+      "ageDays": 0,
       "ageYears": null,
-      "lastAttemptAt": "2026-12-27T11:24:05.038Z",
-      "lastSuccessAt": "2026-12-27T11:24:05.038Z",
+      "lastAttemptAt": "2026-12-28T10:15:09.450Z",
+      "lastSuccessAt": "2026-12-28T10:15:09.450Z",
       "failures": 0,
       "note": "CSE daily closes validated and appended to dated archive"
     },
@@ -1267,102 +1267,72 @@
       "asOf": "2025",
       "ageDays": null,
       "ageYears": 1,
-      "lastAttemptAt": "2026-12-27T11:24:05.038Z",
-      "lastSuccessAt": "2026-12-27T11:24:05.038Z",
+      "lastAttemptAt": "2026-12-28T10:15:09.450Z",
+      "lastSuccessAt": "2026-12-28T10:15:09.450Z",
       "failures": 0,
       "note": "6 of 6 annual indicators refreshed"
     },
     "forex": {
       "status": "current",
-      "asOf": "2026-12-27",
+      "asOf": "2026-12-28",
       "ageDays": 0,
       "ageYears": null,
-      "lastAttemptAt": "2026-12-27T11:24:05.038Z",
-      "lastSuccessAt": "2026-12-27T11:24:05.038Z",
+      "lastAttemptAt": "2026-12-28T10:15:09.450Z",
+      "lastSuccessAt": "2026-12-28T10:15:09.450Z",
       "failures": 0,
       "note": "Provider response accepted"
     },
     "shares": {
       "status": "current",
       "asOf": "2026-12-24",
-      "ageDays": 3,
+      "ageDays": 4,
       "ageYears": null,
-      "lastAttemptAt": "2026-12-27T11:24:05.038Z",
-      "lastSuccessAt": "2026-12-27T11:24:05.038Z",
+      "lastAttemptAt": "2026-12-28T10:15:09.450Z",
+      "lastSuccessAt": "2026-12-28T10:15:09.450Z",
       "failures": 0,
       "note": "Cached · 16 verified CSE last-traded shares, as of 2026-12-24. Not streaming. Direct request unavailable (HTTP 403)."
     },
     "sl20": {
       "status": "retrieved_only",
-      "asOf": "2026-12-27",
+      "asOf": "2026-12-28",
       "ageDays": 0,
       "ageYears": null,
-      "lastAttemptAt": "2026-12-27T11:24:05.038Z",
-      "lastSuccessAt": "2026-12-27T11:24:05.038Z",
+      "lastAttemptAt": "2026-12-28T10:15:09.450Z",
+      "lastSuccessAt": "2026-12-28T10:15:09.450Z",
       "failures": 0,
       "note": "Index snapshot retrieved; official trade date not verified"
     },
     "turnover": {
       "status": "current",
       "asOf": "2026-12-24",
-      "ageDays": 3,
+      "ageDays": 4,
       "ageYears": null,
-      "lastAttemptAt": "2026-12-27T11:24:05.038Z",
-      "lastSuccessAt": "2026-12-27T11:24:05.038Z",
+      "lastAttemptAt": "2026-12-28T10:15:09.450Z",
+      "lastSuccessAt": "2026-12-28T10:15:09.450Z",
       "failures": 0,
       "note": "Verified CSE daily market turnover (LKR), trade date 2026-12-24. Not streaming."
     },
     "headlines": {
       "status": "current",
-      "asOf": "2026-12-25",
-      "ageDays": 2,
+      "asOf": "2026-12-28",
+      "ageDays": 0,
       "ageYears": null,
-      "lastAttemptAt": "2026-12-27T11:24:05.038Z",
-      "lastSuccessAt": "2026-12-27T11:24:05.038Z",
+      "lastAttemptAt": "2026-12-28T10:15:09.450Z",
+      "lastSuccessAt": "2026-12-28T10:15:09.450Z",
       "failures": 0,
       "note": "Provider response accepted"
     }
   },
   "learning": {
     "summary": {
-      "total": 60,
+      "total": 62,
       "pending": 25,
-      "resolved": 26,
-      "correct": 19,
+      "resolved": 28,
+      "correct": 21,
       "wrong": 7,
-      "historicalHitRate": 73.1
+      "historicalHitRate": 75
     },
     "recent": [
-      {
-        "id": "ASPI:5:2026-12-16",
-        "market": "ASPI",
-        "horizon": 5,
-        "observationDate": "2026-12-16",
-        "createdAt": "2026-12-16T13:42:17.700Z",
-        "baseClose": 20976.09,
-        "signal": "Down",
-        "diagnosticScore": 0.3773,
-        "backtestEdge": false,
-        "status": "resolved",
-        "caution": "Not a calibrated rise probability or investment signal",
-        "resolvedOn": "2026-12-24",
-        "realizedReturnPct": -0.841,
-        "actualDirection": "Down",
-        "directionCorrect": true
-      },
-      {
-        "id": "ASPI:20:2026-12-16",
-        "market": "ASPI",
-        "horizon": 20,
-        "observationDate": "2026-12-16",
-        "createdAt": "2026-12-16T13:42:17.700Z",
-        "baseClose": 20976.09,
-        "signal": "Indecisive",
-        "diagnosticScore": 0.5334,
-        "backtestEdge": true,
-        "status": "pending",
-        "caution": "Not a calibrated rise probability or investment signal"
-      },
       {
         "id": "ASPI:5:2026-12-17",
         "market": "ASPI",
@@ -1373,8 +1343,12 @@
         "signal": "Down",
         "diagnosticScore": 0.3287,
         "backtestEdge": false,
-        "status": "pending",
-        "caution": "Not a calibrated rise probability or investment signal"
+        "status": "resolved",
+        "caution": "Not a calibrated rise probability or investment signal",
+        "resolvedOn": "2026-12-28",
+        "realizedReturnPct": -1.079,
+        "actualDirection": "Down",
+        "directionCorrect": true
       },
       {
         "id": "ASPI:20:2026-12-17",
@@ -1492,6 +1466,32 @@
         "backtestEdge": true,
         "status": "pending",
         "caution": "Not a calibrated rise probability or investment signal"
+      },
+      {
+        "id": "ASPI:5:2026-12-28",
+        "market": "ASPI",
+        "horizon": 5,
+        "observationDate": "2026-12-28",
+        "createdAt": "2026-12-28T10:15:09.450Z",
+        "baseClose": 20678.81,
+        "signal": "Down",
+        "diagnosticScore": 0.3232,
+        "backtestEdge": false,
+        "status": "pending",
+        "caution": "Not a calibrated rise probability or investment signal"
+      },
+      {
+        "id": "ASPI:20:2026-12-28",
+        "market": "ASPI",
+        "horizon": 20,
+        "observationDate": "2026-12-28",
+        "createdAt": "2026-12-28T10:15:09.450Z",
+        "baseClose": 20678.81,
+        "signal": "Down",
+        "diagnosticScore": 0.3206,
+        "backtestEdge": true,
+        "status": "pending",
+        "caution": "Not a calibrated rise probability or investment signal"
       }
     ]
   },
@@ -1510,14 +1510,14 @@
     "retrievedOnlySources": 1,
     "unavailableSources": 0,
     "totalSources": 7,
-    "marketAsOf": "2026-12-24",
-    "marketSessionCount": 269,
+    "marketAsOf": "2026-12-28",
+    "marketSessionCount": 270,
     "auditedModels": 2,
     "modelCount": 2,
     "edgeModels": 1,
     "modelClaim": "Limited historical statistical edge — not investment advice",
     "dataLimit": "The public CSE chart endpoint supplies roughly one trailing year. Older dates require permitted, verified historical data; no synthetic backfill.",
-    "refreshedAt": "2026-12-27T11:24:05.038Z",
+    "refreshedAt": "2026-12-28T10:15:09.450Z",
     "disclaimer": "Source health is not model accuracy or probability of market growth."
   }
 }
