@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "version": "6.0",
-  "generatedAt": "2027-01-01T17:42:01.609Z",
+  "generatedAt": "2027-01-01T22:52:43.608Z",
   "status": "research_available",
   "brand": "Safnas Finance v6.0 · Ultra Autonomous Gold Intelligence",
   "latestReference": {
     "usdOz": 3577.63,
-    "asOf": "2027-01-01T17:41:59Z",
+    "asOf": "2027-01-01T22:52:30Z",
     "source": "https://api.gold-api.com/price/XAU",
     "goldHistoryAsOf": "2026-12-31",
     "fxAsOf": "2027-01-01T00:02:31.000Z",
@@ -31,27 +31,32 @@
   },
   "sourceIntegrity": {
     "spot": {
-      "observedAt": "2027-01-01T17:41:59Z",
+      "observedAt": "2027-01-01T22:52:30Z",
       "ageHours": 0,
       "status": "recent"
     },
     "fx": {
       "observedAt": "2027-01-01T00:02:31.000Z",
-      "ageHours": 17.7,
+      "ageHours": 22.8,
       "status": "recent"
     },
     "history": {
       "observedAt": "2026-12-31T00:00:00Z",
-      "ageHours": 41.7,
+      "ageHours": 46.9,
       "status": "recent"
     },
     "cftc": "dated_weekly",
     "macroObservations": 3,
     "news": "not_verified",
     "priceComparison": {
-      "status": "not_comparable",
-      "discrepancyPct": null,
-      "reason": "Spot observations are too old or too far apart in time for a fair comparison."
+      "status": "consistent",
+      "discrepancyPct": 0,
+      "comparedAt": "2027-01-01T22:52:43.608Z",
+      "providers": [
+        "https://api.gold-api.com/price/XAU",
+        "https://xaus.com/api/v1/spot?compact=1"
+      ],
+      "reason": "Spot references broadly agree (not independent exchange ticks)."
     }
   },
   "risk": {
